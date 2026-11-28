@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "season": "2026-27",
-  "fetchedAt": "2026-11-28T17:28:06.031826+00:00",
+  "fetchedAt": "2026-11-28T21:45:59.759387+00:00",
   "source": "the-odds-api",
   "markets": [
     "player_goal_scorer_anytime",
@@ -28,18 +28,18 @@
     "spentThisRun": 0
   },
   "coverage": {
-    "fixturesListed": 17,
+    "fixturesListed": 16,
     "fixturesVisitedThisRun": 1,
     "fixturesWithQuotes": 0
   },
   "nameMappingGaps": [],
   "fixtures": [
     {
-      "event_id": "9d23f6ad21946dd258869ebc22236cf0",
-      "home_team": "Ipswich Town",
-      "away_team": "Aston Villa",
-      "home_short": "IPS",
-      "away_short": "AVL",
+      "event_id": "f45e9062c2f755b977c98d496c22697b",
+      "home_team": "Everton",
+      "away_team": "Liverpool",
+      "home_short": "EVE",
+      "away_short": "LIV",
       "status": "parse-error",
       "books": 0,
       "outcomes": null,
@@ -58,35 +58,8 @@
       "player_rows_matched": 0,
       "unmatched_names": [],
       "error": "HTTPStatusError",
-      "kickoff": "2026-11-28T17:35:00+00:00",
-      "visited_at": "2026-11-28T17:28:06.031826+00:00"
-    },
-    {
-      "event_id": "f45e9062c2f755b977c98d496c22697b",
-      "home_team": "Everton",
-      "away_team": "Liverpool",
-      "home_short": "EVE",
-      "away_short": "LIV",
-      "status": "unvisited",
-      "books": 0,
-      "outcomes": 0,
-      "offered_markets": [],
-      "missing_markets": [
-        "player_goal_scorer_anytime",
-        "player_first_goal_scorer",
-        "player_last_goal_scorer",
-        "player_assists",
-        "player_to_receive_card",
-        "player_to_receive_red_card",
-        "player_shots",
-        "player_shots_on_target"
-      ],
-      "player_rows_parsed": 0,
-      "player_rows_matched": 0,
-      "unmatched_names": [],
-      "error": null,
       "kickoff": "2026-11-29T12:00:00+00:00",
-      "visited_at": null
+      "visited_at": "2026-11-28T21:45:59.759387+00:00"
     },
     {
       "event_id": "56ea91809ff11d3a67557a21b3371cb9",
