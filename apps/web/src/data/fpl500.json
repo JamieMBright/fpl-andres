@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-11-29T07:32:39.761784Z",
-  "catalogueSize": 85821,
+  "generatedAt": "2026-11-29T20:37:01.140148Z",
+  "catalogueSize": 86395,
   "sweptTo": 10232001,
   "size": 500,
   "listed": 0,
@@ -26,7 +26,7 @@
     "2013/14": 3205323,
     "2014/15": 3491472,
     "2015/16": 3722236,
-    "2016/17": 4481489,
+    "2016/17": 4482415,
     "2017/18": 5908573,
     "2018/19": 6295183,
     "2019/20": 7618228,
@@ -30638,9 +30638,9 @@
     "50": 0.799037,
     "100": 0.79765,
     "200": 0.795905,
-    "300": 0.794689,
-    "400": 0.79344,
-    "500": 0.792524
+    "300": 0.7947,
+    "400": 0.793472,
+    "500": 0.79254
   },
   "seasonsCounted": {
     "10": 8,
@@ -30649,524 +30649,524 @@
     "13": 48,
     "14": 46,
     "15": 56,
-    "16": 53,
+    "16": 55,
     "17": 62,
     "18": 46,
-    "19": 56,
-    "20": 88
+    "19": 55,
+    "20": 87
   },
   "rankBins": [100, 1000, 5000, 10000, 50000, 100000, 500000],
   "rankHistogram": {
-    "2021/22": [2, 25, 70, 73, 141, 99, 88, 2],
-    "2022/23": [3, 13, 53, 59, 130, 87, 149, 6],
-    "2023/24": [3, 18, 62, 69, 132, 87, 123, 6],
-    "2024/25": [1, 13, 54, 40, 111, 81, 189, 11],
+    "2021/22": [2, 25, 70, 73, 141, 98, 89, 2],
+    "2022/23": [3, 13, 53, 59, 131, 87, 149, 5],
+    "2023/24": [3, 18, 62, 69, 131, 87, 124, 6],
+    "2024/25": [1, 13, 54, 40, 110, 82, 189, 11],
     "2025/26": [2, 6, 47, 69, 121, 86, 166, 3]
   },
   "thisSeason": {
-    "generatedAt": "2026-11-29T07:28:37.734697Z",
+    "generatedAt": "2026-11-29T20:31:54.596002Z",
     "rankCeiling": 10000,
     "size": 10000,
     "managers": [
       {
         "rank": 1,
-        "entryId": 54837,
-        "total": 886
+        "entryId": 5333454,
+        "total": 910
       },
       {
         "rank": 2,
-        "entryId": 1829025,
-        "total": 873
+        "entryId": 54837,
+        "total": 906
       },
       {
         "rank": 3,
-        "entryId": 5333454,
-        "total": 868
+        "entryId": 799349,
+        "total": 902
       },
       {
         "rank": 4,
-        "entryId": 799349,
-        "total": 867
+        "entryId": 1014738,
+        "total": 898
       },
       {
         "rank": 5,
-        "entryId": 6487823,
-        "total": 862
+        "entryId": 2953815,
+        "total": 897
       },
       {
         "rank": 6,
-        "entryId": 895045,
-        "total": 861
+        "entryId": 2758509,
+        "total": 894
       },
       {
         "rank": 7,
-        "entryId": 3280562,
-        "total": 859
+        "entryId": 895045,
+        "total": 894
       },
       {
         "rank": 8,
-        "entryId": 205261,
-        "total": 858
+        "entryId": 3785270,
+        "total": 894
       },
       {
         "rank": 9,
-        "entryId": 2758509,
-        "total": 857
+        "entryId": 6487823,
+        "total": 892
       },
       {
         "rank": 10,
-        "entryId": 3023302,
-        "total": 857
+        "entryId": 1829025,
+        "total": 892
       },
       {
         "rank": 11,
-        "entryId": 85994,
-        "total": 857
+        "entryId": 45211,
+        "total": 891
       },
       {
         "rank": 12,
-        "entryId": 1014738,
-        "total": 856
+        "entryId": 17061,
+        "total": 891
       },
       {
         "rank": 13,
-        "entryId": 1565785,
-        "total": 856
+        "entryId": 85994,
+        "total": 890
       },
       {
         "rank": 14,
-        "entryId": 17061,
-        "total": 855
-      },
-      {
-        "rank": 15,
-        "entryId": 45211,
-        "total": 854
-      },
-      {
-        "rank": 15,
-        "entryId": 158536,
-        "total": 854
-      },
-      {
-        "rank": 17,
-        "entryId": 3783180,
-        "total": 853
-      },
-      {
-        "rank": 18,
         "entryId": 99157,
-        "total": 853
+        "total": 890
       },
       {
-        "rank": 19,
-        "entryId": 154290,
-        "total": 852
+        "rank": 15,
+        "entryId": 245325,
+        "total": 888
+      },
+      {
+        "rank": 16,
+        "entryId": 71002,
+        "total": 888
+      },
+      {
+        "rank": 16,
+        "entryId": 939541,
+        "total": 888
+      },
+      {
+        "rank": 16,
+        "entryId": 1208211,
+        "total": 888
+      },
+      {
+        "rank": 16,
+        "entryId": 4260030,
+        "total": 888
       },
       {
         "rank": 20,
-        "entryId": 71002,
-        "total": 852
+        "entryId": 4272537,
+        "total": 887
       },
       {
         "rank": 21,
-        "entryId": 2199497,
-        "total": 852
-      },
-      {
-        "rank": 22,
         "entryId": 5809,
-        "total": 851
+        "total": 886
       },
       {
         "rank": 22,
-        "entryId": 409592,
-        "total": 851
+        "entryId": 2199497,
+        "total": 886
+      },
+      {
+        "rank": 23,
+        "entryId": 1565785,
+        "total": 885
       },
       {
         "rank": 24,
-        "entryId": 245325,
-        "total": 851
+        "entryId": 154290,
+        "total": 884
       },
       {
         "rank": 25,
-        "entryId": 695378,
-        "total": 851
+        "entryId": 1937640,
+        "total": 883
       },
       {
         "rank": 26,
-        "entryId": 3785270,
-        "total": 851
-      },
-      {
-        "rank": 26,
-        "entryId": 3871956,
-        "total": 851
-      },
-      {
-        "rank": 28,
         "entryId": 3154804,
-        "total": 850
+        "total": 883
+      },
+      {
+        "rank": 27,
+        "entryId": 205261,
+        "total": 882
       },
       {
         "rank": 28,
-        "entryId": 8105350,
-        "total": 850
+        "entryId": 1483758,
+        "total": 882
       },
       {
-        "rank": 30,
-        "entryId": 28824,
-        "total": 849
+        "rank": 29,
+        "entryId": 158536,
+        "total": 881
       },
       {
-        "rank": 31,
-        "entryId": 52087,
-        "total": 849
+        "rank": 29,
+        "entryId": 1462105,
+        "total": 881
       },
       {
-        "rank": 32,
-        "entryId": 1208211,
-        "total": 849
+        "rank": 29,
+        "entryId": 3280562,
+        "total": 881
       },
       {
-        "rank": 32,
-        "entryId": 4260030,
-        "total": 849
+        "rank": 29,
+        "entryId": 7393282,
+        "total": 881
       },
       {
-        "rank": 32,
-        "entryId": 5689675,
-        "total": 849
+        "rank": 33,
+        "entryId": 695378,
+        "total": 881
+      },
+      {
+        "rank": 34,
+        "entryId": 7563,
+        "total": 881
       },
       {
         "rank": 35,
-        "entryId": 7563,
-        "total": 849
+        "entryId": 307262,
+        "total": 880
       },
       {
         "rank": 36,
-        "entryId": 12010,
-        "total": 848
+        "entryId": 250692,
+        "total": 880
       },
       {
         "rank": 37,
-        "entryId": 4800950,
-        "total": 848
+        "entryId": 8105350,
+        "total": 880
       },
       {
         "rank": 38,
-        "entryId": 1967016,
-        "total": 847
+        "entryId": 881148,
+        "total": 879
       },
       {
         "rank": 39,
-        "entryId": 43981,
-        "total": 847
+        "entryId": 12010,
+        "total": 879
       },
       {
         "rank": 39,
-        "entryId": 5547817,
-        "total": 847
+        "entryId": 899794,
+        "total": 879
       },
       {
         "rank": 41,
-        "entryId": 54864,
-        "total": 847
+        "entryId": 1678467,
+        "total": 879
       },
       {
-        "rank": 41,
-        "entryId": 2483742,
-        "total": 847
-      },
-      {
-        "rank": 43,
-        "entryId": 49526,
-        "total": 846
+        "rank": 42,
+        "entryId": 5107575,
+        "total": 878
       },
       {
         "rank": 43,
-        "entryId": 939541,
-        "total": 846
+        "entryId": 2325435,
+        "total": 878
       },
       {
         "rank": 43,
-        "entryId": 2953815,
-        "total": 846
+        "entryId": 3023302,
+        "total": 878
       },
       {
-        "rank": 43,
-        "entryId": 4272537,
-        "total": 846
+        "rank": 45,
+        "entryId": 4713363,
+        "total": 878
       },
       {
-        "rank": 43,
-        "entryId": 6853057,
-        "total": 846
+        "rank": 46,
+        "entryId": 28824,
+        "total": 877
+      },
+      {
+        "rank": 46,
+        "entryId": 3171889,
+        "total": 877
       },
       {
         "rank": 48,
-        "entryId": 1206109,
-        "total": 846
+        "entryId": 2358266,
+        "total": 877
       },
       {
         "rank": 49,
-        "entryId": 76566,
-        "total": 845
+        "entryId": 339015,
+        "total": 877
       },
       {
-        "rank": 50,
-        "entryId": 964387,
-        "total": 845
+        "rank": 49,
+        "entryId": 3871956,
+        "total": 877
       },
       {
-        "rank": 51,
-        "entryId": 2693634,
-        "total": 844
+        "rank": 49,
+        "entryId": 7266771,
+        "total": 877
       },
       {
         "rank": 52,
-        "entryId": 1566898,
-        "total": 844
+        "entryId": 2693634,
+        "total": 876
       },
       {
         "rank": 53,
-        "entryId": 68808,
-        "total": 844
+        "entryId": 226013,
+        "total": 876
       },
       {
         "rank": 53,
-        "entryId": 1462105,
-        "total": 844
+        "entryId": 587077,
+        "total": 876
       },
       {
-        "rank": 55,
-        "entryId": 914,
-        "total": 844
+        "rank": 53,
+        "entryId": 4207620,
+        "total": 876
       },
       {
         "rank": 56,
-        "entryId": 5454446,
-        "total": 844
+        "entryId": 792185,
+        "total": 876
       },
       {
-        "rank": 57,
-        "entryId": 7016222,
-        "total": 843
+        "rank": 56,
+        "entryId": 3383383,
+        "total": 876
       },
       {
-        "rank": 58,
-        "entryId": 42821,
-        "total": 843
+        "rank": 56,
+        "entryId": 5689675,
+        "total": 876
       },
       {
-        "rank": 58,
-        "entryId": 250692,
-        "total": 843
+        "rank": 59,
+        "entryId": 54864,
+        "total": 876
       },
       {
-        "rank": 58,
-        "entryId": 2325435,
-        "total": 843
-      },
-      {
-        "rank": 61,
-        "entryId": 6530,
-        "total": 843
+        "rank": 59,
+        "entryId": 459061,
+        "total": 876
       },
       {
         "rank": 61,
-        "entryId": 38834,
-        "total": 843
+        "entryId": 1844550,
+        "total": 876
       },
       {
-        "rank": 61,
-        "entryId": 1237474,
-        "total": 843
+        "rank": 62,
+        "entryId": 1120807,
+        "total": 875
       },
       {
-        "rank": 61,
-        "entryId": 2202851,
-        "total": 843
+        "rank": 63,
+        "entryId": 409592,
+        "total": 875
       },
       {
-        "rank": 65,
-        "entryId": 2189376,
-        "total": 842
+        "rank": 64,
+        "entryId": 16124,
+        "total": 875
+      },
+      {
+        "rank": 64,
+        "entryId": 3338716,
+        "total": 875
       },
       {
         "rank": 66,
-        "entryId": 426058,
-        "total": 842
+        "entryId": 3783180,
+        "total": 875
       },
       {
         "rank": 66,
-        "entryId": 7644883,
-        "total": 842
+        "entryId": 3964769,
+        "total": 875
       },
       {
-        "rank": 68,
-        "entryId": 2493,
-        "total": 842
+        "rank": 66,
+        "entryId": 4690867,
+        "total": 875
       },
       {
         "rank": 69,
-        "entryId": 4737455,
-        "total": 842
+        "entryId": 4566634,
+        "total": 874
       },
       {
         "rank": 70,
-        "entryId": 307262,
-        "total": 841
+        "entryId": 473277,
+        "total": 874
       },
       {
-        "rank": 71,
-        "entryId": 7701,
-        "total": 841
-      },
-      {
-        "rank": 72,
-        "entryId": 2206786,
-        "total": 841
+        "rank": 70,
+        "entryId": 4133472,
+        "total": 874
       },
       {
         "rank": 72,
-        "entryId": 6474926,
-        "total": 841
+        "entryId": 6530,
+        "total": 874
       },
       {
-        "rank": 74,
-        "entryId": 58185,
-        "total": 841
+        "rank": 72,
+        "entryId": 49526,
+        "total": 874
       },
       {
-        "rank": 74,
-        "entryId": 903133,
-        "total": 841
+        "rank": 72,
+        "entryId": 615371,
+        "total": 874
       },
       {
-        "rank": 74,
-        "entryId": 6937378,
-        "total": 841
+        "rank": 72,
+        "entryId": 1243076,
+        "total": 874
+      },
+      {
+        "rank": 72,
+        "entryId": 2419913,
+        "total": 874
       },
       {
         "rank": 77,
-        "entryId": 1120807,
-        "total": 840
+        "entryId": 536939,
+        "total": 874
       },
       {
         "rank": 78,
-        "entryId": 330225,
-        "total": 840
+        "entryId": 4980353,
+        "total": 873
       },
       {
-        "rank": 78,
-        "entryId": 645428,
-        "total": 840
+        "rank": 79,
+        "entryId": 2721176,
+        "total": 873
       },
       {
-        "rank": 78,
-        "entryId": 1937640,
-        "total": 840
+        "rank": 80,
+        "entryId": 15823,
+        "total": 873
       },
       {
-        "rank": 78,
-        "entryId": 5083767,
-        "total": 840
+        "rank": 80,
+        "entryId": 1404606,
+        "total": 873
       },
       {
         "rank": 82,
-        "entryId": 7580288,
-        "total": 840
+        "entryId": 52087,
+        "total": 873
       },
       {
         "rank": 83,
-        "entryId": 558174,
-        "total": 840
+        "entryId": 413361,
+        "total": 873
       },
       {
         "rank": 83,
-        "entryId": 1353908,
-        "total": 840
+        "entryId": 433296,
+        "total": 873
       },
       {
         "rank": 83,
-        "entryId": 8377701,
-        "total": 840
+        "entryId": 1237474,
+        "total": 873
       },
       {
         "rank": 86,
-        "entryId": 774358,
-        "total": 840
+        "entryId": 5454446,
+        "total": 873
       },
       {
         "rank": 86,
-        "entryId": 1845900,
-        "total": 840
+        "entryId": 7772816,
+        "total": 873
       },
       {
         "rank": 88,
         "entryId": 2760624,
-        "total": 840
+        "total": 873
       },
       {
         "rank": 89,
-        "entryId": 8709,
-        "total": 839
+        "entryId": 3218433,
+        "total": 872
       },
       {
-        "rank": 89,
-        "entryId": 4513188,
-        "total": 839
-      },
-      {
-        "rank": 91,
-        "entryId": 15823,
-        "total": 839
-      },
-      {
-        "rank": 91,
+        "rank": 90,
         "entryId": 106739,
-        "total": 839
+        "total": 872
       },
       {
-        "rank": 93,
-        "entryId": 21354,
-        "total": 839
+        "rank": 90,
+        "entryId": 330225,
+        "total": 872
       },
       {
-        "rank": 93,
-        "entryId": 567554,
-        "total": 839
+        "rank": 90,
+        "entryId": 470984,
+        "total": 872
       },
       {
-        "rank": 93,
-        "entryId": 742971,
-        "total": 839
+        "rank": 90,
+        "entryId": 7644883,
+        "total": 872
       },
       {
-        "rank": 96,
-        "entryId": 433296,
-        "total": 839
+        "rank": 94,
+        "entryId": 68808,
+        "total": 872
       },
       {
-        "rank": 96,
-        "entryId": 970129,
-        "total": 839
+        "rank": 94,
+        "entryId": 185250,
+        "total": 872
       },
       {
-        "rank": 96,
-        "entryId": 2759830,
-        "total": 839
+        "rank": 94,
+        "entryId": 293389,
+        "total": 872
       },
       {
-        "rank": 96,
-        "entryId": 4713363,
-        "total": 839
+        "rank": 94,
+        "entryId": 2852547,
+        "total": 872
       },
       {
-        "rank": 96,
-        "entryId": 5382386,
-        "total": 839
+        "rank": 94,
+        "entryId": 5741202,
+        "total": 872
+      },
+      {
+        "rank": 94,
+        "entryId": 6474926,
+        "total": 872
+      },
+      {
+        "rank": 94,
+        "entryId": 7580288,
+        "total": 872
       }
     ]
   }
