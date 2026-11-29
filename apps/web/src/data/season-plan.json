@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "modelVersion": "8.23",
-  "generatedAt": "2026-11-29T17:00:11.946856Z",
+  "generatedAt": "2026-11-29T17:22:21.073099Z",
   "season": "2026-27",
   "recordSeason": "2026-27",
   "basis": "opening squad, fixture-adjusted projections, solved in overlapping windows and committed 26 gameweeks deep",
@@ -20,7 +20,7 @@
       "chip": "Wildcard",
       "half": "first",
       "gain": 12.42,
-      "ceiling": 15.25,
+      "ceiling": 15.24,
       "note": "Rebuilding in gameweek 13 is worth 12.4 over the season, because the weeks before it no longer have to leave a squad that still works afterwards; the legal fifteen changes 2 players between xPts3 and xPts5, which is under the 20 a chip wants, but an unplayed chip expires at nothing"
     },
     {
@@ -28,7 +28,7 @@
       "chip": "Free Hit",
       "half": "first",
       "gain": 0.0,
-      "ceiling": 2.5,
+      "ceiling": 2.52,
       "note": "The best temporary squad moves only 9 of the fifteen; a Free Hit needs 10 or more changes."
     },
     {
@@ -76,7 +76,7 @@
       "chip": "Wildcard",
       "half": "second",
       "gain": 12.42,
-      "ceiling": 7.0,
+      "ceiling": 7.35,
       "note": "Rebuilding in gameweek 33 is worth 12.4 over the season, because the weeks before it no longer have to leave a squad that still works afterwards; the legal fifteen changes 3 players between xPts3 and xPts5, which is under the 20 a chip wants, but an unplayed chip expires at nothing"
     }
   ],
