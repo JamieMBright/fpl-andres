@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-11-29T03:01:46.064862Z",
+  "generatedAt": "2026-11-29T13:18:49.691111Z",
   "season": "2026-27",
   "events": [
     {
@@ -5009,29 +5009,29 @@
       ]
     },
     {
-      "generatedAt": "2026-11-29T03:01:46.064862Z",
+      "generatedAt": "2026-11-29T13:18:49.691111Z",
       "event": 12,
       "modelVersion": "8.23",
       "evidence": {
         "frozenRevision": "c552497546b0f7fd65bf2f71f1425cbf03dac73b",
         "frozenAt": "2026-11-24T14:54:10+00:00",
-        "liveSourceHash": "sha256:9d1e7c8a812981ea8d498779e99e47ec3e32f63ffc60d61282d642daee99b3d6",
-        "liveCapturedAt": "2026-11-29T03:01:46.064862Z",
+        "liveSourceHash": "sha256:8e1c519f1bf4727f85b9a5fee161ff7e3788ae3b6dec84b76fc4e511a24409af",
+        "liveCapturedAt": "2026-11-29T13:18:49.691111Z",
         "level": "observed"
       },
       "complete": false,
       "field": "probabilitySixtyMinutesAsShipped",
       "population": {
         "count": 674,
-        "brier": 0.184754,
-        "logLoss": 0.830609,
+        "brier": 0.17249,
+        "logLoss": 0.758545,
         "meanForecast": 0.309898,
-        "actualStartRate": 0.130564
+        "actualStartRate": 0.163205
       },
       "topEleven": {
-        "hits": 74,
-        "actualStarters": 88,
-        "recall": 0.840909
+        "hits": 89,
+        "actualStarters": 110,
+        "recall": 0.809091
       },
       "clubs": [
         {
@@ -5347,6 +5347,96 @@
           ]
         },
         {
+          "club": "EVE",
+          "count": 25,
+          "brier": 0.240804,
+          "logLoss": 0.803801,
+          "meanForecast": 0.39704,
+          "actualStartRate": 0.44,
+          "topElevenHits": 6,
+          "actualStarters": 11,
+          "topElevenRecall": 0.545455,
+          "selected": [
+            {
+              "elementId": 226,
+              "probability": 0.999,
+              "started": true
+            },
+            {
+              "elementId": 236,
+              "probability": 0.999,
+              "started": true
+            },
+            {
+              "elementId": 244,
+              "probability": 0.998,
+              "started": false
+            },
+            {
+              "elementId": 249,
+              "probability": 0.998,
+              "started": true
+            },
+            {
+              "elementId": 233,
+              "probability": 0.908,
+              "started": true
+            },
+            {
+              "elementId": 239,
+              "probability": 0.908,
+              "started": true
+            },
+            {
+              "elementId": 230,
+              "probability": 0.907,
+              "started": true
+            },
+            {
+              "elementId": 242,
+              "probability": 0.726,
+              "started": false
+            },
+            {
+              "elementId": 246,
+              "probability": 0.726,
+              "started": false
+            },
+            {
+              "elementId": 209,
+              "probability": 0.455,
+              "started": false
+            },
+            {
+              "elementId": 649,
+              "probability": 0.453,
+              "started": false
+            }
+          ],
+          "missedStarters": [
+            {
+              "elementId": 232,
+              "probability": 0.272
+            },
+            {
+              "elementId": 231,
+              "probability": 0.092
+            },
+            {
+              "elementId": 247,
+              "probability": 0.092
+            },
+            {
+              "elementId": 238,
+              "probability": 0.273
+            },
+            {
+              "elementId": 245,
+              "probability": 0.092
+            }
+          ]
+        },
+        {
           "club": "IPS",
           "count": 36,
           "brier": 0.066497,
@@ -5491,6 +5581,84 @@
             {
               "elementId": 339,
               "probability": 0.181
+            }
+          ]
+        },
+        {
+          "club": "LIV",
+          "count": 36,
+          "brier": 0.081045,
+          "logLoss": 0.232845,
+          "meanForecast": 0.310917,
+          "actualStartRate": 0.305556,
+          "topElevenHits": 9,
+          "actualStarters": 11,
+          "topElevenRecall": 0.818182,
+          "selected": [
+            {
+              "elementId": 356,
+              "probability": 0.999,
+              "started": true
+            },
+            {
+              "elementId": 350,
+              "probability": 0.998,
+              "started": true
+            },
+            {
+              "elementId": 366,
+              "probability": 0.998,
+              "started": true
+            },
+            {
+              "elementId": 362,
+              "probability": 0.994,
+              "started": true
+            },
+            {
+              "elementId": 358,
+              "probability": 0.908,
+              "started": true
+            },
+            {
+              "elementId": 379,
+              "probability": 0.908,
+              "started": true
+            },
+            {
+              "elementId": 627,
+              "probability": 0.89,
+              "started": true
+            },
+            {
+              "elementId": 372,
+              "probability": 0.817,
+              "started": true
+            },
+            {
+              "elementId": 579,
+              "probability": 0.814,
+              "started": false
+            },
+            {
+              "elementId": 368,
+              "probability": 0.723,
+              "started": true
+            },
+            {
+              "elementId": 367,
+              "probability": 0.637,
+              "started": false
+            }
+          ],
+          "missedStarters": [
+            {
+              "elementId": 357,
+              "probability": 0.178
+            },
+            {
+              "elementId": 369,
+              "probability": 0.18
             }
           ]
         },
