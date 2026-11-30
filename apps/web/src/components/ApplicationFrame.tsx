@@ -99,7 +99,11 @@ export function ApplicationFrame() {
       </a>
       <OfflineBanner />
       <header className="site-header">
-        <Link aria-label="FPL Andres home" className="brand" to="/">
+        <Link
+          aria-label="FPL Andres Analysis, not opinion: home"
+          className="brand"
+          to="/"
+        >
           <BielsaBucket />
           <span className="brand-words">
             <strong translate="no">FPL Andres</strong>
