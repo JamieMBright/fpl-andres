@@ -146,6 +146,8 @@ def main(argv: Sequence[str] | None = None) -> int:
         _score_pair(correction, live, allow_partial=args.allow_partial)
         for correction, live in pairs
     ]
+    # Filenames sort lexicographically (gw10 before gw2); the series is chronological.
+    events.sort(key=lambda event: event["event"])
     seasons = {read_json_file(correction).get("season") for correction, _live in pairs}
     if len(seasons) != 1:
         raise ValueError("xStart validation events must belong to one season")
