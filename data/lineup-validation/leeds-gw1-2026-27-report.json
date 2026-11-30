@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-07T22:13:23.347293+00:00",
+  "generatedAt": "2026-11-28T23:54:42.917542+00:00",
   "season": "2026-27",
   "event": 1,
   "fixtureId": 6,
@@ -22,17 +22,17 @@
     "Aaronson"
   ],
   "model_names": [
-    "Bogle",
     "Justin",
     "Ampadu",
+    "Calvert-Lewin",
     "Trafford",
     "Muharemovi\u0107",
-    "Calvert-Lewin",
-    "Gudmundsson",
     "Tanaka",
+    "Gudmundsson",
     "Elvedi",
+    "Okafor",
     "Stach",
-    "Okafor"
+    "Wilson"
   ],
   "overlap": 8,
   "actual_names": [
@@ -50,97 +50,92 @@
   ],
   "actual_overlap": 10,
   "model_actual_overlap": 7,
-  "brier_score": 0.14040432258064514,
+  "brier_score": 0.19411235483870967,
   "players": [
     {
       "elementId": 385,
       "name": "Trafford",
-      "startProbability": 0.998
-    },
-    {
-      "elementId": 330,
-      "name": "Bogle",
-      "startProbability": 0.998
+      "startProbability": 0.999
     },
     {
       "elementId": 332,
       "name": "Justin",
-      "startProbability": 0.998
+      "startProbability": 0.999
     },
     {
       "elementId": 338,
       "name": "Ampadu",
-      "startProbability": 0.998
-    },
-    {
-      "elementId": 334,
-      "name": "Muharemovi\u0107",
-      "startProbability": 0.993
+      "startProbability": 0.999
     },
     {
       "elementId": 346,
       "name": "Calvert-Lewin",
-      "startProbability": 0.993
+      "startProbability": 0.999
     },
     {
-      "elementId": 331,
-      "name": "Gudmundsson",
-      "startProbability": 0.799
+      "elementId": 334,
+      "name": "Muharemovi\u0107",
+      "startProbability": 0.994
     },
     {
       "elementId": 345,
       "name": "Tanaka",
-      "startProbability": 0.799
+      "startProbability": 0.833
+    },
+    {
+      "elementId": 331,
+      "name": "Gudmundsson",
+      "startProbability": 0.829
     },
     {
       "elementId": 598,
       "name": "Elvedi",
-      "startProbability": 0.697
-    },
-    {
-      "elementId": 335,
-      "name": "Stach",
-      "startProbability": 0.691
+      "startProbability": 0.748
     },
     {
       "elementId": 336,
       "name": "Okafor",
-      "startProbability": 0.593
+      "startProbability": 0.665
+    },
+    {
+      "elementId": 335,
+      "name": "Stach",
+      "startProbability": 0.583
     },
     {
       "elementId": 260,
       "name": "Wilson",
-      "startProbability": 0.302
+      "startProbability": 0.251
     },
     {
       "elementId": 327,
       "name": "Bijol",
-      "startProbability": 0.3
-    },
-    {
-      "elementId": 337,
-      "name": "Aaronson",
-      "startProbability": 0.3
-    },
-    {
-      "elementId": 329,
-      "name": "Rodon",
-      "startProbability": 0.197
-    },
-    {
-      "elementId": 343,
-      "name": "James",
-      "startProbability": 0.102
-    },
-    {
-      "elementId": 347,
-      "name": "Nmecha",
-      "startProbability": 0.099
+      "startProbability": 0.25
     },
     {
       "elementId": 339,
       "name": "Longstaff",
-      "startProbability": 0.098
+      "startProbability": 0.25
+    },
+    {
+      "elementId": 337,
+      "name": "Aaronson",
+      "startProbability": 0.25
+    },
+    {
+      "elementId": 329,
+      "name": "Rodon",
+      "startProbability": 0.165
+    },
+    {
+      "elementId": 343,
+      "name": "James",
+      "startProbability": 0.084
+    },
+    {
+      "elementId": 347,
+      "name": "Nmecha",
+      "startProbability": 0.084
     },
     {
       "elementId": 641,
@@ -180,6 +175,11 @@
     {
       "elementId": 326,
       "name": "Perri",
+      "startProbability": 0.0
+    },
+    {
+      "elementId": 330,
+      "name": "Bogle",
       "startProbability": 0.0
     },
     {
