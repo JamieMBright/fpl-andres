@@ -1,6 +1,6 @@
 {
   "schemaVersion": 7,
-  "generatedAt": "2026-12-04T15:17:50.914736Z",
+  "generatedAt": "2026-12-04T16:58:17.745785Z",
   "recordSeason": "2026-27",
   "events": [
     14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32,
@@ -483,7 +483,7 @@
       }
     ],
     "sourceReference": "FPL rules page, Transfers section",
-    "dataAvailableAt": "2026-12-04T15:17:50.914736Z",
+    "dataAvailableAt": "2026-12-04T16:58:17.745785Z",
     "playableStartRate": 0.35,
     "transferMarginPoints": 0.5
   },
@@ -27837,6 +27837,46 @@
       }
     },
     {
+      "id": 634,
+      "code": 613221,
+      "name": "Fernandez-Pardo",
+      "position": "FWD",
+      "positionId": 4,
+      "club": "NEW",
+      "teamId": 17,
+      "priceTenths": 58,
+      "availabilityStatus": "d",
+      "chanceOfPlaying": 75,
+      "basePoints": 0.755,
+      "routes": {
+        "appearance": 0.74,
+        "attacking": 0.017,
+        "bonus": 0.004,
+        "yellowCards": -0.004,
+        "penaltiesMissed": -0.002
+      },
+      "startRate": 0.369,
+      "startEvidence": {
+        "sourceStartRate": 0.593,
+        "finalStartRate": 0.369,
+        "observedAppearances": 11,
+        "recentStarts": 4,
+        "recentMatches": 11,
+        "recentMinutes": 318,
+        "appearanceSource": "currentSeasonLineup",
+        "lineupAdjustment": -0.224,
+        "marketAdjustment": 0.0,
+        "availabilityAdjustment": 0.0
+      },
+      "squadNumber": null,
+      "rated": false,
+      "depthRank": 2,
+      "evidence": {
+        "all": "currentSeasonRoutes",
+        "appearance": "currentSeasonLineup"
+      }
+    },
+    {
       "id": 632,
       "code": 626751,
       "name": "Ansah",
@@ -29214,40 +29254,6 @@
       "squadNumber": null,
       "rated": false,
       "depthRank": 5,
-      "evidence": {
-        "all": "currentSeasonRoutes",
-        "appearance": "fplAvailability"
-      }
-    },
-    {
-      "id": 634,
-      "code": 613221,
-      "name": "Fernandez-Pardo",
-      "position": "FWD",
-      "positionId": 4,
-      "club": "NEW",
-      "teamId": 17,
-      "priceTenths": 58,
-      "availabilityStatus": "i",
-      "chanceOfPlaying": 0,
-      "basePoints": 0,
-      "routes": {},
-      "startRate": 0.0,
-      "startEvidence": {
-        "sourceStartRate": 0.593,
-        "finalStartRate": 0.0,
-        "observedAppearances": 11,
-        "recentStarts": 4,
-        "recentMatches": 11,
-        "recentMinutes": 318,
-        "appearanceSource": "fplAvailability",
-        "lineupAdjustment": -0.224,
-        "marketAdjustment": 0.0,
-        "availabilityAdjustment": -0.369
-      },
-      "squadNumber": null,
-      "rated": false,
-      "depthRank": 2,
       "evidence": {
         "all": "currentSeasonRoutes",
         "appearance": "fplAvailability"
