@@ -1,6 +1,6 @@
 {
   "schemaVersion": 7,
-  "generatedAt": "2026-12-05T16:44:58.331374Z",
+  "generatedAt": "2026-12-05T17:05:03.863266Z",
   "recordSeason": "2026-27",
   "events": [
     15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33,
@@ -309,7 +309,7 @@
       }
     ],
     "sourceReference": "FPL rules page, Transfers section",
-    "dataAvailableAt": "2026-12-05T16:44:58.331374Z",
+    "dataAvailableAt": "2026-12-05T17:05:03.863266Z",
     "playableStartRate": 0.35,
     "transferMarginPoints": 0.5
   },
@@ -5555,6 +5555,51 @@
       }
     },
     {
+      "id": 650,
+      "code": 442299,
+      "name": "Affengruber",
+      "position": "DEF",
+      "positionId": 2,
+      "club": "FUL",
+      "teamId": 10,
+      "priceTenths": 45,
+      "availabilityStatus": "a",
+      "chanceOfPlaying": 100,
+      "basePoints": 3.489,
+      "routes": {
+        "appearance": 1.802,
+        "attacking": 0.008,
+        "cleanSheet": 1.084,
+        "bonus": 0.004,
+        "conceding": -0.182,
+        "yellowCards": -0.103,
+        "redCards": -0.018,
+        "defensiveContribution": 0.894
+      },
+      "startRate": 0.902,
+      "startEvidence": {
+        "sourceStartRate": 0.568,
+        "finalStartRate": 0.902,
+        "observedAppearances": 11,
+        "recentStarts": 10,
+        "recentMatches": 11,
+        "recentMinutes": 900,
+        "appearanceSource": "currentSeasonLineup",
+        "lineupAdjustment": 0.334,
+        "marketAdjustment": 0.0,
+        "availabilityAdjustment": 0.0
+      },
+      "squadNumber": null,
+      "rated": false,
+      "depthRank": 2,
+      "evidence": {
+        "all": "currentSeasonRoutes",
+        "appearance": "currentSeasonLineup",
+        "yellowCards": "marketCards",
+        "redCards": "marketCards"
+      }
+    },
+    {
       "id": 586,
       "code": 606930,
       "name": "Mendy",
@@ -5591,51 +5636,6 @@
       },
       "squadNumber": null,
       "rated": true,
-      "depthRank": 2,
-      "evidence": {
-        "all": "currentSeasonRoutes",
-        "appearance": "currentSeasonLineup",
-        "yellowCards": "marketCards",
-        "redCards": "marketCards"
-      }
-    },
-    {
-      "id": 650,
-      "code": 442299,
-      "name": "Affengruber",
-      "position": "DEF",
-      "positionId": 2,
-      "club": "FUL",
-      "teamId": 10,
-      "priceTenths": 45,
-      "availabilityStatus": "a",
-      "chanceOfPlaying": 100,
-      "basePoints": 3.393,
-      "routes": {
-        "appearance": 1.811,
-        "attacking": 0.005,
-        "cleanSheet": 1.082,
-        "bonus": 0.002,
-        "conceding": -0.186,
-        "yellowCards": -0.213,
-        "redCards": -0.007,
-        "defensiveContribution": 0.899
-      },
-      "startRate": 0.91,
-      "startEvidence": {
-        "sourceStartRate": 0.947,
-        "finalStartRate": 0.91,
-        "observedAppearances": 11,
-        "recentStarts": 10,
-        "recentMatches": 11,
-        "recentMinutes": 900,
-        "appearanceSource": "currentSeasonLineup",
-        "lineupAdjustment": -0.037,
-        "marketAdjustment": 0.0,
-        "availabilityAdjustment": 0.0
-      },
-      "squadNumber": null,
-      "rated": false,
       "depthRank": 2,
       "evidence": {
         "all": "currentSeasonRoutes",
@@ -5780,6 +5780,51 @@
       }
     },
     {
+      "id": 656,
+      "code": 566213,
+      "name": "Mfuni",
+      "position": "DEF",
+      "positionId": 2,
+      "club": "COV",
+      "teamId": 7,
+      "priceTenths": 40,
+      "availabilityStatus": "a",
+      "chanceOfPlaying": null,
+      "basePoints": 3.237,
+      "routes": {
+        "appearance": 1.393,
+        "attacking": 0.594,
+        "cleanSheet": 0.799,
+        "bonus": 0.102,
+        "conceding": -0.297,
+        "yellowCards": -0.119,
+        "redCards": -0.021,
+        "defensiveContribution": 0.786
+      },
+      "startRate": 0.599,
+      "startEvidence": {
+        "sourceStartRate": 0.568,
+        "finalStartRate": 0.599,
+        "observedAppearances": 10,
+        "recentStarts": 6,
+        "recentMatches": 10,
+        "recentMinutes": 577,
+        "appearanceSource": "currentSeasonLineup",
+        "lineupAdjustment": 0.031,
+        "marketAdjustment": 0.0,
+        "availabilityAdjustment": 0.0
+      },
+      "squadNumber": null,
+      "rated": false,
+      "depthRank": 2,
+      "evidence": {
+        "all": "currentSeasonRoutes",
+        "appearance": "currentSeasonLineup",
+        "yellowCards": "marketCards",
+        "redCards": "marketCards"
+      }
+    },
+    {
       "id": 173,
       "code": 461102,
       "name": "Thomas",
@@ -5816,51 +5861,6 @@
       },
       "squadNumber": null,
       "rated": true,
-      "depthRank": 2,
-      "evidence": {
-        "all": "currentSeasonRoutes",
-        "appearance": "currentSeasonLineup",
-        "yellowCards": "marketCards",
-        "redCards": "marketCards"
-      }
-    },
-    {
-      "id": 656,
-      "code": 566213,
-      "name": "Mfuni",
-      "position": "DEF",
-      "positionId": 2,
-      "club": "COV",
-      "teamId": 7,
-      "priceTenths": 40,
-      "availabilityStatus": "a",
-      "chanceOfPlaying": null,
-      "basePoints": 3.143,
-      "routes": {
-        "appearance": 1.403,
-        "attacking": 0.591,
-        "cleanSheet": 0.797,
-        "bonus": 0.099,
-        "conceding": -0.302,
-        "yellowCards": -0.23,
-        "redCards": -0.007,
-        "defensiveContribution": 0.792
-      },
-      "startRate": 0.608,
-      "startEvidence": {
-        "sourceStartRate": 0.947,
-        "finalStartRate": 0.608,
-        "observedAppearances": 10,
-        "recentStarts": 6,
-        "recentMatches": 10,
-        "recentMinutes": 577,
-        "appearanceSource": "currentSeasonLineup",
-        "lineupAdjustment": -0.339,
-        "marketAdjustment": 0.0,
-        "availabilityAdjustment": 0.0
-      },
-      "squadNumber": null,
-      "rated": false,
       "depthRank": 2,
       "evidence": {
         "all": "currentSeasonRoutes",
@@ -8836,8 +8836,8 @@
       "club": "MUN",
       "teamId": 16,
       "priceTenths": 48,
-      "availabilityStatus": "a",
-      "chanceOfPlaying": 100,
+      "availabilityStatus": "d",
+      "chanceOfPlaying": 75,
       "basePoints": 0.896,
       "routes": {
         "appearance": 1.23,
@@ -10625,26 +10625,26 @@
       "priceTenths": 40,
       "availabilityStatus": "a",
       "chanceOfPlaying": null,
-      "basePoints": 0.046,
+      "basePoints": 0.045,
       "routes": {
-        "appearance": 0.029,
-        "attacking": 0.005,
-        "cleanSheet": 0.013,
-        "bonus": 0.001,
-        "conceding": -0.007,
-        "yellowCards": -0.004,
-        "defensiveContribution": 0.009
+        "appearance": 0.021,
+        "attacking": 0.006,
+        "cleanSheet": 0.014,
+        "bonus": 0.003,
+        "conceding": -0.003,
+        "yellowCards": -0.001,
+        "defensiveContribution": 0.005
       },
-      "startRate": 0.018,
+      "startRate": 0.011,
       "startEvidence": {
-        "sourceStartRate": 0.947,
-        "finalStartRate": 0.018,
+        "sourceStartRate": 0.568,
+        "finalStartRate": 0.011,
         "observedAppearances": 13,
         "recentStarts": 0,
         "recentMatches": 13,
         "recentMinutes": 0,
         "appearanceSource": "currentSeasonLineup",
-        "lineupAdjustment": -0.929,
+        "lineupAdjustment": -0.557,
         "marketAdjustment": 0.0,
         "availabilityAdjustment": 0.0
       },
@@ -11905,16 +11905,16 @@
       "routes": {},
       "startRate": 0.0,
       "startEvidence": {
-        "sourceStartRate": 0.947,
+        "sourceStartRate": 0.568,
         "finalStartRate": 0.0,
         "observedAppearances": 13,
         "recentStarts": 0,
         "recentMatches": 13,
         "recentMinutes": 0,
         "appearanceSource": "fplAvailability",
-        "lineupAdjustment": -0.929,
+        "lineupAdjustment": -0.557,
         "marketAdjustment": 0.0,
-        "availabilityAdjustment": -0.018
+        "availabilityAdjustment": -0.011
       },
       "squadNumber": null,
       "rated": false,
@@ -11973,16 +11973,16 @@
       "routes": {},
       "startRate": 0.0,
       "startEvidence": {
-        "sourceStartRate": 0.947,
+        "sourceStartRate": 0.568,
         "finalStartRate": 0.0,
         "observedAppearances": 13,
         "recentStarts": 0,
         "recentMatches": 13,
         "recentMinutes": 0,
         "appearanceSource": "fplAvailability",
-        "lineupAdjustment": -0.929,
+        "lineupAdjustment": -0.557,
         "marketAdjustment": 0.0,
-        "availabilityAdjustment": -0.018
+        "availabilityAdjustment": -0.011
       },
       "squadNumber": null,
       "rated": false,
@@ -25855,6 +25855,47 @@
       }
     },
     {
+      "id": 295,
+      "code": 169432,
+      "name": "McBurnie",
+      "position": "FWD",
+      "positionId": 4,
+      "club": "HUL",
+      "teamId": 11,
+      "priceTenths": 56,
+      "availabilityStatus": "a",
+      "chanceOfPlaying": 100,
+      "basePoints": 5.454,
+      "routes": {
+        "appearance": 1.962,
+        "attacking": 2.717,
+        "bonus": 0.906,
+        "yellowCards": -0.131
+      },
+      "startRate": 0.981,
+      "startEvidence": {
+        "sourceStartRate": 0.0,
+        "finalStartRate": 0.981,
+        "observedAppearances": 13,
+        "recentStarts": 13,
+        "recentMatches": 13,
+        "recentMinutes": 1149,
+        "appearanceSource": "currentSeasonLineup",
+        "lineupAdjustment": 0.981,
+        "marketAdjustment": 0.0,
+        "availabilityAdjustment": 0.0
+      },
+      "squadNumber": null,
+      "rated": true,
+      "depthRank": 1,
+      "evidence": {
+        "all": "currentSeasonRoutes",
+        "appearance": "currentSeasonLineup",
+        "yellowCards": "marketCards",
+        "redCards": "marketCards"
+      }
+    },
+    {
       "id": 379,
       "code": 219168,
       "name": "Isak",
@@ -26660,24 +26701,24 @@
       "priceTenths": 55,
       "availabilityStatus": "a",
       "chanceOfPlaying": null,
-      "basePoints": 1.671,
+      "basePoints": 1.681,
       "routes": {
         "appearance": 1.105,
-        "attacking": 0.736,
-        "bonus": 0.011,
-        "yellowCards": -0.166,
-        "redCards": -0.015
+        "attacking": 0.728,
+        "bonus": 0.006,
+        "yellowCards": -0.132,
+        "redCards": -0.026
       },
-      "startRate": 0.106,
+      "startRate": 0.105,
       "startEvidence": {
-        "sourceStartRate": 0.782,
-        "finalStartRate": 0.106,
+        "sourceStartRate": 0.74,
+        "finalStartRate": 0.105,
         "observedAppearances": 11,
         "recentStarts": 1,
         "recentMatches": 11,
         "recentMinutes": 278,
         "appearanceSource": "currentSeasonLineup",
-        "lineupAdjustment": -0.676,
+        "lineupAdjustment": -0.635,
         "marketAdjustment": 0.0,
         "availabilityAdjustment": 0.0
       },
@@ -27558,6 +27599,48 @@
       }
     },
     {
+      "id": 594,
+      "code": 538007,
+      "name": "David",
+      "position": "FWD",
+      "positionId": 4,
+      "club": "BHA",
+      "teamId": 5,
+      "priceTenths": 59,
+      "availabilityStatus": "a",
+      "chanceOfPlaying": null,
+      "basePoints": 0.056,
+      "routes": {
+        "appearance": 0.183,
+        "attacking": 0.014,
+        "bonus": 0.005,
+        "yellowCards": -0.122,
+        "redCards": -0.024
+      },
+      "startRate": 0.014,
+      "startEvidence": {
+        "sourceStartRate": 0.74,
+        "finalStartRate": 0.014,
+        "observedAppearances": 13,
+        "recentStarts": 0,
+        "recentMatches": 13,
+        "recentMinutes": 23,
+        "appearanceSource": "currentSeasonLineup",
+        "lineupAdjustment": -0.726,
+        "marketAdjustment": 0.0,
+        "availabilityAdjustment": 0.0
+      },
+      "squadNumber": null,
+      "rated": false,
+      "depthRank": 1,
+      "evidence": {
+        "all": "currentSeasonRoutes",
+        "appearance": "currentSeasonLineup",
+        "yellowCards": "marketCards",
+        "redCards": "marketCards"
+      }
+    },
+    {
       "id": 664,
       "code": 601767,
       "name": "Salia",
@@ -27594,48 +27677,6 @@
       "evidence": {
         "all": "currentSeasonRoutes",
         "appearance": "currentSeasonLineup"
-      }
-    },
-    {
-      "id": 594,
-      "code": 538007,
-      "name": "David",
-      "position": "FWD",
-      "positionId": 4,
-      "club": "BHA",
-      "teamId": 5,
-      "priceTenths": 59,
-      "availabilityStatus": "a",
-      "chanceOfPlaying": null,
-      "basePoints": 0.044,
-      "routes": {
-        "appearance": 0.184,
-        "attacking": 0.021,
-        "bonus": 0.009,
-        "yellowCards": -0.156,
-        "redCards": -0.014
-      },
-      "startRate": 0.015,
-      "startEvidence": {
-        "sourceStartRate": 0.782,
-        "finalStartRate": 0.015,
-        "observedAppearances": 13,
-        "recentStarts": 0,
-        "recentMatches": 13,
-        "recentMinutes": 23,
-        "appearanceSource": "currentSeasonLineup",
-        "lineupAdjustment": -0.767,
-        "marketAdjustment": 0.0,
-        "availabilityAdjustment": 0.0
-      },
-      "squadNumber": null,
-      "rated": false,
-      "depthRank": 1,
-      "evidence": {
-        "all": "currentSeasonRoutes",
-        "appearance": "currentSeasonLineup",
-        "yellowCards": "marketCards",
-        "redCards": "marketCards"
       }
     },
     {
@@ -28231,42 +28272,6 @@
       "evidence": {
         "all": "currentSeasonRoutes",
         "appearance": "fplAvailability"
-      }
-    },
-    {
-      "id": 295,
-      "code": 169432,
-      "name": "McBurnie",
-      "position": "FWD",
-      "positionId": 4,
-      "club": "HUL",
-      "teamId": 11,
-      "priceTenths": 56,
-      "availabilityStatus": "s",
-      "chanceOfPlaying": 0,
-      "basePoints": 0,
-      "routes": {},
-      "startRate": 0.0,
-      "startEvidence": {
-        "sourceStartRate": 0.0,
-        "finalStartRate": 0.0,
-        "observedAppearances": 13,
-        "recentStarts": 13,
-        "recentMatches": 13,
-        "recentMinutes": 1149,
-        "appearanceSource": "fplAvailability",
-        "lineupAdjustment": 0.981,
-        "marketAdjustment": 0.0,
-        "availabilityAdjustment": -0.981
-      },
-      "squadNumber": null,
-      "rated": true,
-      "depthRank": 1,
-      "evidence": {
-        "all": "currentSeasonRoutes",
-        "appearance": "fplAvailability",
-        "yellowCards": "marketCards",
-        "redCards": "marketCards"
       }
     },
     {
