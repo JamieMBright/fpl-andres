@@ -1,27 +1,27 @@
 {
   "schemaVersion": 2,
   "modelVersion": "8.23",
-  "generatedAt": "2026-12-05T10:45:19.613134Z",
+  "generatedAt": "2026-12-05T11:25:58.558804Z",
   "season": "2026-27",
   "recordSeason": "2026-27",
-  "basis": "opening squad, fixture-adjusted projections, solved in overlapping windows and committed 25 gameweeks deep",
+  "basis": "opening squad, fixture-adjusted projections, solved in overlapping windows and committed 24 gameweeks deep",
   "rulesReference": "FPL rules page, Transfers section",
   "weeklyFreeTransfers": 1,
   "maximumFreeTransfers": 5,
   "transferCostPoints": 4,
-  "firstEvent": 14,
+  "firstEvent": 15,
   "lastEvent": 38,
   "windowsSolved": 7,
   "poolSize": 87,
-  "netExpectedPoints": 1790.28,
+  "netExpectedPoints": 1719.64,
   "chips": [
     {
       "event": null,
-      "chip": "Wildcard",
+      "chip": "Free Hit",
       "half": "first",
       "gain": 0.0,
-      "ceiling": 2.64,
-      "note": "No week in this half rebuilds 5 or more of the fifteen. A rebuild smaller than that is a transfer, and the free transfer makes it without spending the chip."
+      "ceiling": 0.68,
+      "note": "The best temporary squad moves only 7 of the fifteen; a Free Hit needs 10 or more changes."
     },
     {
       "event": 16,
@@ -33,43 +33,35 @@
     },
     {
       "event": null,
-      "chip": "Free Hit",
+      "chip": "Wildcard",
       "half": "first",
       "gain": 0.0,
-      "ceiling": 0.96,
-      "note": "The best temporary squad moves only 8 of the fifteen; a Free Hit needs 10 or more changes."
+      "ceiling": 2.13,
+      "note": "No week in this half rebuilds 5 or more of the fifteen. A rebuild smaller than that is a transfer, and the free transfer makes it without spending the chip."
     },
     {
-      "event": 18,
+      "event": 19,
       "chip": "Bench Boost",
       "half": "first",
-      "gain": 17.15,
-      "ceiling": 33.42,
-      "note": "the bench averages 17.1 and reaches 33.4 if all four have the sort of week they are capable of, the best bench of the first half, which clears the 20 points a chip wants to return"
-    },
-    {
-      "event": null,
-      "chip": "Free Hit",
-      "half": "second",
-      "gain": 0.0,
-      "ceiling": 1.86,
-      "note": "The best temporary squad moves only 9 of the fifteen; a Free Hit needs 10 or more changes."
+      "gain": 20.05,
+      "ceiling": 35.49,
+      "note": "the bench averages 20.1 and reaches 35.5 if all four have the sort of week they are capable of, the best bench of the first half, which clears the 20 points a chip wants to return"
     },
     {
       "event": 26,
       "chip": "Bench Boost",
       "half": "second",
-      "gain": 18.4,
-      "ceiling": 32.39,
-      "note": "the bench averages 18.4 and reaches 32.4 if all four have the sort of week they are capable of, the best bench of the second half, which clears the 20 points a chip wants to return"
+      "gain": 20.65,
+      "ceiling": 40.29,
+      "note": "the bench averages 20.6 and reaches 40.3 if all four have the sort of week they are capable of, the best bench of the second half, which clears the 20 points a chip wants to return"
     },
     {
       "event": null,
-      "chip": "Wildcard",
+      "chip": "Free Hit",
       "half": "second",
       "gain": 0.0,
-      "ceiling": 6.95,
-      "note": "No week in this half rebuilds 5 or more of the fifteen. A rebuild smaller than that is a transfer, and the free transfer makes it without spending the chip."
+      "ceiling": 2.09,
+      "note": "The best temporary squad moves only 8 of the fifteen; a Free Hit needs 10 or more changes."
     },
     {
       "event": 30,
@@ -78,6 +70,14 @@
       "gain": 6.94,
       "ceiling": 15.34,
       "note": "a third copy of Gro\u00df: 6.9 if he returns his average, 15.3 on the sort of afternoon the chip is played for, which under the 20 points that makes a chip worth building around, but an unplayed chip expires at nothing"
+    },
+    {
+      "event": null,
+      "chip": "Wildcard",
+      "half": "second",
+      "gain": 0.0,
+      "ceiling": 5.38,
+      "note": "No week in this half rebuilds 5 or more of the fifteen. A rebuild smaller than that is a transfer, and the free transfer makes it without spending the chip."
     }
   ],
   "dataGaps": {
@@ -135,13 +135,6 @@
       "priceTenths": 63,
       "squadNumber": null
     },
-    "207189": {
-      "name": "Berge",
-      "position": "MID",
-      "club": "FUL",
-      "priceTenths": 48,
-      "squadNumber": null
-    },
     "219168": {
       "name": "Isak",
       "position": "FWD",
@@ -168,6 +161,13 @@
       "position": "DEF",
       "club": "ARS",
       "priceTenths": 82,
+      "squadNumber": null
+    },
+    "249231": {
+      "name": "Lewis-Potter",
+      "position": "MID",
+      "club": "BRE",
+      "priceTenths": 55,
       "squadNumber": null
     },
     "432720": {
@@ -198,13 +198,6 @@
       "priceTenths": 53,
       "squadNumber": null
     },
-    "485055": {
-      "name": "Kinsky",
-      "position": "GKP",
-      "club": "TOT",
-      "priceTenths": 45,
-      "squadNumber": null
-    },
     "494595": {
       "name": "Wirtz",
       "position": "MID",
@@ -233,13 +226,6 @@
       "priceTenths": 51,
       "squadNumber": null
     },
-    "577669": {
-      "name": "Sadiki",
-      "position": "MID",
-      "club": "SUN",
-      "priceTenths": 48,
-      "squadNumber": null
-    },
     "627221": {
       "name": "Cherif",
       "position": "FWD",
@@ -250,102 +236,24 @@
   },
   "gameweeks": [
     {
-      "event": 14,
-      "deadline": "2026-12-05T11:00:00Z",
-      "confidence": "firm",
-      "starters": [
-        154561, 226597, 201658, 191866, 513418, 469142, 465730, 60307, 220627,
-        177815, 201666
-      ],
-      "bench": [432720, 444102, 514254, 223094],
-      "captain": 177815,
-      "viceCaptain": 513418,
-      "transfersIn": [201666],
-      "transfersOut": [494595],
-      "opponents": {
-        "ARS": ["TOT (A)"],
-        "LEE": ["IPS (H)"],
-        "BOU": ["HUL (H)"],
-        "NEW": ["SUN (H)"],
-        "TOT": ["ARS (H)"],
-        "BHA": ["NFO (A)"],
-        "BRE": ["MCI (H)"],
-        "MCI": ["BRE (A)"]
-      },
-      "difficulty": {
-        "ARS": 3.7,
-        "LEE": 1.4,
-        "BOU": 2.7,
-        "NEW": 1.5,
-        "TOT": 4.1,
-        "BHA": 3.0,
-        "BRE": 3.2,
-        "MCI": 5.0
-      },
-      "squadElementIds": [
-        1, 4, 68, 79, 87, 94, 112, 115, 124, 127, 332, 346, 385, 411, 453
-      ],
-      "benchElementIds": [385, 79, 127, 411],
-      "expected": {
-        "154561": 6.3,
-        "432720": 5.87,
-        "226597": 6.52,
-        "201658": 5.15,
-        "201666": 5.12,
-        "220627": 6.68,
-        "444102": 4.54,
-        "469142": 5.64,
-        "465730": 6.79,
-        "191866": 6.42,
-        "177815": 6.08,
-        "223094": 4.0,
-        "60307": 4.83,
-        "513418": 5.22,
-        "514254": 4.47
-      },
-      "ceiling": {
-        "154561": 10.81,
-        "432720": 11.17,
-        "226597": 10.35,
-        "201658": 8.13,
-        "201666": 9.23,
-        "220627": 11.83,
-        "444102": 6.62,
-        "469142": 7.73,
-        "465730": 15.66,
-        "191866": 9.95,
-        "177815": 11.94,
-        "223094": 7.71,
-        "60307": 10.68,
-        "513418": 11.82,
-        "514254": 7.65
-      },
-      "freeTransfersBefore": 1,
-      "paidTransfers": 0,
-      "transferCostPoints": 0,
-      "projectedPoints": 70.83,
-      "netExpectedPoints": 70.83,
-      "bankAfterTenths": 16
-    },
-    {
       "event": 15,
       "deadline": "2026-12-12T13:30:00Z",
-      "confidence": "projected",
+      "confidence": "firm",
       "starters": [
-        154561, 226597, 191866, 513418, 465730, 60307, 514254, 220627, 97032,
+        154561, 226597, 191866, 513418, 469142, 465730, 60307, 514254, 220627,
         223094, 201666
       ],
       "bench": [432720, 201658, 444102, 177815],
       "captain": 223094,
       "viceCaptain": 60307,
-      "transfersIn": [97032],
-      "transfersOut": [469142],
+      "transfersIn": [201666],
+      "transfersOut": [494595],
       "opponents": {
         "ARS": ["BOU (H)"],
         "LEE": ["LIV (A)"],
         "BOU": ["ARS (A)"],
-        "LIV": ["LEE (H)"],
         "NEW": ["IPS (A)"],
+        "TOT": ["HUL (A)"],
         "BHA": ["EVE (H)"],
         "BRE": ["FUL (A)"],
         "MCI": ["CHE (H)"]
@@ -354,14 +262,14 @@
         "ARS": 3.2,
         "LEE": 4.6,
         "BOU": 5.0,
-        "LIV": 3.8,
         "NEW": 2.4,
+        "TOT": 3.9,
         "BHA": 1.7,
         "BRE": 2.5,
         "MCI": 2.6
       },
       "squadElementIds": [
-        1, 4, 68, 79, 87, 94, 115, 124, 127, 332, 346, 356, 385, 411, 453
+        1, 4, 68, 79, 87, 94, 112, 115, 124, 127, 332, 346, 385, 411, 453
       ],
       "benchElementIds": [385, 68, 79, 346],
       "expected": {
@@ -369,10 +277,10 @@
         "432720": 4.99,
         "226597": 6.56,
         "201658": 3.93,
-        "97032": 5.8,
         "201666": 4.48,
         "220627": 4.73,
         "444102": 3.53,
+        "469142": 5.34,
         "465730": 7.81,
         "191866": 6.08,
         "177815": 3.13,
@@ -386,10 +294,10 @@
         "432720": 9.49,
         "226597": 10.41,
         "201658": 6.19,
-        "97032": 10.52,
         "201666": 8.06,
         "220627": 8.39,
         "444102": 5.15,
+        "469142": 7.32,
         "465730": 18.02,
         "191866": 9.42,
         "177815": 6.16,
@@ -401,9 +309,9 @@
       "freeTransfersBefore": 1,
       "paidTransfers": 0,
       "transferCostPoints": 0,
-      "projectedPoints": 70.8,
-      "netExpectedPoints": 70.8,
-      "bankAfterTenths": 4
+      "projectedPoints": 70.33,
+      "netExpectedPoints": 70.33,
+      "bankAfterTenths": 16
     },
     {
       "event": 16,
@@ -416,8 +324,8 @@
       "bench": [432720, 223094, 177815, 201666],
       "captain": 60307,
       "viceCaptain": 201658,
-      "transfersIn": [],
-      "transfersOut": [],
+      "transfersIn": [97032],
+      "transfersOut": [469142],
       "opponents": {
         "ARS": ["MUN (H)"],
         "LEE": ["FUL (H)"],
@@ -554,7 +462,7 @@
         "513418": 11.45,
         "514254": 8.07
       },
-      "freeTransfersBefore": 2,
+      "freeTransfersBefore": 1,
       "paidTransfers": 0,
       "transferCostPoints": 0,
       "projectedPoints": 64.86,
@@ -566,19 +474,20 @@
       "deadline": "2026-12-29T18:00:00Z",
       "confidence": "projected",
       "starters": [
-        154561, 226597, 499604, 201658, 444102, 191866, 513418, 465730, 220627,
-        97032, 219168
+        154561, 226597, 201658, 444102, 191866, 513418, 465730, 220627, 97032,
+        219168, 201666
       ],
       "bench": [432720, 60307, 514254, 177815],
       "captain": 201658,
       "viceCaptain": 444102,
-      "transfersIn": [499604, 219168],
-      "transfersOut": [223094, 201666],
+      "transfersIn": [219168],
+      "transfersOut": [223094],
       "opponents": {
         "ARS": ["FUL (A)"],
         "LEE": ["HUL (A)"],
         "BOU": ["CRY (A)"],
         "LIV": ["AVL (A)"],
+        "NEW": ["NFO (H)"],
         "BHA": ["TOT (A)"],
         "BRE": ["COV (A)"]
       },
@@ -587,20 +496,21 @@
         "LEE": 3.9,
         "BOU": 1.7,
         "LIV": 3.2,
+        "NEW": 1.9,
         "BHA": 3.7,
         "BRE": 2.3
       },
       "squadElementIds": [
-        1, 4, 67, 68, 79, 87, 94, 115, 124, 127, 332, 346, 356, 379, 385
+        1, 4, 68, 79, 87, 94, 115, 124, 127, 332, 346, 356, 379, 385, 453
       ],
       "benchElementIds": [385, 124, 127, 346],
       "expected": {
         "154561": 6.53,
         "432720": 5.43,
-        "499604": 4.89,
         "226597": 6.89,
         "201658": 6.49,
         "97032": 5.05,
+        "201666": 4.51,
         "220627": 5.26,
         "444102": 6.21,
         "465730": 6.35,
@@ -614,10 +524,10 @@
       "ceiling": {
         "154561": 11.2,
         "432720": 10.33,
-        "499604": 5.03,
         "226597": 10.94,
         "201658": 10.24,
         "97032": 9.15,
+        "201666": 8.13,
         "220627": 9.32,
         "444102": 9.06,
         "465730": 14.64,
@@ -628,11 +538,11 @@
         "513418": 11.74,
         "514254": 7.03
       },
-      "freeTransfersBefore": 3,
+      "freeTransfersBefore": 2,
       "paidTransfers": 0,
       "transferCostPoints": 0,
-      "projectedPoints": 69.74,
-      "netExpectedPoints": 69.74,
+      "projectedPoints": 69.36,
+      "netExpectedPoints": 69.36,
       "bankAfterTenths": 66
     },
     {
@@ -643,7 +553,7 @@
         154561, 226597, 201658, 191866, 465730, 60307, 514254, 220627, 97032,
         494595, 219168
       ],
-      "bench": [432720, 444102, 499604, 177815],
+      "bench": [432720, 444102, 201666, 177815],
       "captain": 60307,
       "viceCaptain": 219168,
       "transfersIn": [494595],
@@ -653,6 +563,7 @@
         "LEE": ["EVE (H)"],
         "BOU": ["AVL (H)"],
         "LIV": ["COV (H)"],
+        "NEW": ["CHE (A)"],
         "BHA": ["MUN (H)"],
         "BRE": ["CRY (H)"]
       },
@@ -661,20 +572,21 @@
         "LEE": 1.7,
         "BOU": 2.4,
         "LIV": 1.0,
+        "NEW": 3.7,
         "BHA": 1.1,
         "BRE": 1.0
       },
       "squadElementIds": [
-        1, 4, 67, 68, 79, 87, 115, 124, 127, 332, 346, 356, 366, 379, 385
+        1, 4, 68, 79, 87, 115, 124, 127, 332, 346, 356, 366, 379, 385, 453
       ],
-      "benchElementIds": [385, 79, 67, 346],
+      "benchElementIds": [385, 79, 453, 346],
       "expected": {
         "154561": 6.54,
         "432720": 5.87,
-        "499604": 4.56,
         "226597": 7.49,
         "201658": 6.01,
         "97032": 6.56,
+        "201666": 4.33,
         "220627": 6.09,
         "494595": 6.34,
         "444102": 5.57,
@@ -688,10 +600,10 @@
       "ceiling": {
         "154561": 11.21,
         "432720": 11.17,
-        "499604": 4.69,
         "226597": 11.89,
         "201658": 9.48,
         "97032": 11.89,
+        "201666": 7.79,
         "220627": 10.79,
         "494595": 14.75,
         "444102": 8.13,
@@ -714,10 +626,10 @@
       "deadline": "2027-01-05T18:00:00Z",
       "confidence": "projected",
       "starters": [
-        226597, 469142, 465730, 60307, 514254, 220627, 177815, 97032, 494595,
-        219168, 432720
+        226597, 469142, 465730, 60307, 514254, 220627, 97032, 494595, 219168,
+        432720, 201666
       ],
-      "bench": [154561, 201658, 444102, 499604],
+      "bench": [154561, 177815, 201658, 444102],
       "captain": 60307,
       "viceCaptain": 514254,
       "transfersIn": [469142],
@@ -727,6 +639,7 @@
         "LEE": ["MCI (H)"],
         "BOU": ["BHA (A)"],
         "LIV": ["SUN (A)"],
+        "NEW": ["MUN (A)"],
         "TOT": ["FUL (A)"],
         "BHA": ["BOU (H)"]
       },
@@ -735,20 +648,21 @@
         "LEE": 3.2,
         "BOU": 5.0,
         "LIV": 2.2,
+        "NEW": 2.2,
         "TOT": 2.5,
         "BHA": 3.2
       },
       "squadElementIds": [
-        1, 4, 67, 68, 79, 112, 115, 124, 127, 332, 346, 356, 366, 379, 385
+        1, 4, 68, 79, 112, 115, 124, 127, 332, 346, 356, 366, 379, 385, 453
       ],
-      "benchElementIds": [1, 68, 79, 67],
+      "benchElementIds": [1, 346, 68, 79],
       "expected": {
         "154561": 5.43,
         "432720": 5.81,
-        "499604": 2.84,
         "226597": 5.8,
         "201658": 3.78,
         "97032": 6.0,
+        "201666": 4.68,
         "220627": 6.07,
         "494595": 4.68,
         "444102": 3.39,
@@ -762,10 +676,10 @@
       "ceiling": {
         "154561": 9.31,
         "432720": 11.07,
-        "499604": 2.92,
         "226597": 9.21,
         "201658": 5.96,
         "97032": 10.88,
+        "201666": 8.42,
         "220627": 10.76,
         "494595": 10.89,
         "444102": 4.94,
@@ -779,8 +693,8 @@
       "freeTransfersBefore": 2,
       "paidTransfers": 0,
       "transferCostPoints": 0,
-      "projectedPoints": 69.43,
-      "netExpectedPoints": 69.43,
+      "projectedPoints": 69.62,
+      "netExpectedPoints": 69.62,
       "bankAfterTenths": 39
     },
     {
@@ -794,8 +708,8 @@
       "bench": [154561, 60307, 514254, 177815],
       "captain": 494595,
       "viceCaptain": 201658,
-      "transfersIn": [191866],
-      "transfersOut": [465730],
+      "transfersIn": [499604, 191866],
+      "transfersOut": [465730, 201666],
       "opponents": {
         "ARS": ["HUL (A)"],
         "LEE": ["TOT (A)"],
@@ -862,16 +776,16 @@
     {
       "event": 22,
       "deadline": "2027-01-23T13:30:00Z",
-      "confidence": "provisional",
+      "confidence": "projected",
       "starters": [
         154561, 226597, 191866, 469142, 465730, 60307, 514254, 220627, 177815,
         494595, 219168
       ],
-      "bench": [432720, 201658, 444102, 513418],
+      "bench": [432720, 201658, 444102, 499604],
       "captain": 60307,
       "viceCaptain": 219168,
-      "transfersIn": [513418, 465730],
-      "transfersOut": [499604, 97032],
+      "transfersIn": [465730],
+      "transfersOut": [97032],
       "opponents": {
         "ARS": ["NEW (H)"],
         "LEE": ["CHE (H)"],
@@ -891,12 +805,13 @@
         "BRE": 3.2
       },
       "squadElementIds": [
-        1, 4, 68, 79, 87, 94, 112, 115, 124, 127, 332, 346, 366, 379, 385
+        1, 4, 67, 68, 79, 87, 112, 115, 124, 127, 332, 346, 366, 379, 385
       ],
-      "benchElementIds": [385, 68, 79, 94],
+      "benchElementIds": [385, 68, 79, 67],
       "expected": {
         "154561": 6.55,
         "432720": 5.55,
+        "499604": 3.49,
         "226597": 7.24,
         "201658": 4.6,
         "220627": 6.1,
@@ -908,12 +823,12 @@
         "177815": 5.42,
         "219168": 5.64,
         "60307": 6.23,
-        "513418": 3.77,
         "514254": 5.6
       },
       "ceiling": {
         "154561": 11.24,
         "432720": 10.57,
+        "499604": 3.59,
         "226597": 11.5,
         "201658": 7.25,
         "220627": 10.81,
@@ -925,15 +840,14 @@
         "177815": 10.64,
         "219168": 8.22,
         "60307": 13.76,
-        "513418": 8.53,
         "514254": 9.59
       },
-      "freeTransfersBefore": 2,
+      "freeTransfersBefore": 1,
       "paidTransfers": 0,
       "transferCostPoints": 0,
       "projectedPoints": 73.45,
       "netExpectedPoints": 73.45,
-      "bankAfterTenths": 62
+      "bankAfterTenths": 58
     },
     {
       "event": 23,
@@ -943,11 +857,11 @@
         226597, 201658, 191866, 513418, 469142, 465730, 60307, 220627, 494595,
         219168, 432720
       ],
-      "bench": [154561, 444102, 514254, 177815],
+      "bench": [154561, 444102, 177815, 499604],
       "captain": 513418,
       "viceCaptain": 201658,
-      "transfersIn": [],
-      "transfersOut": [],
+      "transfersIn": [513418],
+      "transfersOut": [514254],
       "opponents": {
         "ARS": ["MCI (A)"],
         "LEE": ["COV (A)"],
@@ -967,12 +881,13 @@
         "BRE": 1.1
       },
       "squadElementIds": [
-        1, 4, 68, 79, 87, 94, 112, 115, 124, 127, 332, 346, 366, 379, 385
+        1, 4, 67, 68, 79, 87, 94, 112, 115, 124, 332, 346, 366, 379, 385
       ],
-      "benchElementIds": [1, 79, 127, 346],
+      "benchElementIds": [1, 79, 346, 67],
       "expected": {
         "154561": 4.89,
         "432720": 5.28,
+        "499604": 4.05,
         "226597": 5.15,
         "201658": 5.27,
         "220627": 5.5,
@@ -984,12 +899,12 @@
         "177815": 4.49,
         "219168": 4.83,
         "60307": 5.06,
-        "513418": 5.77,
-        "514254": 4.57
+        "513418": 5.77
       },
       "ceiling": {
         "154561": 8.38,
         "432720": 10.04,
+        "499604": 4.17,
         "226597": 8.17,
         "201658": 8.31,
         "220627": 9.75,
@@ -1001,65 +916,60 @@
         "177815": 8.83,
         "219168": 7.04,
         "60307": 11.2,
-        "513418": 13.05,
-        "514254": 7.83
+        "513418": 13.05
       },
       "freeTransfersBefore": 1,
       "paidTransfers": 0,
       "transferCostPoints": 0,
       "projectedPoints": 67.57,
       "netExpectedPoints": 67.57,
-      "bankAfterTenths": 62
+      "bankAfterTenths": 50
     },
     {
       "event": 24,
       "deadline": "2027-02-06T13:30:00Z",
       "confidence": "provisional",
       "starters": [
-        154561, 226597, 191866, 513418, 469142, 465730, 60307, 514254, 220627,
-        177815, 223094
+        154561, 226597, 201658, 191866, 513418, 469142, 465730, 60307, 514254,
+        220627, 177815
       ],
-      "bench": [432720, 201658, 219168, 577669],
+      "bench": [432720, 219168, 444102, 499604],
       "captain": 60307,
       "viceCaptain": 514254,
-      "transfersIn": [223094, 577669],
-      "transfersOut": [444102, 494595],
+      "transfersIn": [514254],
+      "transfersOut": [494595],
       "opponents": {
         "ARS": ["LIV (H)"],
         "LEE": ["BOU (H)"],
-        "SUN": ["AVL (H)"],
         "BOU": ["LEE (A)"],
         "TOT": ["IPS (A)"],
         "BHA": ["HUL (H)"],
-        "MCI": ["FUL (A)"],
         "BRE": ["NFO (A)"],
         "LIV": ["ARS (A)"]
       },
       "difficulty": {
         "ARS": 4.1,
         "LEE": 3.2,
-        "SUN": 2.4,
         "BOU": 5.0,
         "TOT": 2.4,
         "BHA": 2.7,
-        "MCI": 2.5,
         "BRE": 3.0,
         "LIV": 5.0
       },
       "squadElementIds": [
-        1, 4, 68, 87, 94, 112, 115, 124, 127, 332, 346, 379, 385, 411, 545
+        1, 4, 67, 68, 79, 87, 94, 112, 115, 124, 127, 332, 346, 379, 385
       ],
-      "benchElementIds": [385, 68, 379, 545],
+      "benchElementIds": [385, 379, 79, 67],
       "expected": {
         "154561": 6.18,
         "432720": 5.89,
-        "577669": 2.79,
+        "499604": 2.89,
         "226597": 6.53,
         "201658": 3.82,
         "220627": 6.12,
+        "444102": 3.38,
         "469142": 5.44,
         "465730": 7.59,
-        "223094": 4.79,
         "191866": 5.66,
         "177815": 4.37,
         "219168": 3.59,
@@ -1070,13 +980,13 @@
       "ceiling": {
         "154561": 10.6,
         "432720": 11.22,
-        "577669": 3.34,
+        "499604": 2.97,
         "226597": 10.36,
         "201658": 6.03,
         "220627": 10.84,
+        "444102": 4.94,
         "469142": 7.45,
         "465730": 17.52,
-        "223094": 9.23,
         "191866": 8.76,
         "177815": 8.58,
         "219168": 5.23,
@@ -1084,12 +994,12 @@
         "513418": 8.7,
         "514254": 8.76
       },
-      "freeTransfersBefore": 2,
+      "freeTransfersBefore": 1,
       "paidTransfers": 0,
       "transferCostPoints": 0,
-      "projectedPoints": 66.84,
-      "netExpectedPoints": 66.84,
-      "bankAfterTenths": 4
+      "projectedPoints": 65.88,
+      "netExpectedPoints": 65.88,
+      "bankAfterTenths": 78
     },
     {
       "event": 25,
@@ -1099,7 +1009,7 @@
         226597, 201658, 191866, 513418, 469142, 465730, 60307, 514254, 220627,
         219168, 432720
       ],
-      "bench": [154561, 223094, 177815, 577669],
+      "bench": [154561, 444102, 499604, 177815],
       "captain": 60307,
       "viceCaptain": 513418,
       "transfersIn": [],
@@ -1107,39 +1017,35 @@
       "opponents": {
         "ARS": ["IPS (A)"],
         "LEE": ["EVE (A)"],
-        "SUN": ["HUL (A)"],
         "BOU": ["AVL (A)"],
         "TOT": ["MCI (H)"],
         "BHA": ["MUN (A)"],
-        "MCI": ["TOT (A)"],
         "BRE": ["CRY (A)"],
         "LIV": ["COV (A)"]
       },
       "difficulty": {
         "ARS": 2.4,
         "LEE": 3.2,
-        "SUN": 3.9,
         "BOU": 3.2,
         "TOT": 3.2,
         "BHA": 2.2,
-        "MCI": 3.7,
         "BRE": 1.7,
         "LIV": 2.3
       },
       "squadElementIds": [
-        1, 4, 68, 87, 94, 112, 115, 124, 127, 332, 346, 379, 385, 411, 545
+        1, 4, 67, 68, 79, 87, 94, 112, 115, 124, 127, 332, 346, 379, 385
       ],
-      "benchElementIds": [1, 411, 346, 545],
+      "benchElementIds": [1, 79, 67, 346],
       "expected": {
         "154561": 5.54,
         "432720": 5.89,
-        "577669": 2.52,
+        "499604": 3.67,
         "226597": 6.06,
         "201658": 4.87,
         "220627": 5.81,
+        "444102": 4.49,
         "469142": 5.56,
         "465730": 6.77,
-        "223094": 4.19,
         "191866": 6.19,
         "177815": 3.41,
         "219168": 5.5,
@@ -1150,13 +1056,13 @@
       "ceiling": {
         "154561": 9.49,
         "432720": 11.21,
-        "577669": 3.02,
+        "499604": 3.77,
         "226597": 9.62,
         "201658": 7.68,
         "220627": 10.29,
+        "444102": 6.55,
         "469142": 7.62,
         "465730": 15.62,
-        "223094": 8.07,
         "191866": 9.59,
         "177815": 6.7,
         "219168": 8.02,
@@ -1169,25 +1075,24 @@
       "transferCostPoints": 0,
       "projectedPoints": 70.03,
       "netExpectedPoints": 70.03,
-      "bankAfterTenths": 4
+      "bankAfterTenths": 78
     },
     {
       "event": 26,
       "deadline": "2027-02-20T13:30:00Z",
       "confidence": "provisional",
       "starters": [
-        154561, 226597, 201658, 444102, 191866, 513418, 465730, 60307, 220627,
+        154561, 226597, 499604, 201658, 444102, 191866, 513418, 465730, 220627,
         97032, 223094
       ],
-      "bench": [432720, 177815, 514254, 577669],
+      "bench": [432720, 60307, 177815, 514254],
       "captain": 201658,
       "viceCaptain": 444102,
-      "transfersIn": [444102, 97032],
+      "transfersIn": [97032, 223094],
       "transfersOut": [469142, 219168],
       "opponents": {
         "ARS": ["FUL (H)"],
         "LEE": ["AVL (H)"],
-        "SUN": ["EVE (H)"],
         "BOU": ["CRY (H)"],
         "LIV": ["HUL (H)"],
         "BHA": ["TOT (H)"],
@@ -1197,7 +1102,6 @@
       "difficulty": {
         "ARS": 1.7,
         "LEE": 2.4,
-        "SUN": 1.7,
         "BOU": 1.0,
         "LIV": 2.7,
         "BHA": 2.7,
@@ -1205,13 +1109,13 @@
         "MCI": 2.5
       },
       "squadElementIds": [
-        1, 4, 68, 79, 87, 94, 115, 124, 127, 332, 346, 356, 385, 411, 545
+        1, 4, 67, 68, 79, 87, 94, 115, 124, 127, 332, 346, 356, 385, 411
       ],
-      "benchElementIds": [385, 346, 127, 545],
+      "benchElementIds": [385, 124, 346, 127],
       "expected": {
         "154561": 6.53,
         "432720": 5.87,
-        "577669": 2.88,
+        "499604": 5.44,
         "226597": 7.04,
         "201658": 7.13,
         "97032": 5.98,
@@ -1228,7 +1132,7 @@
       "ceiling": {
         "154561": 11.19,
         "432720": 11.17,
-        "577669": 3.45,
+        "499604": 5.59,
         "226597": 11.17,
         "201658": 11.24,
         "97032": 10.84,
@@ -1245,19 +1149,19 @@
       "freeTransfersBefore": 2,
       "paidTransfers": 0,
       "transferCostPoints": 0,
-      "projectedPoints": 78.34,
-      "netExpectedPoints": 78.34,
-      "bankAfterTenths": 19
+      "projectedPoints": 78.65,
+      "netExpectedPoints": 78.65,
+      "bankAfterTenths": 4
     },
     {
       "event": 27,
       "deadline": "2027-02-27T13:30:00Z",
       "confidence": "provisional",
       "starters": [
-        226597, 201658, 444102, 191866, 465730, 60307, 514254, 220627, 97032,
-        432720, 223094
+        226597, 499604, 201658, 444102, 191866, 465730, 60307, 514254, 220627,
+        97032, 432720
       ],
-      "bench": [154561, 513418, 177815, 577669],
+      "bench": [154561, 223094, 513418, 177815],
       "captain": 60307,
       "viceCaptain": 201658,
       "transfersIn": [],
@@ -1265,7 +1169,6 @@
       "opponents": {
         "ARS": ["MUN (A)"],
         "LEE": ["FUL (A)"],
-        "SUN": ["CRY (A)"],
         "BOU": ["COV (A)"],
         "LIV": ["TOT (A)"],
         "BHA": ["IPS (A)"],
@@ -1275,7 +1178,6 @@
       "difficulty": {
         "ARS": 2.2,
         "LEE": 2.5,
-        "SUN": 1.7,
         "BOU": 2.3,
         "LIV": 3.7,
         "BHA": 2.4,
@@ -1283,13 +1185,13 @@
         "MCI": 3.9
       },
       "squadElementIds": [
-        1, 4, 68, 79, 87, 94, 115, 124, 127, 332, 346, 356, 385, 411, 545
+        1, 4, 67, 68, 79, 87, 94, 115, 124, 127, 332, 346, 356, 385, 411
       ],
-      "benchElementIds": [1, 94, 346, 545],
+      "benchElementIds": [1, 411, 94, 346],
       "expected": {
         "154561": 5.56,
         "432720": 5.87,
-        "577669": 2.94,
+        "499604": 4.35,
         "226597": 6.14,
         "201658": 5.77,
         "97032": 5.37,
@@ -1306,7 +1208,7 @@
       "ceiling": {
         "154561": 9.54,
         "432720": 11.17,
-        "577669": 3.52,
+        "499604": 4.47,
         "226597": 9.75,
         "201658": 9.1,
         "97032": 9.74,
@@ -1323,9 +1225,9 @@
       "freeTransfersBefore": 1,
       "paidTransfers": 0,
       "transferCostPoints": 0,
-      "projectedPoints": 67.47,
-      "netExpectedPoints": 67.47,
-      "bankAfterTenths": 19
+      "projectedPoints": 67.54,
+      "netExpectedPoints": 67.54,
+      "bankAfterTenths": 4
     },
     {
       "event": 28,
@@ -1339,7 +1241,7 @@
       "captain": 513418,
       "viceCaptain": 60307,
       "transfersIn": [494595, 627221],
-      "transfersOut": [177815, 577669],
+      "transfersOut": [499604, 177815],
       "opponents": {
         "ARS": ["CRY (H)"],
         "LEE": ["HUL (H)"],
@@ -1490,21 +1392,20 @@
       "deadline": "2027-03-20T13:30:00Z",
       "confidence": "provisional",
       "starters": [
-        154561, 226597, 191866, 513418, 469142, 465730, 60307, 514254, 220627,
+        154561, 226597, 191866, 513418, 465730, 60307, 514254, 220627, 97032,
         494595, 223094
       ],
       "bench": [432720, 201658, 444102, 627221],
       "captain": 60307,
       "viceCaptain": 223094,
       "transfersIn": [226597],
-      "transfersOut": [97032],
+      "transfersOut": [469142],
       "opponents": {
         "ARS": ["SUN (H)"],
         "LEE": ["NEW (A)"],
         "BOU": ["BRE (A)"],
-        "COV": ["BHA (A)"],
         "LIV": ["FUL (A)"],
-        "TOT": ["EVE (A)"],
+        "COV": ["BHA (A)"],
         "BHA": ["COV (H)"],
         "BRE": ["BOU (H)"],
         "MCI": ["MUN (H)"]
@@ -1513,15 +1414,14 @@
         "ARS": 1.5,
         "LEE": 3.3,
         "BOU": 5.0,
-        "COV": 5.0,
         "LIV": 2.5,
-        "TOT": 3.2,
+        "COV": 5.0,
         "BHA": 1.0,
         "BRE": 3.2,
         "MCI": 1.1
       },
       "squadElementIds": [
-        1, 4, 68, 79, 87, 94, 112, 115, 124, 127, 332, 366, 385, 411, 599
+        1, 4, 68, 79, 87, 94, 115, 124, 127, 332, 356, 366, 385, 411, 599
       ],
       "benchElementIds": [385, 68, 79, 599],
       "expected": {
@@ -1529,11 +1429,11 @@
         "432720": 5.04,
         "226597": 7.35,
         "201658": 3.96,
+        "97032": 5.93,
         "627221": 1.83,
         "220627": 5.02,
         "494595": 4.48,
         "444102": 3.59,
-        "469142": 5.87,
         "465730": 8.39,
         "191866": 6.4,
         "223094": 7.16,
@@ -1546,11 +1446,11 @@
         "432720": 9.59,
         "226597": 11.67,
         "201658": 6.25,
+        "97032": 10.75,
         "627221": 1.83,
         "220627": 8.9,
         "494595": 10.43,
         "444102": 5.23,
-        "469142": 8.05,
         "465730": 19.37,
         "191866": 9.91,
         "223094": 13.79,
@@ -1561,16 +1461,16 @@
       "freeTransfersBefore": 1,
       "paidTransfers": 0,
       "transferCostPoints": 0,
-      "projectedPoints": 76.33,
-      "netExpectedPoints": 76.33,
-      "bankAfterTenths": 12
+      "projectedPoints": 76.39,
+      "netExpectedPoints": 76.39,
+      "bankAfterTenths": 0
     },
     {
       "event": 31,
       "deadline": "2027-04-10T12:30:00Z",
       "confidence": "provisional",
       "starters": [
-        226597, 201658, 444102, 191866, 469142, 465730, 60307, 514254, 220627,
+        226597, 201658, 444102, 191866, 465730, 60307, 514254, 220627, 97032,
         494595, 432720
       ],
       "bench": [154561, 223094, 513418, 627221],
@@ -1582,9 +1482,8 @@
         "ARS": ["COV (A)"],
         "LEE": ["NFO (H)"],
         "BOU": ["MCI (H)"],
-        "COV": ["ARS (H)"],
         "LIV": ["NEW (H)"],
-        "TOT": ["BRE (H)"],
+        "COV": ["ARS (H)"],
         "BHA": ["AVL (A)"],
         "BRE": ["TOT (A)"],
         "MCI": ["BOU (A)"]
@@ -1593,15 +1492,14 @@
         "ARS": 2.3,
         "LEE": 1.9,
         "BOU": 3.2,
-        "COV": 4.1,
         "LIV": 2.5,
-        "TOT": 4.3,
+        "COV": 4.1,
         "BHA": 3.2,
         "BRE": 3.7,
         "MCI": 4.4
       },
       "squadElementIds": [
-        1, 4, 68, 79, 87, 94, 112, 115, 124, 127, 332, 366, 385, 411, 599
+        1, 4, 68, 79, 87, 94, 115, 124, 127, 332, 356, 366, 385, 411, 599
       ],
       "benchElementIds": [1, 411, 94, 599],
       "expected": {
@@ -1609,11 +1507,11 @@
         "432720": 5.87,
         "226597": 6.14,
         "201658": 5.49,
+        "97032": 5.73,
         "627221": 1.94,
         "220627": 6.15,
         "494595": 5.18,
         "444102": 5.08,
-        "469142": 5.0,
         "465730": 6.09,
         "191866": 5.3,
         "223094": 4.39,
@@ -1626,11 +1524,11 @@
         "432720": 11.17,
         "226597": 9.74,
         "201658": 8.66,
+        "97032": 10.4,
         "627221": 1.94,
         "220627": 10.9,
         "494595": 12.06,
         "444102": 7.42,
-        "469142": 6.85,
         "465730": 14.06,
         "191866": 8.21,
         "223094": 8.46,
@@ -1641,9 +1539,9 @@
       "freeTransfersBefore": 1,
       "paidTransfers": 0,
       "transferCostPoints": 0,
-      "projectedPoints": 65.01,
-      "netExpectedPoints": 65.01,
-      "bankAfterTenths": 12
+      "projectedPoints": 65.75,
+      "netExpectedPoints": 65.75,
+      "bankAfterTenths": 0
     },
     {
       "event": 32,
@@ -1651,19 +1549,20 @@
       "confidence": "provisional",
       "starters": [
         154561, 226597, 201658, 444102, 191866, 469142, 465730, 60307, 514254,
-        494595, 223094
+        97032, 223094
       ],
-      "bench": [432720, 220627, 513418, 627221],
+      "bench": [432720, 513418, 201666, 627221],
       "captain": 60307,
       "viceCaptain": 223094,
-      "transfersIn": [],
-      "transfersOut": [],
+      "transfersIn": [469142, 201666],
+      "transfersOut": [220627, 494595],
       "opponents": {
         "ARS": ["AVL (H)"],
         "LEE": ["BRE (A)"],
         "BOU": ["EVE (A)"],
-        "COV": ["HUL (A)"],
         "LIV": ["NFO (A)"],
+        "NEW": ["TOT (H)"],
+        "COV": ["HUL (A)"],
         "TOT": ["NEW (A)"],
         "BHA": ["CHE (H)"],
         "BRE": ["LEE (H)"],
@@ -1673,25 +1572,26 @@
         "ARS": 2.4,
         "LEE": 5.0,
         "BOU": 3.2,
-        "COV": 3.9,
         "LIV": 3.0,
+        "NEW": 2.7,
+        "COV": 3.9,
         "TOT": 3.3,
         "BHA": 2.6,
         "BRE": 3.8,
         "MCI": 1.0
       },
       "squadElementIds": [
-        1, 4, 68, 79, 87, 94, 112, 115, 124, 127, 332, 366, 385, 411, 599
+        1, 4, 68, 79, 87, 94, 112, 115, 124, 127, 356, 385, 411, 453, 599
       ],
-      "benchElementIds": [385, 332, 94, 599],
+      "benchElementIds": [385, 94, 453, 599],
       "expected": {
         "154561": 6.55,
         "432720": 4.44,
         "226597": 7.29,
         "201658": 4.53,
+        "97032": 5.62,
+        "201666": 3.8,
         "627221": 1.83,
-        "220627": 4.0,
-        "494595": 4.27,
         "444102": 4.07,
         "469142": 5.06,
         "465730": 7.89,
@@ -1706,9 +1606,9 @@
         "432720": 8.45,
         "226597": 11.56,
         "201658": 7.15,
+        "97032": 10.2,
+        "201666": 6.84,
         "627221": 1.83,
-        "220627": 7.08,
-        "494595": 9.94,
         "444102": 5.94,
         "469142": 6.94,
         "465730": 18.2,
@@ -1721,9 +1621,9 @@
       "freeTransfersBefore": 2,
       "paidTransfers": 0,
       "transferCostPoints": 0,
-      "projectedPoints": 72.77,
-      "netExpectedPoints": 72.77,
-      "bankAfterTenths": 12
+      "projectedPoints": 74.13,
+      "netExpectedPoints": 74.13,
+      "bankAfterTenths": 9
     },
     {
       "event": 33,
@@ -1733,18 +1633,17 @@
         226597, 201658, 191866, 513418, 469142, 465730, 60307, 220627, 432720,
         223094, 201666
       ],
-      "bench": [154561, 444102, 494595, 627221],
+      "bench": [154561, 514254, 444102, 627221],
       "captain": 223094,
       "viceCaptain": 201666,
-      "transfersIn": [201666],
-      "transfersOut": [514254],
+      "transfersIn": [220627],
+      "transfersOut": [97032],
       "opponents": {
         "ARS": ["BOU (A)"],
         "LEE": ["LIV (H)"],
         "BOU": ["ARS (H)"],
         "NEW": ["IPS (H)"],
         "COV": ["AVL (A)"],
-        "LIV": ["LEE (A)"],
         "TOT": ["HUL (H)"],
         "BHA": ["EVE (A)"],
         "BRE": ["FUL (H)"],
@@ -1756,16 +1655,15 @@
         "BOU": 4.1,
         "NEW": 1.4,
         "COV": 3.2,
-        "LIV": 5.0,
         "TOT": 2.7,
         "BHA": 3.2,
         "BRE": 1.7,
         "MCI": 3.7
       },
       "squadElementIds": [
-        1, 4, 68, 79, 87, 94, 112, 115, 124, 332, 366, 385, 411, 453, 599
+        1, 4, 68, 79, 87, 94, 112, 115, 124, 127, 332, 385, 411, 453, 599
       ],
-      "benchElementIds": [1, 79, 366, 599],
+      "benchElementIds": [1, 127, 79, 599],
       "expected": {
         "154561": 5.03,
         "432720": 5.88,
@@ -1774,14 +1672,14 @@
         "201666": 5.89,
         "627221": 1.94,
         "220627": 5.87,
-        "494595": 3.48,
         "444102": 3.97,
         "469142": 6.55,
         "465730": 6.63,
         "191866": 6.74,
         "223094": 5.77,
         "60307": 4.74,
-        "513418": 4.71
+        "513418": 4.71,
+        "514254": 4.39
       },
       "ceiling": {
         "154561": 8.64,
@@ -1791,21 +1689,21 @@
         "201666": 10.6,
         "627221": 1.94,
         "220627": 10.4,
-        "494595": 8.1,
         "444102": 5.79,
         "469142": 8.98,
         "465730": 15.31,
         "191866": 10.44,
         "223094": 11.11,
         "60307": 10.48,
-        "513418": 10.67
+        "513418": 10.67,
+        "514254": 7.51
       },
-      "freeTransfersBefore": 3,
+      "freeTransfersBefore": 1,
       "paidTransfers": 0,
       "transferCostPoints": 0,
       "projectedPoints": 68.26,
       "netExpectedPoints": 68.26,
-      "bankAfterTenths": 0
+      "bankAfterTenths": 28
     },
     {
       "event": 34,
@@ -1813,13 +1711,13 @@
       "confidence": "provisional",
       "starters": [
         154561, 226597, 201658, 191866, 469142, 465730, 60307, 514254, 220627,
-        494595, 219168
+        494595, 223094
       ],
       "bench": [432720, 201666, 444102, 627221],
       "captain": 60307,
-      "viceCaptain": 219168,
-      "transfersIn": [514254, 219168],
-      "transfersOut": [513418, 223094],
+      "viceCaptain": 494595,
+      "transfersIn": [494595],
+      "transfersOut": [513418],
       "opponents": {
         "ARS": ["TOT (H)"],
         "LEE": ["IPS (A)"],
@@ -1829,7 +1727,8 @@
         "LIV": ["CHE (H)"],
         "TOT": ["ARS (A)"],
         "BHA": ["NFO (H)"],
-        "BRE": ["MCI (A)"]
+        "BRE": ["MCI (A)"],
+        "MCI": ["BRE (H)"]
       },
       "difficulty": {
         "ARS": 2.7,
@@ -1840,10 +1739,11 @@
         "LIV": 2.6,
         "TOT": 5.0,
         "BHA": 1.9,
-        "BRE": 4.0
+        "BRE": 4.0,
+        "MCI": 4.3
       },
       "squadElementIds": [
-        1, 4, 68, 79, 87, 112, 115, 124, 127, 332, 366, 379, 385, 453, 599
+        1, 4, 68, 79, 87, 112, 115, 124, 127, 332, 366, 385, 411, 453, 599
       ],
       "benchElementIds": [385, 453, 79, 599],
       "expected": {
@@ -1859,7 +1759,7 @@
         "469142": 4.59,
         "465730": 7.96,
         "191866": 4.75,
-        "219168": 6.07,
+        "223094": 4.9,
         "60307": 6.22,
         "514254": 5.6
       },
@@ -1876,16 +1776,16 @@
         "469142": 6.3,
         "465730": 18.36,
         "191866": 7.36,
-        "219168": 8.85,
+        "223094": 9.44,
         "60307": 13.75,
         "514254": 9.59
       },
-      "freeTransfersBefore": 3,
+      "freeTransfersBefore": 1,
       "paidTransfers": 0,
       "transferCostPoints": 0,
-      "projectedPoints": 70.18,
-      "netExpectedPoints": 70.18,
-      "bankAfterTenths": 70
+      "projectedPoints": 69.01,
+      "netExpectedPoints": 69.01,
+      "bankAfterTenths": 8
     },
     {
       "event": 35,
@@ -1895,7 +1795,7 @@
         226597, 201658, 444102, 191866, 469142, 465730, 60307, 514254, 220627,
         432720, 201666
       ],
-      "bench": [154561, 219168, 494595, 627221],
+      "bench": [154561, 223094, 494595, 627221],
       "captain": 60307,
       "viceCaptain": 201658,
       "transfersIn": [],
@@ -1909,7 +1809,8 @@
         "LIV": ["MCI (A)"],
         "TOT": ["CHE (H)"],
         "BHA": ["SUN (H)"],
-        "BRE": ["AVL (H)"]
+        "BRE": ["AVL (H)"],
+        "MCI": ["LIV (H)"]
       },
       "difficulty": {
         "ARS": 5.0,
@@ -1920,12 +1821,13 @@
         "LIV": 4.0,
         "TOT": 2.6,
         "BHA": 1.5,
-        "BRE": 2.4
+        "BRE": 2.4,
+        "MCI": 4.1
       },
       "squadElementIds": [
-        1, 4, 68, 79, 87, 112, 115, 124, 127, 332, 366, 379, 385, 453, 599
+        1, 4, 68, 79, 87, 112, 115, 124, 127, 332, 366, 385, 411, 453, 599
       ],
-      "benchElementIds": [1, 379, 366, 599],
+      "benchElementIds": [1, 411, 366, 599],
       "expected": {
         "154561": 5.5,
         "432720": 5.87,
@@ -1939,7 +1841,7 @@
         "469142": 5.61,
         "465730": 8.39,
         "191866": 7.17,
-        "219168": 4.45,
+        "223094": 4.63,
         "60307": 6.94,
         "514254": 6.17
       },
@@ -1956,16 +1858,16 @@
         "469142": 7.69,
         "465730": 19.37,
         "191866": 11.11,
-        "219168": 6.48,
+        "223094": 8.91,
         "60307": 15.34,
         "514254": 10.58
       },
-      "freeTransfersBefore": 2,
+      "freeTransfersBefore": 1,
       "paidTransfers": 0,
       "transferCostPoints": 0,
       "projectedPoints": 77.91,
       "netExpectedPoints": 77.91,
-      "bankAfterTenths": 70
+      "bankAfterTenths": 8
     },
     {
       "event": 36,
@@ -1975,160 +1877,158 @@
         154561, 226597, 201658, 444102, 191866, 469142, 465730, 60307, 514254,
         220627, 223094
       ],
-      "bench": [485055, 219168, 201666, 207189],
+      "bench": [432720, 494595, 201666, 627221],
       "captain": 60307,
       "viceCaptain": 223094,
-      "transfersIn": [207189, 223094, 485055],
-      "transfersOut": [494595, 432720, 627221],
+      "transfersIn": [],
+      "transfersOut": [],
       "opponents": {
         "ARS": ["NFO (H)"],
+        "LEE": ["MUN (A)"],
         "BOU": ["SUN (A)"],
         "NEW": ["AVL (A)"],
-        "FUL": ["HUL (A)"],
-        "LEE": ["MUN (A)"],
+        "COV": ["TOT (H)"],
+        "LIV": ["BRE (H)"],
         "TOT": ["COV (A)"],
         "BHA": ["CRY (A)"],
-        "MCI": ["IPS (A)"],
         "BRE": ["LIV (A)"],
-        "LIV": ["BRE (H)"]
+        "MCI": ["IPS (A)"]
       },
       "difficulty": {
         "ARS": 1.9,
+        "LEE": 2.2,
         "BOU": 2.2,
         "NEW": 3.2,
-        "FUL": 3.9,
-        "LEE": 2.2,
+        "COV": 2.7,
+        "LIV": 4.3,
         "TOT": 2.3,
         "BHA": 1.7,
-        "MCI": 2.4,
         "BRE": 4.6,
-        "LIV": 4.3
+        "MCI": 2.4
       },
       "squadElementIds": [
-        1, 4, 68, 79, 87, 112, 115, 124, 127, 265, 332, 379, 411, 453, 496
+        1, 4, 68, 79, 87, 112, 115, 124, 127, 332, 366, 385, 411, 453, 599
       ],
-      "benchElementIds": [496, 379, 453, 265],
+      "benchElementIds": [385, 366, 453, 599],
       "expected": {
         "154561": 6.53,
+        "432720": 5.26,
         "226597": 7.15,
         "201658": 5.05,
         "201666": 3.83,
-        "207189": 2.49,
+        "627221": 1.98,
         "220627": 5.52,
+        "494595": 4.16,
         "444102": 4.56,
         "469142": 5.5,
-        "485055": 4.68,
         "465730": 7.2,
-        "223094": 5.9,
         "191866": 4.57,
-        "219168": 4.33,
+        "223094": 5.9,
         "60307": 6.67,
         "514254": 5.88
       },
       "ceiling": {
         "154561": 11.19,
+        "432720": 10.01,
         "226597": 11.35,
         "201658": 7.96,
         "201666": 6.89,
-        "207189": 3.85,
+        "627221": 1.98,
         "220627": 9.78,
+        "494595": 9.67,
         "444102": 6.65,
         "469142": 7.54,
-        "485055": 7.42,
         "465730": 16.62,
-        "223094": 11.37,
         "191866": 7.09,
-        "219168": 6.31,
+        "223094": 11.37,
         "60307": 14.76,
         "514254": 10.08
       },
-      "freeTransfersBefore": 3,
+      "freeTransfersBefore": 2,
       "paidTransfers": 0,
       "transferCostPoints": 0,
       "projectedPoints": 71.21,
       "netExpectedPoints": 71.21,
-      "bankAfterTenths": 1
+      "bankAfterTenths": 8
     },
     {
       "event": 37,
       "deadline": "2027-05-23T12:30:00Z",
       "confidence": "provisional",
       "starters": [
-        154561, 226597, 201658, 444102, 191866, 469142, 465730, 60307, 220627,
+        154561, 226597, 201658, 444102, 191866, 469142, 465730, 220627, 177815,
         223094, 201666
       ],
-      "bench": [485055, 514254, 219168, 207189],
+      "bench": [432720, 514254, 513418, 494595],
       "captain": 223094,
       "viceCaptain": 201658,
-      "transfersIn": [],
-      "transfersOut": [],
+      "transfersIn": [513418, 177815],
+      "transfersOut": [60307, 627221],
       "opponents": {
         "ARS": ["EVE (A)"],
+        "LEE": ["SUN (H)"],
         "BOU": ["CHE (H)"],
         "NEW": ["CRY (H)"],
-        "FUL": ["COV (H)"],
-        "LEE": ["SUN (H)"],
+        "LIV": ["BHA (A)"],
         "TOT": ["MUN (H)"],
         "BHA": ["LIV (H)"],
-        "MCI": ["AVL (H)"],
         "BRE": ["HUL (H)"],
-        "LIV": ["BHA (A)"]
+        "MCI": ["AVL (H)"]
       },
       "difficulty": {
         "ARS": 3.2,
+        "LEE": 1.5,
         "BOU": 2.6,
         "NEW": 1.0,
-        "FUL": 1.0,
-        "LEE": 1.5,
+        "LIV": 5.0,
         "TOT": 1.1,
         "BHA": 4.1,
-        "MCI": 2.4,
         "BRE": 2.7,
-        "LIV": 5.0
+        "MCI": 2.4
       },
       "squadElementIds": [
-        1, 4, 68, 79, 87, 112, 115, 124, 127, 265, 332, 379, 411, 453, 496
+        1, 4, 68, 79, 87, 94, 112, 115, 127, 332, 346, 366, 385, 411, 453
       ],
-      "benchElementIds": [496, 127, 379, 265],
+      "benchElementIds": [385, 127, 94, 366],
       "expected": {
         "154561": 6.4,
+        "432720": 5.87,
         "226597": 6.68,
         "201658": 6.44,
         "201666": 6.13,
-        "207189": 3.03,
         "220627": 6.38,
+        "494595": 3.31,
         "444102": 6.13,
         "469142": 7.06,
-        "485055": 5.8,
         "465730": 7.27,
-        "223094": 6.32,
         "191866": 6.69,
-        "219168": 3.45,
-        "60307": 5.08,
+        "177815": 5.16,
+        "223094": 6.32,
+        "513418": 4.63,
         "514254": 4.69
       },
       "ceiling": {
         "154561": 10.97,
+        "432720": 11.17,
         "226597": 10.61,
         "201658": 10.16,
         "201666": 11.04,
-        "207189": 4.7,
         "220627": 11.3,
+        "494595": 7.71,
         "444102": 8.94,
         "469142": 9.68,
-        "485055": 9.19,
         "465730": 16.76,
-        "223094": 12.17,
         "191866": 10.36,
-        "219168": 5.02,
-        "60307": 11.23,
+        "177815": 10.14,
+        "223094": 12.17,
+        "513418": 10.48,
         "514254": 8.04
       },
-      "freeTransfersBefore": 1,
+      "freeTransfersBefore": 3,
       "paidTransfers": 0,
       "transferCostPoints": 0,
-      "projectedPoints": 76.89,
-      "netExpectedPoints": 76.89,
+      "projectedPoints": 76.97,
+      "netExpectedPoints": 76.97,
       "bankAfterTenths": 1
     },
     {
@@ -2136,82 +2036,78 @@
       "deadline": "2027-05-30T13:30:00Z",
       "confidence": "provisional",
       "starters": [
-        154561, 226597, 201658, 191866, 513418, 469142, 465730, 220627, 177815,
-        219168, 223094
+        154561, 226597, 249231, 191866, 513418, 469142, 220627, 177815, 97032,
+        494595, 223094
       ],
-      "bench": [485055, 514254, 201666, 207189],
+      "bench": [432720, 201658, 444102, 514254],
       "captain": 513418,
       "viceCaptain": 177815,
-      "transfersIn": [513418, 177815],
-      "transfersOut": [444102, 60307],
+      "transfersIn": [249231, 97032],
+      "transfersOut": [465730, 201666],
       "opponents": {
         "ARS": ["BHA (H)"],
-        "BOU": ["LIV (A)"],
-        "NEW": ["HUL (A)"],
-        "FUL": ["MUN (A)"],
         "LEE": ["CRY (A)"],
+        "BOU": ["LIV (A)"],
+        "LIV": ["BOU (H)"],
         "TOT": ["AVL (A)"],
-        "BHA": ["ARS (A)"],
-        "MCI": ["SUN (A)"],
         "BRE": ["CHE (A)"],
-        "LIV": ["BOU (H)"]
+        "MCI": ["SUN (A)"],
+        "BHA": ["ARS (A)"]
       },
       "difficulty": {
         "ARS": 4.5,
-        "BOU": 4.6,
-        "NEW": 3.9,
-        "FUL": 2.2,
         "LEE": 1.7,
+        "BOU": 4.6,
+        "LIV": 3.2,
         "TOT": 3.2,
-        "BHA": 5.0,
-        "MCI": 2.2,
         "BRE": 3.7,
-        "LIV": 3.2
+        "MCI": 2.2,
+        "BHA": 5.0
       },
       "squadElementIds": [
-        1, 4, 68, 87, 94, 112, 115, 127, 265, 332, 346, 379, 411, 453, 496
+        1, 4, 68, 79, 86, 87, 94, 112, 127, 332, 346, 356, 366, 385, 411
       ],
-      "benchElementIds": [496, 127, 453, 265],
+      "benchElementIds": [385, 68, 79, 127],
       "expected": {
         "154561": 5.57,
+        "432720": 5.36,
         "226597": 5.9,
         "201658": 4.12,
-        "201666": 3.34,
-        "207189": 2.66,
+        "97032": 5.24,
         "220627": 5.79,
+        "494595": 4.75,
+        "444102": 3.72,
         "469142": 5.29,
-        "485055": 4.68,
-        "465730": 4.78,
-        "223094": 5.05,
+        "249231": 4.2,
         "191866": 4.96,
         "177815": 5.09,
-        "219168": 4.93,
+        "223094": 5.05,
         "513418": 4.86,
         "514254": 3.57
       },
       "ceiling": {
         "154561": 9.56,
+        "432720": 10.21,
         "226597": 9.36,
         "201658": 6.5,
-        "201666": 6.01,
-        "207189": 4.12,
+        "97032": 9.51,
         "220627": 10.26,
+        "494595": 11.04,
+        "444102": 5.43,
         "469142": 7.25,
-        "485055": 7.42,
-        "465730": 11.04,
-        "223094": 9.74,
+        "249231": 8.71,
         "191866": 7.68,
         "177815": 9.99,
-        "219168": 7.19,
+        "223094": 9.74,
         "513418": 11.0,
         "514254": 6.12
       },
       "freeTransfersBefore": 2,
       "paidTransfers": 0,
       "transferCostPoints": 0,
-      "projectedPoints": 61.2,
-      "netExpectedPoints": 61.2,
-      "bankAfterTenths": 12
+      "projectedPoints": 61.56,
+      "netExpectedPoints": 61.56,
+      "bankAfterTenths": 0
     }
   ]
 }
