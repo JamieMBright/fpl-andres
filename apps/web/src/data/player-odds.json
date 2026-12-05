@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "season": "2026-27",
-  "fetchedAt": "2026-12-05T17:17:57.446550+00:00",
+  "fetchedAt": "2026-12-05T17:52:38.134141+00:00",
   "source": "the-odds-api",
   "markets": [
     "player_goal_scorer_anytime",
@@ -17,19 +17,19 @@
   "quota": {
     "opening": {
       "cost": 0,
-      "used": 234,
-      "remaining": 266
+      "used": 237,
+      "remaining": 263
     },
     "closing": {
       "cost": 3,
-      "used": 237,
-      "remaining": 263
+      "used": 240,
+      "remaining": 260
     },
     "spentThisRun": 3
   },
   "coverage": {
     "fixturesListed": 16,
-    "fixturesVisitedThisRun": 1,
+    "fixturesVisitedThisRun": 11,
     "fixturesWithQuotes": 6
   },
   "nameMappingGaps": [],
@@ -41,8 +41,8 @@
       "home_short": "MUN",
       "away_short": "COV",
       "status": "returned",
-      "books": 2,
-      "outcomes": 80,
+      "books": 3,
+      "outcomes": 96,
       "offered_markets": [
         "player_goal_scorer_anytime",
         "player_last_goal_scorer",
@@ -60,7 +60,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-05T16:37:00+00:00",
-      "visited_at": "2026-12-05T17:17:57.446550+00:00"
+      "visited_at": "2026-12-05T17:52:38.134141+00:00"
     },
     {
       "event_id": "dfaf905afe62b3d0dbfe1757da362f21",
@@ -237,7 +237,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "visited_at": "2026-12-05T10:40:52.767985+00:00"
+      "visited_at": "2026-12-05T17:52:38.134141+00:00"
     },
     {
       "event_id": "719efb642d4e7a8c77f8eb9bd37e0039",
@@ -264,7 +264,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "visited_at": "2026-12-05T10:40:52.767985+00:00"
+      "visited_at": "2026-12-05T17:52:38.134141+00:00"
     },
     {
       "event_id": "6531f078db2bf0b53d3ea3c067f0ea9d",
@@ -291,7 +291,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "visited_at": "2026-12-05T10:40:52.767985+00:00"
+      "visited_at": "2026-12-05T17:52:38.134141+00:00"
     },
     {
       "event_id": "6f104e29ae14ebba34d3b1059afbb51b",
@@ -318,7 +318,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-12T17:30:00+00:00",
-      "visited_at": "2026-12-05T10:40:52.767985+00:00"
+      "visited_at": "2026-12-05T17:52:38.134141+00:00"
     },
     {
       "event_id": "2c8e89da011b4cea07b855999e1af51d",
@@ -345,7 +345,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-13T14:00:00+00:00",
-      "visited_at": "2026-12-05T10:40:52.767985+00:00"
+      "visited_at": "2026-12-05T17:52:38.134141+00:00"
     },
     {
       "event_id": "4ca33aecfb8b326b3972b8d72f3ee179",
@@ -372,7 +372,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-13T14:00:00+00:00",
-      "visited_at": "2026-12-05T10:40:52.767985+00:00"
+      "visited_at": "2026-12-05T17:52:38.134141+00:00"
     },
     {
       "event_id": "34d1c7380c6c304f12e434c3c87e430f",
@@ -399,7 +399,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-13T14:00:00+00:00",
-      "visited_at": "2026-12-05T10:40:52.767985+00:00"
+      "visited_at": "2026-12-05T17:52:38.134141+00:00"
     },
     {
       "event_id": "df7807df6be2c01cc46b590122c1cd7c",
@@ -426,7 +426,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-13T16:30:00+00:00",
-      "visited_at": "2026-12-05T10:40:52.767985+00:00"
+      "visited_at": "2026-12-05T17:52:38.134141+00:00"
     },
     {
       "event_id": "547d4be26857a5298eebdcb3e90b2ffa",
@@ -453,7 +453,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-13T19:00:00+00:00",
-      "visited_at": "2026-12-05T10:40:52.767985+00:00"
+      "visited_at": "2026-12-05T17:52:38.134141+00:00"
     },
     {
       "event_id": "3687b7421ae896a7d4f204ac3a424207",
@@ -480,7 +480,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-14T20:00:00+00:00",
-      "visited_at": "2026-12-05T10:40:52.767985+00:00"
+      "visited_at": "2026-12-05T17:52:38.134141+00:00"
     }
   ],
   "unmatched": [
@@ -4952,17 +4952,35 @@
       "home_team": "Manchester United",
       "away_team": "Coventry City",
       "club": "MUN",
-      "anytime_goal": 0.111111,
+      "anytime_goal": 0.074866,
       "first_goal": null,
-      "last_goal": 0.047619,
+      "last_goal": 0.038462,
       "anytime_assist": null,
-      "any_card": 0.154762,
+      "any_card": 0.15,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 2,
+      "books": 3,
       "kickoff": "2026-12-05T16:37:00+00:00",
-      "observed_at": "2026-12-05T17:17:57.446550+00:00"
+      "observed_at": "2026-12-05T17:52:38.134141+00:00"
+    },
+    {
+      "element_id": 421,
+      "quoted_name": "Ayden Heaven",
+      "home_team": "Manchester United",
+      "away_team": "Coventry City",
+      "club": "MUN",
+      "anytime_goal": 0.04304,
+      "first_goal": null,
+      "last_goal": 0.019608,
+      "anytime_assist": null,
+      "any_card": 0.133929,
+      "red_card": null,
+      "shots": null,
+      "shots_on_target": null,
+      "books": 3,
+      "kickoff": "2026-12-05T16:37:00+00:00",
+      "observed_at": "2026-12-05T17:52:38.134141+00:00"
     },
     {
       "element_id": 173,
@@ -4970,17 +4988,17 @@
       "home_team": "Manchester United",
       "away_team": "Coventry City",
       "club": "COV",
-      "anytime_goal": 0.076923,
+      "anytime_goal": 0.053221,
       "first_goal": null,
-      "last_goal": 0.029412,
+      "last_goal": 0.019608,
       "anytime_assist": null,
-      "any_card": 0.205263,
+      "any_card": 0.162338,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 2,
+      "books": 3,
       "kickoff": "2026-12-05T16:37:00+00:00",
-      "observed_at": "2026-12-05T17:17:57.446550+00:00"
+      "observed_at": "2026-12-05T17:52:38.134141+00:00"
     },
     {
       "element_id": 194,
@@ -4988,17 +5006,17 @@
       "home_team": "Manchester United",
       "away_team": "Coventry City",
       "club": "COV",
-      "anytime_goal": 0.238095,
+      "anytime_goal": 0.190909,
       "first_goal": null,
-      "last_goal": 0.1,
+      "last_goal": 0.090909,
       "anytime_assist": null,
-      "any_card": 0.133929,
+      "any_card": 0.118056,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 2,
+      "books": 3,
       "kickoff": "2026-12-05T16:37:00+00:00",
-      "observed_at": "2026-12-05T17:17:57.446550+00:00"
+      "observed_at": "2026-12-05T17:52:38.134141+00:00"
     },
     {
       "element_id": 426,
@@ -5008,15 +5026,15 @@
       "club": "MUN",
       "anytime_goal": null,
       "first_goal": null,
-      "last_goal": 0.30303,
+      "last_goal": 0.142857,
       "anytime_assist": null,
-      "any_card": 0.133929,
+      "any_card": 0.10101,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
       "books": 2,
       "kickoff": "2026-12-05T16:37:00+00:00",
-      "observed_at": "2026-12-05T17:17:57.446550+00:00"
+      "observed_at": "2026-12-05T17:52:38.134141+00:00"
     },
     {
       "element_id": 427,
@@ -5024,17 +5042,17 @@
       "home_team": "Manchester United",
       "away_team": "Coventry City",
       "club": "MUN",
-      "anytime_goal": 0.344828,
+      "anytime_goal": 0.263889,
       "first_goal": null,
       "last_goal": 0.166667,
       "anytime_assist": null,
-      "any_card": 0.095455,
+      "any_card": 0.076923,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 2,
+      "books": 3,
       "kickoff": "2026-12-05T16:37:00+00:00",
-      "observed_at": "2026-12-05T17:17:57.446550+00:00"
+      "observed_at": "2026-12-05T17:52:38.134141+00:00"
     },
     {
       "element_id": 110,
@@ -5046,13 +5064,13 @@
       "first_goal": null,
       "last_goal": null,
       "anytime_assist": null,
-      "any_card": 0.090909,
+      "any_card": 0.076923,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
       "books": 1,
       "kickoff": "2026-12-05T16:37:00+00:00",
-      "observed_at": "2026-12-05T17:17:57.446550+00:00"
+      "observed_at": "2026-12-05T17:52:38.134141+00:00"
     },
     {
       "element_id": 417,
@@ -5060,17 +5078,17 @@
       "home_team": "Manchester United",
       "away_team": "Coventry City",
       "club": "MUN",
-      "anytime_goal": 0.076923,
+      "anytime_goal": 0.048643,
       "first_goal": null,
-      "last_goal": 0.029412,
+      "last_goal": 0.019608,
       "anytime_assist": null,
-      "any_card": 0.160256,
+      "any_card": 0.133929,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 2,
+      "books": 3,
       "kickoff": "2026-12-05T16:37:00+00:00",
-      "observed_at": "2026-12-05T17:17:57.446550+00:00"
+      "observed_at": "2026-12-05T17:52:38.134141+00:00"
     },
     {
       "element_id": 91,
@@ -5078,17 +5096,17 @@
       "home_team": "Manchester United",
       "away_team": "Coventry City",
       "club": "COV",
-      "anytime_goal": 0.058824,
+      "anytime_goal": 0.038515,
       "first_goal": null,
       "last_goal": 0.019608,
       "anytime_assist": null,
-      "any_card": 0.111111,
+      "any_card": 0.095455,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 2,
+      "books": 3,
       "kickoff": "2026-12-05T16:37:00+00:00",
-      "observed_at": "2026-12-05T17:17:57.446550+00:00"
+      "observed_at": "2026-12-05T17:52:38.134141+00:00"
     },
     {
       "element_id": 418,
@@ -5096,17 +5114,17 @@
       "home_team": "Manchester United",
       "away_team": "Coventry City",
       "club": "MUN",
-      "anytime_goal": 0.1,
+      "anytime_goal": 0.067873,
       "first_goal": null,
       "last_goal": 0.038462,
       "anytime_assist": null,
-      "any_card": 0.2,
+      "any_card": 0.166667,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 2,
+      "books": 3,
       "kickoff": "2026-12-05T16:37:00+00:00",
-      "observed_at": "2026-12-05T17:17:57.446550+00:00"
+      "observed_at": "2026-12-05T17:52:38.134141+00:00"
     },
     {
       "element_id": 183,
@@ -5114,35 +5132,35 @@
       "home_team": "Manchester United",
       "away_team": "Coventry City",
       "club": "COV",
-      "anytime_goal": 0.222222,
+      "anytime_goal": null,
       "first_goal": null,
-      "last_goal": 0.090909,
+      "last_goal": 0.333333,
       "anytime_assist": null,
-      "any_card": 0.138095,
+      "any_card": 0.121429,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
       "books": 2,
       "kickoff": "2026-12-05T16:37:00+00:00",
-      "observed_at": "2026-12-05T17:17:57.446550+00:00"
+      "observed_at": "2026-12-05T17:52:38.134141+00:00"
     },
     {
-      "element_id": 423,
-      "quoted_name": "Luke Shaw",
+      "element_id": 176,
+      "quoted_name": "Jay Dasilva",
       "home_team": "Manchester United",
       "away_team": "Coventry City",
-      "club": "MUN",
-      "anytime_goal": 0.076923,
+      "club": "COV",
+      "anytime_goal": 0.04304,
       "first_goal": null,
       "last_goal": 0.019608,
       "anytime_assist": null,
-      "any_card": 0.222222,
+      "any_card": 0.1125,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 2,
+      "books": 3,
       "kickoff": "2026-12-05T16:37:00+00:00",
-      "observed_at": "2026-12-05T17:17:57.446550+00:00"
+      "observed_at": "2026-12-05T17:52:38.134141+00:00"
     },
     {
       "element_id": 430,
@@ -5150,17 +5168,17 @@
       "home_team": "Manchester United",
       "away_team": "Coventry City",
       "club": "MUN",
-      "anytime_goal": 0.2,
+      "anytime_goal": 0.138889,
       "first_goal": null,
       "last_goal": 0.076923,
       "anytime_assist": null,
-      "any_card": 0.174242,
+      "any_card": 0.154762,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 2,
+      "books": 3,
       "kickoff": "2026-12-05T16:37:00+00:00",
-      "observed_at": "2026-12-05T17:17:57.446550+00:00"
+      "observed_at": "2026-12-05T17:52:38.134141+00:00"
     },
     {
       "element_id": 428,
@@ -5170,15 +5188,15 @@
       "club": "MUN",
       "anytime_goal": null,
       "first_goal": null,
-      "last_goal": 0.142857,
+      "last_goal": 0.125,
       "anytime_assist": null,
-      "any_card": 0.133929,
+      "any_card": 0.1125,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
       "books": 2,
       "kickoff": "2026-12-05T16:37:00+00:00",
-      "observed_at": "2026-12-05T17:17:57.446550+00:00"
+      "observed_at": "2026-12-05T17:52:38.134141+00:00"
     },
     {
       "element_id": 184,
@@ -5186,17 +5204,17 @@
       "home_team": "Manchester United",
       "away_team": "Coventry City",
       "club": "COV",
-      "anytime_goal": 0.076923,
+      "anytime_goal": 0.057692,
       "first_goal": null,
       "last_goal": 0.029412,
       "anytime_assist": null,
-      "any_card": 0.138095,
+      "any_card": 0.1125,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 2,
+      "books": 3,
       "kickoff": "2026-12-05T16:37:00+00:00",
-      "observed_at": "2026-12-05T17:17:57.446550+00:00"
+      "observed_at": "2026-12-05T17:52:38.134141+00:00"
     },
     {
       "element_id": 416,
@@ -5204,17 +5222,17 @@
       "home_team": "Manchester United",
       "away_team": "Coventry City",
       "club": "MUN",
-      "anytime_goal": 0.076923,
+      "anytime_goal": 0.058824,
       "first_goal": null,
       "last_goal": 0.029412,
       "anytime_assist": null,
-      "any_card": 0.133929,
+      "any_card": 0.105556,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 2,
+      "books": 3,
       "kickoff": "2026-12-05T16:37:00+00:00",
-      "observed_at": "2026-12-05T17:17:57.446550+00:00"
+      "observed_at": "2026-12-05T17:52:38.134141+00:00"
     },
     {
       "element_id": 175,
@@ -5222,17 +5240,17 @@
       "home_team": "Manchester United",
       "away_team": "Coventry City",
       "club": "COV",
-      "anytime_goal": 0.058824,
+      "anytime_goal": 0.038515,
       "first_goal": null,
       "last_goal": 0.019608,
       "anytime_assist": null,
-      "any_card": 0.160256,
+      "any_card": 0.118056,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 2,
+      "books": 3,
       "kickoff": "2026-12-05T16:37:00+00:00",
-      "observed_at": "2026-12-05T17:17:57.446550+00:00"
+      "observed_at": "2026-12-05T17:52:38.134141+00:00"
     },
     {
       "element_id": 412,
@@ -5244,13 +5262,13 @@
       "first_goal": null,
       "last_goal": null,
       "anytime_assist": null,
-      "any_card": 0.076923,
+      "any_card": 0.058824,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
       "books": 1,
       "kickoff": "2026-12-05T16:37:00+00:00",
-      "observed_at": "2026-12-05T17:17:57.446550+00:00"
+      "observed_at": "2026-12-05T17:52:38.134141+00:00"
     },
     {
       "element_id": 656,
@@ -5258,17 +5276,17 @@
       "home_team": "Manchester United",
       "away_team": "Coventry City",
       "club": "COV",
-      "anytime_goal": 0.090909,
+      "anytime_goal": 0.067873,
       "first_goal": null,
       "last_goal": 0.029412,
       "anytime_assist": null,
-      "any_card": 0.181818,
+      "any_card": 0.145833,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 2,
+      "books": 3,
       "kickoff": "2026-12-05T16:37:00+00:00",
-      "observed_at": "2026-12-05T17:17:57.446550+00:00"
+      "observed_at": "2026-12-05T17:52:38.134141+00:00"
     },
     {
       "element_id": 185,
@@ -5276,17 +5294,17 @@
       "home_team": "Manchester United",
       "away_team": "Coventry City",
       "club": "COV",
-      "anytime_goal": 0.2,
+      "anytime_goal": 0.154762,
       "first_goal": null,
       "last_goal": 0.076923,
       "anytime_assist": null,
-      "any_card": 0.129167,
+      "any_card": 0.105556,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 2,
+      "books": 3,
       "kickoff": "2026-12-05T16:37:00+00:00",
-      "observed_at": "2026-12-05T17:17:57.446550+00:00"
+      "observed_at": "2026-12-05T17:52:38.134141+00:00"
     },
     {
       "element_id": 188,
@@ -5294,35 +5312,17 @@
       "home_team": "Manchester United",
       "away_team": "Coventry City",
       "club": "COV",
-      "anytime_goal": 0.125,
+      "anytime_goal": 0.088462,
       "first_goal": null,
-      "last_goal": 0.047619,
+      "last_goal": 0.038462,
       "anytime_assist": null,
-      "any_card": 0.174242,
+      "any_card": 0.133929,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 2,
+      "books": 3,
       "kickoff": "2026-12-05T16:37:00+00:00",
-      "observed_at": "2026-12-05T17:17:57.446550+00:00"
-    },
-    {
-      "element_id": 655,
-      "quoted_name": "Yann Gboho",
-      "home_team": "Manchester United",
-      "away_team": "Coventry City",
-      "club": "COV",
-      "anytime_goal": 0.166667,
-      "first_goal": null,
-      "last_goal": 0.076923,
-      "anytime_assist": null,
-      "any_card": 0.118056,
-      "red_card": null,
-      "shots": null,
-      "shots_on_target": null,
-      "books": 2,
-      "kickoff": "2026-12-05T16:37:00+00:00",
-      "observed_at": "2026-12-05T17:17:57.446550+00:00"
+      "observed_at": "2026-12-05T17:52:38.134141+00:00"
     },
     {
       "element_id": 43,
@@ -5330,17 +5330,17 @@
       "home_team": "Manchester United",
       "away_team": "Coventry City",
       "club": "MUN",
-      "anytime_goal": 0.125,
+      "anytime_goal": 0.088462,
       "first_goal": null,
       "last_goal": 0.047619,
       "anytime_assist": null,
-      "any_card": 0.160256,
+      "any_card": 0.125,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 2,
+      "books": 3,
       "kickoff": "2026-12-05T16:37:00+00:00",
-      "observed_at": "2026-12-05T17:17:57.446550+00:00"
+      "observed_at": "2026-12-05T17:52:38.134141+00:00"
     }
   ]
 }
