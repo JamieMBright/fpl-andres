@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "season": "2026-27",
-  "fetchedAt": "2026-12-06T17:15:54.824718+00:00",
+  "fetchedAt": "2026-12-06T17:45:53.116449+00:00",
   "source": "the-odds-api",
   "markets": [
     "player_goal_scorer_anytime",
@@ -17,15 +17,15 @@
   "quota": {
     "opening": {
       "cost": 0,
-      "used": 291,
-      "remaining": 209
-    },
-    "closing": {
-      "cost": 4,
       "used": 295,
       "remaining": 205
     },
-    "spentThisRun": 4
+    "closing": {
+      "cost": 3,
+      "used": 298,
+      "remaining": 202
+    },
+    "spentThisRun": 3
   },
   "coverage": {
     "fixturesListed": 15,
@@ -41,16 +41,16 @@
       "home_short": "TOT",
       "away_short": "ARS",
       "status": "returned",
-      "books": 4,
-      "outcomes": 177,
+      "books": 3,
+      "outcomes": 94,
       "offered_markets": [
-        "player_first_goal_scorer",
         "player_goal_scorer_anytime",
         "player_last_goal_scorer",
         "player_to_receive_card"
       ],
       "missing_markets": [
         "player_assists",
+        "player_first_goal_scorer",
         "player_shots",
         "player_shots_on_target",
         "player_to_receive_red_card"
@@ -60,7 +60,7 @@
       "unmatched_names": ["Bruno Guimar\u00e3es"],
       "error": null,
       "kickoff": "2026-12-06T16:30:00+00:00",
-      "visited_at": "2026-12-06T17:15:54.824718+00:00"
+      "visited_at": "2026-12-06T17:45:53.116449+00:00"
     },
     {
       "event_id": "801891db3ea7475f18fd0a6454759397",
@@ -87,7 +87,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "visited_at": "2026-12-06T17:15:54.824718+00:00"
+      "visited_at": "2026-12-06T17:45:53.116449+00:00"
     },
     {
       "event_id": "719efb642d4e7a8c77f8eb9bd37e0039",
@@ -114,7 +114,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "visited_at": "2026-12-06T17:15:54.824718+00:00"
+      "visited_at": "2026-12-06T17:45:53.116449+00:00"
     },
     {
       "event_id": "6531f078db2bf0b53d3ea3c067f0ea9d",
@@ -141,7 +141,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "visited_at": "2026-12-06T17:15:54.824718+00:00"
+      "visited_at": "2026-12-06T17:45:53.116449+00:00"
     },
     {
       "event_id": "6f104e29ae14ebba34d3b1059afbb51b",
@@ -168,7 +168,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-12T17:30:00+00:00",
-      "visited_at": "2026-12-06T17:15:54.824718+00:00"
+      "visited_at": "2026-12-06T17:45:53.116449+00:00"
     },
     {
       "event_id": "2c8e89da011b4cea07b855999e1af51d",
@@ -195,7 +195,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-13T14:00:00+00:00",
-      "visited_at": "2026-12-06T17:15:54.824718+00:00"
+      "visited_at": "2026-12-06T17:45:53.116449+00:00"
     },
     {
       "event_id": "4ca33aecfb8b326b3972b8d72f3ee179",
@@ -222,7 +222,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-13T14:00:00+00:00",
-      "visited_at": "2026-12-06T17:15:54.824718+00:00"
+      "visited_at": "2026-12-06T17:45:53.116449+00:00"
     },
     {
       "event_id": "34d1c7380c6c304f12e434c3c87e430f",
@@ -249,7 +249,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-13T14:00:00+00:00",
-      "visited_at": "2026-12-06T17:15:54.824718+00:00"
+      "visited_at": "2026-12-06T17:45:53.116449+00:00"
     },
     {
       "event_id": "df7807df6be2c01cc46b590122c1cd7c",
@@ -276,7 +276,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-13T16:30:00+00:00",
-      "visited_at": "2026-12-06T17:15:54.824718+00:00"
+      "visited_at": "2026-12-06T17:45:53.116449+00:00"
     },
     {
       "event_id": "547d4be26857a5298eebdcb3e90b2ffa",
@@ -303,7 +303,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-13T19:00:00+00:00",
-      "visited_at": "2026-12-06T17:15:54.824718+00:00"
+      "visited_at": "2026-12-06T17:45:53.116449+00:00"
     },
     {
       "event_id": "3687b7421ae896a7d4f204ac3a424207",
@@ -330,7 +330,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-14T20:00:00+00:00",
-      "visited_at": "2026-12-06T17:15:54.824718+00:00"
+      "visited_at": "2026-12-06T17:45:53.116449+00:00"
     },
     {
       "event_id": "fc73f0c76cc7c7d2a4c371486578dddd",
@@ -357,7 +357,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-19T12:30:00+00:00",
-      "visited_at": "2026-12-06T17:15:54.824718+00:00"
+      "visited_at": "2026-12-06T17:45:53.116449+00:00"
     },
     {
       "event_id": "f5e520d67f4c776f3b24ba967e835d4c",
@@ -384,7 +384,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-19T15:00:00+00:00",
-      "visited_at": "2026-12-06T17:15:54.824718+00:00"
+      "visited_at": "2026-12-06T17:45:53.116449+00:00"
     },
     {
       "event_id": "66284619d2539becc21eabc92bcfdc67",
@@ -411,7 +411,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-19T15:00:00+00:00",
-      "visited_at": "2026-12-06T17:15:54.824718+00:00"
+      "visited_at": "2026-12-06T17:45:53.116449+00:00"
     },
     {
       "event_id": "071f9e0e91b0a046d4ea64ceb0634310",
@@ -438,7 +438,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-19T15:00:00+00:00",
-      "visited_at": "2026-12-06T17:15:54.824718+00:00"
+      "visited_at": "2026-12-06T17:45:53.116449+00:00"
     }
   ],
   "unmatched": ["Bruno Guimar\u00e3es"],
@@ -449,17 +449,17 @@
       "home_team": "Tottenham Hotspur",
       "away_team": "Arsenal",
       "club": "TOT",
-      "anytime_goal": 0.033937,
-      "first_goal": 0.019608,
+      "anytime_goal": 0.031426,
+      "first_goal": null,
       "last_goal": 0.019608,
       "anytime_assist": null,
-      "any_card": 0.236111,
+      "any_card": 0.215909,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 4,
+      "books": 3,
       "kickoff": "2026-12-06T16:30:00+00:00",
-      "observed_at": "2026-12-06T17:15:54.824718+00:00"
+      "observed_at": "2026-12-06T17:45:53.116449+00:00"
     },
     {
       "element_id": 496,
@@ -471,13 +471,13 @@
       "first_goal": null,
       "last_goal": null,
       "anytime_assist": null,
-      "any_card": 0.142857,
+      "any_card": 0.125,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
       "books": 1,
       "kickoff": "2026-12-06T16:30:00+00:00",
-      "observed_at": "2026-12-06T17:15:54.824718+00:00"
+      "observed_at": "2026-12-06T17:45:53.116449+00:00"
     },
     {
       "element_id": null,
@@ -485,17 +485,17 @@
       "home_team": "Tottenham Hotspur",
       "away_team": "Arsenal",
       "club": null,
-      "anytime_goal": 0.190909,
-      "first_goal": 0.090909,
-      "last_goal": 0.1,
+      "anytime_goal": 0.154762,
+      "first_goal": null,
+      "last_goal": 0.090909,
       "anytime_assist": null,
-      "any_card": 0.422222,
+      "any_card": 0.354232,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 4,
+      "books": 3,
       "kickoff": "2026-12-06T16:30:00+00:00",
-      "observed_at": "2026-12-06T17:15:54.824718+00:00"
+      "observed_at": "2026-12-06T17:45:53.116449+00:00"
     },
     {
       "element_id": 1,
@@ -507,13 +507,13 @@
       "first_goal": null,
       "last_goal": null,
       "anytime_assist": null,
-      "any_card": 0.1,
+      "any_card": 0.090909,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
       "books": 1,
       "kickoff": "2026-12-06T16:30:00+00:00",
-      "observed_at": "2026-12-06T17:15:54.824718+00:00"
+      "observed_at": "2026-12-06T17:45:53.116449+00:00"
     },
     {
       "element_id": 13,
@@ -521,17 +521,17 @@
       "home_team": "Tottenham Hotspur",
       "away_team": "Arsenal",
       "club": "ARS",
-      "anytime_goal": 0.107955,
-      "first_goal": 0.058824,
-      "last_goal": 0.058824,
+      "anytime_goal": 0.083916,
+      "first_goal": null,
+      "last_goal": 0.047619,
       "anytime_assist": null,
-      "any_card": 0.190909,
+      "any_card": 0.160256,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 4,
+      "books": 3,
       "kickoff": "2026-12-06T16:30:00+00:00",
-      "observed_at": "2026-12-06T17:15:54.824718+00:00"
+      "observed_at": "2026-12-06T17:45:53.116449+00:00"
     },
     {
       "element_id": 526,
@@ -539,17 +539,17 @@
       "home_team": "Tottenham Hotspur",
       "away_team": "Arsenal",
       "club": "TOT",
-      "anytime_goal": 0.145833,
-      "first_goal": 0.090909,
+      "anytime_goal": 0.118056,
+      "first_goal": null,
       "last_goal": 0.076923,
       "anytime_assist": null,
-      "any_card": 0.208333,
+      "any_card": 0.18214,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 4,
+      "books": 3,
       "kickoff": "2026-12-06T16:30:00+00:00",
-      "observed_at": "2026-12-06T17:15:54.824718+00:00"
+      "observed_at": "2026-12-06T17:45:53.116449+00:00"
     },
     {
       "element_id": 14,
@@ -557,17 +557,17 @@
       "home_team": "Tottenham Hotspur",
       "away_team": "Arsenal",
       "club": "ARS",
-      "anytime_goal": 0.190909,
-      "first_goal": 0.093074,
-      "last_goal": 0.1,
+      "anytime_goal": 0.154762,
+      "first_goal": null,
+      "last_goal": 0.090909,
       "anytime_assist": null,
-      "any_card": 0.125,
+      "any_card": 0.10101,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 4,
+      "books": 3,
       "kickoff": "2026-12-06T16:30:00+00:00",
-      "observed_at": "2026-12-06T17:15:54.824718+00:00"
+      "observed_at": "2026-12-06T17:45:53.116449+00:00"
     },
     {
       "element_id": 31,
@@ -575,17 +575,17 @@
       "home_team": "Tottenham Hotspur",
       "away_team": "Arsenal",
       "club": "ARS",
-      "anytime_goal": 0.057692,
-      "first_goal": 0.026901,
-      "last_goal": 0.029412,
+      "anytime_goal": 0.04304,
+      "first_goal": null,
+      "last_goal": 0.019608,
       "anytime_assist": null,
       "any_card": null,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 4,
+      "books": 2,
       "kickoff": "2026-12-06T16:30:00+00:00",
-      "observed_at": "2026-12-06T17:15:54.824718+00:00"
+      "observed_at": "2026-12-06T17:45:53.116449+00:00"
     },
     {
       "element_id": 515,
@@ -593,17 +593,17 @@
       "home_team": "Tottenham Hotspur",
       "away_team": "Arsenal",
       "club": "TOT",
-      "anytime_goal": 0.133929,
-      "first_goal": 0.087121,
+      "anytime_goal": 0.107955,
+      "first_goal": null,
       "last_goal": 0.076923,
       "anytime_assist": null,
       "any_card": null,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 4,
+      "books": 2,
       "kickoff": "2026-12-06T16:30:00+00:00",
-      "observed_at": "2026-12-06T17:15:54.824718+00:00"
+      "observed_at": "2026-12-06T17:45:53.116449+00:00"
     },
     {
       "element_id": 112,
@@ -611,17 +611,17 @@
       "home_team": "Tottenham Hotspur",
       "away_team": "Arsenal",
       "club": "TOT",
-      "anytime_goal": 0.053221,
-      "first_goal": 0.038462,
+      "anytime_goal": 0.04304,
+      "first_goal": null,
       "last_goal": 0.029412,
       "anytime_assist": null,
-      "any_card": 0.280338,
+      "any_card": 0.242857,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 4,
+      "books": 3,
       "kickoff": "2026-12-06T16:30:00+00:00",
-      "observed_at": "2026-12-06T17:15:54.824718+00:00"
+      "observed_at": "2026-12-06T17:45:53.116449+00:00"
     },
     {
       "element_id": 5,
@@ -629,17 +629,17 @@
       "home_team": "Tottenham Hotspur",
       "away_team": "Arsenal",
       "club": "ARS",
-      "anytime_goal": 0.067873,
-      "first_goal": 0.029412,
-      "last_goal": 0.038462,
+      "anytime_goal": 0.053221,
+      "first_goal": null,
+      "last_goal": 0.029412,
       "anytime_assist": null,
-      "any_card": 0.267857,
+      "any_card": 0.225,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 4,
+      "books": 3,
       "kickoff": "2026-12-06T16:30:00+00:00",
-      "observed_at": "2026-12-06T17:15:54.824718+00:00"
+      "observed_at": "2026-12-06T17:45:53.116449+00:00"
     },
     {
       "element_id": 26,
@@ -647,17 +647,17 @@
       "home_team": "Tottenham Hotspur",
       "away_team": "Arsenal",
       "club": "ARS",
-      "anytime_goal": 0.263889,
-      "first_goal": 0.140873,
-      "last_goal": 0.166667,
+      "anytime_goal": 0.205263,
+      "first_goal": null,
+      "last_goal": 0.125,
       "anytime_assist": null,
-      "any_card": 0.216374,
+      "any_card": 0.174242,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 4,
+      "books": 3,
       "kickoff": "2026-12-06T16:30:00+00:00",
-      "observed_at": "2026-12-06T17:15:54.824718+00:00"
+      "observed_at": "2026-12-06T17:45:53.116449+00:00"
     },
     {
       "element_id": 601,
@@ -665,17 +665,17 @@
       "home_team": "Tottenham Hotspur",
       "away_team": "Arsenal",
       "club": "TOT",
-      "anytime_goal": 0.118056,
-      "first_goal": 0.076923,
+      "anytime_goal": 0.10101,
+      "first_goal": null,
       "last_goal": 0.058824,
       "anytime_assist": null,
-      "any_card": 0.20202,
+      "any_card": 0.176923,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 4,
+      "books": 3,
       "kickoff": "2026-12-06T16:30:00+00:00",
-      "observed_at": "2026-12-06T17:15:54.824718+00:00"
+      "observed_at": "2026-12-06T17:45:53.116449+00:00"
     },
     {
       "element_id": 4,
@@ -683,17 +683,17 @@
       "home_team": "Tottenham Hotspur",
       "away_team": "Arsenal",
       "club": "ARS",
-      "anytime_goal": 0.088462,
-      "first_goal": 0.047619,
-      "last_goal": 0.047619,
+      "anytime_goal": 0.076923,
+      "first_goal": null,
+      "last_goal": 0.038462,
       "anytime_assist": null,
-      "any_card": 0.230159,
+      "any_card": 0.188596,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 4,
+      "books": 3,
       "kickoff": "2026-12-06T16:30:00+00:00",
-      "observed_at": "2026-12-06T17:15:54.824718+00:00"
+      "observed_at": "2026-12-06T17:45:53.116449+00:00"
     },
     {
       "element_id": 15,
@@ -701,17 +701,17 @@
       "home_team": "Tottenham Hotspur",
       "away_team": "Arsenal",
       "club": "ARS",
-      "anytime_goal": 0.190909,
-      "first_goal": 0.087121,
-      "last_goal": 0.1,
+      "anytime_goal": 0.145833,
+      "first_goal": null,
+      "last_goal": 0.090909,
       "anytime_assist": null,
       "any_card": 0.160256,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 4,
+      "books": 3,
       "kickoff": "2026-12-06T16:30:00+00:00",
-      "observed_at": "2026-12-06T17:15:54.824718+00:00"
+      "observed_at": "2026-12-06T17:45:53.116449+00:00"
     },
     {
       "element_id": 503,
@@ -719,17 +719,17 @@
       "home_team": "Tottenham Hotspur",
       "away_team": "Arsenal",
       "club": "TOT",
-      "anytime_goal": 0.038515,
-      "first_goal": 0.021999,
+      "anytime_goal": 0.033937,
+      "first_goal": null,
       "last_goal": 0.019608,
       "anytime_assist": null,
-      "any_card": 0.257937,
+      "any_card": 0.225,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 4,
+      "books": 3,
       "kickoff": "2026-12-06T16:30:00+00:00",
-      "observed_at": "2026-12-06T17:15:54.824718+00:00"
+      "observed_at": "2026-12-06T17:45:53.116449+00:00"
     },
     {
       "element_id": 512,
@@ -738,16 +738,16 @@
       "away_team": "Arsenal",
       "club": "TOT",
       "anytime_goal": null,
-      "first_goal": 0.058824,
-      "last_goal": 0.322581,
+      "first_goal": null,
+      "last_goal": 0.434783,
       "anytime_assist": null,
-      "any_card": 0.20202,
+      "any_card": 0.171429,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 4,
+      "books": 2,
       "kickoff": "2026-12-06T16:30:00+00:00",
-      "observed_at": "2026-12-06T17:15:54.824718+00:00"
+      "observed_at": "2026-12-06T17:45:53.116449+00:00"
     },
     {
       "element_id": 16,
@@ -755,17 +755,17 @@
       "home_team": "Tottenham Hotspur",
       "away_team": "Arsenal",
       "club": "ARS",
-      "anytime_goal": 0.211111,
-      "first_goal": 0.105556,
-      "last_goal": 0.111111,
+      "anytime_goal": 0.174242,
+      "first_goal": null,
+      "last_goal": 0.1,
       "anytime_assist": null,
-      "any_card": 0.174242,
+      "any_card": 0.138095,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 4,
+      "books": 3,
       "kickoff": "2026-12-06T16:30:00+00:00",
-      "observed_at": "2026-12-06T17:15:54.824718+00:00"
+      "observed_at": "2026-12-06T17:45:53.116449+00:00"
     },
     {
       "element_id": 499,
@@ -773,17 +773,17 @@
       "home_team": "Tottenham Hotspur",
       "away_team": "Arsenal",
       "club": "TOT",
-      "anytime_goal": 0.04304,
-      "first_goal": 0.026901,
+      "anytime_goal": 0.033937,
+      "first_goal": null,
       "last_goal": 0.019608,
       "anytime_assist": null,
       "any_card": 0.315271,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 4,
+      "books": 3,
       "kickoff": "2026-12-06T16:30:00+00:00",
-      "observed_at": "2026-12-06T17:15:54.824718+00:00"
+      "observed_at": "2026-12-06T17:45:53.116449+00:00"
     },
     {
       "element_id": 8,
@@ -791,17 +791,17 @@
       "home_team": "Tottenham Hotspur",
       "away_team": "Arsenal",
       "club": "ARS",
-      "anytime_goal": 0.067873,
-      "first_goal": 0.029412,
-      "last_goal": 0.038462,
+      "anytime_goal": 0.062271,
+      "first_goal": null,
+      "last_goal": 0.029412,
       "anytime_assist": null,
-      "any_card": 0.211111,
+      "any_card": 0.20202,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 4,
+      "books": 3,
       "kickoff": "2026-12-06T16:30:00+00:00",
-      "observed_at": "2026-12-06T17:15:54.824718+00:00"
+      "observed_at": "2026-12-06T17:45:53.116449+00:00"
     },
     {
       "element_id": 516,
@@ -809,17 +809,17 @@
       "home_team": "Tottenham Hotspur",
       "away_team": "Arsenal",
       "club": "TOT",
-      "anytime_goal": 0.048643,
-      "first_goal": 0.026901,
+      "anytime_goal": 0.038515,
+      "first_goal": null,
       "last_goal": 0.019608,
       "anytime_assist": null,
-      "any_card": 0.332418,
+      "any_card": 0.28629,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 4,
+      "books": 3,
       "kickoff": "2026-12-06T16:30:00+00:00",
-      "observed_at": "2026-12-06T17:15:54.824718+00:00"
+      "observed_at": "2026-12-06T17:45:53.116449+00:00"
     },
     {
       "element_id": 455,
@@ -827,17 +827,17 @@
       "home_team": "Tottenham Hotspur",
       "away_team": "Arsenal",
       "club": "TOT",
-      "anytime_goal": 0.053221,
-      "first_goal": 0.029412,
+      "anytime_goal": 0.038515,
+      "first_goal": null,
       "last_goal": 0.019608,
       "anytime_assist": null,
       "any_card": null,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 4,
+      "books": 2,
       "kickoff": "2026-12-06T16:30:00+00:00",
-      "observed_at": "2026-12-06T17:15:54.824718+00:00"
+      "observed_at": "2026-12-06T17:45:53.116449+00:00"
     }
   ]
 }
