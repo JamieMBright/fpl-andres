@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "season": "2026-27",
-  "fetchedAt": "2026-12-06T13:25:56.184095+00:00",
+  "fetchedAt": "2026-12-06T15:54:25.729596+00:00",
   "source": "the-odds-api",
   "markets": [
     "player_goal_scorer_anytime",
@@ -17,20 +17,20 @@
   "quota": {
     "opening": {
       "cost": 0,
-      "used": 272,
-      "remaining": 228
+      "used": 283,
+      "remaining": 217
     },
     "closing": {
-      "cost": 4,
-      "used": 276,
-      "remaining": 224
+      "cost": 0,
+      "used": 283,
+      "remaining": 217
     },
-    "spentThisRun": 4
+    "spentThisRun": 0
   },
   "coverage": {
     "fixturesListed": 17,
     "fixturesVisitedThisRun": 15,
-    "fixturesWithQuotes": 3
+    "fixturesWithQuotes": 2
   },
   "nameMappingGaps": [],
   "fixtures": [
@@ -40,27 +40,26 @@
       "away_team": "Fulham",
       "home_short": "EVE",
       "away_short": "FUL",
-      "status": "returned",
-      "books": 5,
-      "outcomes": 366,
-      "offered_markets": [
-        "player_first_goal_scorer",
-        "player_goal_scorer_anytime",
-        "player_last_goal_scorer",
-        "player_to_receive_card"
-      ],
+      "status": "parse-error",
+      "books": 0,
+      "outcomes": null,
+      "offered_markets": [],
       "missing_markets": [
+        "player_goal_scorer_anytime",
+        "player_first_goal_scorer",
+        "player_last_goal_scorer",
         "player_assists",
+        "player_to_receive_card",
+        "player_to_receive_red_card",
         "player_shots",
-        "player_shots_on_target",
-        "player_to_receive_red_card"
+        "player_shots_on_target"
       ],
-      "player_rows_parsed": 43,
-      "player_rows_matched": 41,
-      "unmatched_names": ["Alex Borto", "Chibuzo Nwoko"],
-      "error": null,
+      "player_rows_parsed": 0,
+      "player_rows_matched": 0,
+      "unmatched_names": [],
+      "error": "HTTPStatusError",
       "kickoff": "2026-12-06T14:00:00+00:00",
-      "visited_at": "2026-12-06T13:25:56.184095+00:00"
+      "visited_at": "2026-12-06T15:54:25.729596+00:00"
     },
     {
       "event_id": "e6ead961d2200d2a81bb31c2e3e4b09b",
@@ -153,7 +152,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "visited_at": "2026-12-06T13:25:56.184095+00:00"
+      "visited_at": "2026-12-06T15:54:25.729596+00:00"
     },
     {
       "event_id": "719efb642d4e7a8c77f8eb9bd37e0039",
@@ -180,7 +179,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "visited_at": "2026-12-06T13:25:56.184095+00:00"
+      "visited_at": "2026-12-06T15:54:25.729596+00:00"
     },
     {
       "event_id": "6531f078db2bf0b53d3ea3c067f0ea9d",
@@ -207,7 +206,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "visited_at": "2026-12-06T13:25:56.184095+00:00"
+      "visited_at": "2026-12-06T15:54:25.729596+00:00"
     },
     {
       "event_id": "6f104e29ae14ebba34d3b1059afbb51b",
@@ -234,7 +233,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-12T17:30:00+00:00",
-      "visited_at": "2026-12-06T13:25:56.184095+00:00"
+      "visited_at": "2026-12-06T15:54:25.729596+00:00"
     },
     {
       "event_id": "2c8e89da011b4cea07b855999e1af51d",
@@ -261,7 +260,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-13T14:00:00+00:00",
-      "visited_at": "2026-12-06T13:25:56.184095+00:00"
+      "visited_at": "2026-12-06T15:54:25.729596+00:00"
     },
     {
       "event_id": "4ca33aecfb8b326b3972b8d72f3ee179",
@@ -288,7 +287,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-13T14:00:00+00:00",
-      "visited_at": "2026-12-06T13:25:56.184095+00:00"
+      "visited_at": "2026-12-06T15:54:25.729596+00:00"
     },
     {
       "event_id": "34d1c7380c6c304f12e434c3c87e430f",
@@ -315,7 +314,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-13T14:00:00+00:00",
-      "visited_at": "2026-12-06T13:25:56.184095+00:00"
+      "visited_at": "2026-12-06T15:54:25.729596+00:00"
     },
     {
       "event_id": "df7807df6be2c01cc46b590122c1cd7c",
@@ -342,7 +341,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-13T16:30:00+00:00",
-      "visited_at": "2026-12-06T13:25:56.184095+00:00"
+      "visited_at": "2026-12-06T15:54:25.729596+00:00"
     },
     {
       "event_id": "547d4be26857a5298eebdcb3e90b2ffa",
@@ -369,7 +368,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-13T19:00:00+00:00",
-      "visited_at": "2026-12-06T13:25:56.184095+00:00"
+      "visited_at": "2026-12-06T15:54:25.729596+00:00"
     },
     {
       "event_id": "3687b7421ae896a7d4f204ac3a424207",
@@ -396,7 +395,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-14T20:00:00+00:00",
-      "visited_at": "2026-12-06T13:25:56.184095+00:00"
+      "visited_at": "2026-12-06T15:54:25.729596+00:00"
     },
     {
       "event_id": "fc73f0c76cc7c7d2a4c371486578dddd",
@@ -423,7 +422,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-19T12:30:00+00:00",
-      "visited_at": "2026-12-06T13:25:56.184095+00:00"
+      "visited_at": "2026-12-06T15:54:25.729596+00:00"
     },
     {
       "event_id": "f5e520d67f4c776f3b24ba967e835d4c",
@@ -450,7 +449,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-19T15:00:00+00:00",
-      "visited_at": "2026-12-06T13:25:56.184095+00:00"
+      "visited_at": "2026-12-06T15:54:25.729596+00:00"
     },
     {
       "event_id": "66284619d2539becc21eabc92bcfdc67",
@@ -477,7 +476,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-19T15:00:00+00:00",
-      "visited_at": "2026-12-06T13:25:56.184095+00:00"
+      "visited_at": "2026-12-06T15:54:25.729596+00:00"
     },
     {
       "event_id": "071f9e0e91b0a046d4ea64ceb0634310",
@@ -504,7 +503,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-19T15:00:00+00:00",
-      "visited_at": "2026-12-06T13:25:56.184095+00:00"
+      "visited_at": "2026-12-06T15:54:25.729596+00:00"
     }
   ],
   "unmatched": [
