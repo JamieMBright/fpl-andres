@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "season": "2026-27",
-  "fetchedAt": "2026-12-06T03:15:57.073397+00:00",
+  "fetchedAt": "2026-12-06T13:25:56.184095+00:00",
   "source": "the-odds-api",
   "markets": [
     "player_goal_scorer_anytime",
@@ -17,13 +17,13 @@
   "quota": {
     "opening": {
       "cost": 0,
-      "used": 260,
-      "remaining": 240
+      "used": 272,
+      "remaining": 228
     },
     "closing": {
       "cost": 4,
-      "used": 264,
-      "remaining": 236
+      "used": 276,
+      "remaining": 224
     },
     "spentThisRun": 4
   },
@@ -42,7 +42,7 @@
       "away_short": "FUL",
       "status": "returned",
       "books": 5,
-      "outcomes": 491,
+      "outcomes": 366,
       "offered_markets": [
         "player_first_goal_scorer",
         "player_goal_scorer_anytime",
@@ -55,12 +55,12 @@
         "player_shots_on_target",
         "player_to_receive_red_card"
       ],
-      "player_rows_parsed": 46,
-      "player_rows_matched": 44,
+      "player_rows_parsed": 43,
+      "player_rows_matched": 41,
       "unmatched_names": ["Alex Borto", "Chibuzo Nwoko"],
       "error": null,
       "kickoff": "2026-12-06T14:00:00+00:00",
-      "visited_at": "2026-12-06T03:15:57.073397+00:00"
+      "visited_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "event_id": "e6ead961d2200d2a81bb31c2e3e4b09b",
@@ -153,7 +153,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "visited_at": "2026-12-06T03:15:57.073397+00:00"
+      "visited_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "event_id": "719efb642d4e7a8c77f8eb9bd37e0039",
@@ -180,7 +180,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "visited_at": "2026-12-06T03:15:57.073397+00:00"
+      "visited_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "event_id": "6531f078db2bf0b53d3ea3c067f0ea9d",
@@ -207,7 +207,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "visited_at": "2026-12-06T03:15:57.073397+00:00"
+      "visited_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "event_id": "6f104e29ae14ebba34d3b1059afbb51b",
@@ -234,7 +234,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-12T17:30:00+00:00",
-      "visited_at": "2026-12-06T03:15:57.073397+00:00"
+      "visited_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "event_id": "2c8e89da011b4cea07b855999e1af51d",
@@ -261,7 +261,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-13T14:00:00+00:00",
-      "visited_at": "2026-12-06T03:15:57.073397+00:00"
+      "visited_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "event_id": "4ca33aecfb8b326b3972b8d72f3ee179",
@@ -288,7 +288,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-13T14:00:00+00:00",
-      "visited_at": "2026-12-06T03:15:57.073397+00:00"
+      "visited_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "event_id": "34d1c7380c6c304f12e434c3c87e430f",
@@ -315,7 +315,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-13T14:00:00+00:00",
-      "visited_at": "2026-12-06T03:15:57.073397+00:00"
+      "visited_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "event_id": "df7807df6be2c01cc46b590122c1cd7c",
@@ -342,7 +342,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-13T16:30:00+00:00",
-      "visited_at": "2026-12-06T03:15:57.073397+00:00"
+      "visited_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "event_id": "547d4be26857a5298eebdcb3e90b2ffa",
@@ -369,7 +369,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-13T19:00:00+00:00",
-      "visited_at": "2026-12-06T03:15:57.073397+00:00"
+      "visited_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "event_id": "3687b7421ae896a7d4f204ac3a424207",
@@ -396,7 +396,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-14T20:00:00+00:00",
-      "visited_at": "2026-12-06T03:15:57.073397+00:00"
+      "visited_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "event_id": "fc73f0c76cc7c7d2a4c371486578dddd",
@@ -423,7 +423,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-19T12:30:00+00:00",
-      "visited_at": "2026-12-06T03:15:57.073397+00:00"
+      "visited_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "event_id": "f5e520d67f4c776f3b24ba967e835d4c",
@@ -450,7 +450,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-19T15:00:00+00:00",
-      "visited_at": "2026-12-06T03:15:57.073397+00:00"
+      "visited_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "event_id": "66284619d2539becc21eabc92bcfdc67",
@@ -477,7 +477,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-19T15:00:00+00:00",
-      "visited_at": "2026-12-06T03:15:57.073397+00:00"
+      "visited_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "event_id": "071f9e0e91b0a046d4ea64ceb0634310",
@@ -504,7 +504,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-19T15:00:00+00:00",
-      "visited_at": "2026-12-06T03:15:57.073397+00:00"
+      "visited_at": "2026-12-06T13:25:56.184095+00:00"
     }
   ],
   "unmatched": [
@@ -2308,17 +2308,17 @@
       "home_team": "Everton",
       "away_team": "Fulham",
       "club": "EVE",
-      "anytime_goal": 0.083916,
+      "anytime_goal": 0.081169,
       "first_goal": 0.029412,
       "last_goal": 0.029412,
       "anytime_assist": null,
-      "any_card": 0.213959,
+      "any_card": 0.222222,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 5,
+      "books": 2,
       "kickoff": "2026-12-06T14:00:00+00:00",
-      "observed_at": "2026-12-06T03:15:57.073397+00:00"
+      "observed_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "element_id": null,
@@ -2336,7 +2336,7 @@
       "shots_on_target": null,
       "books": 1,
       "kickoff": "2026-12-06T14:00:00+00:00",
-      "observed_at": "2026-12-06T03:15:57.073397+00:00"
+      "observed_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "element_id": 261,
@@ -2344,17 +2344,17 @@
       "home_team": "Everton",
       "away_team": "Fulham",
       "club": "FUL",
-      "anytime_goal": 0.178571,
-      "first_goal": 0.074176,
+      "anytime_goal": 0.177866,
+      "first_goal": 0.076923,
       "last_goal": 0.076923,
       "anytime_assist": null,
-      "any_card": 0.142857,
+      "any_card": 0.130252,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 5,
+      "books": 2,
       "kickoff": "2026-12-06T14:00:00+00:00",
-      "observed_at": "2026-12-06T03:15:57.073397+00:00"
+      "observed_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "element_id": 254,
@@ -2362,17 +2362,17 @@
       "home_team": "Everton",
       "away_team": "Fulham",
       "club": "FUL",
-      "anytime_goal": 0.069048,
+      "anytime_goal": 0.066667,
       "first_goal": 0.024695,
       "last_goal": 0.029412,
       "anytime_assist": null,
-      "any_card": 0.25,
+      "any_card": 0.238095,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
       "books": 5,
       "kickoff": "2026-12-06T14:00:00+00:00",
-      "observed_at": "2026-12-06T03:15:57.073397+00:00"
+      "observed_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "element_id": 250,
@@ -2384,13 +2384,13 @@
       "first_goal": null,
       "last_goal": null,
       "anytime_assist": null,
-      "any_card": 0.111111,
+      "any_card": 0.126984,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 1,
+      "books": 2,
       "kickoff": "2026-12-06T14:00:00+00:00",
-      "observed_at": "2026-12-06T03:15:57.073397+00:00"
+      "observed_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "element_id": 654,
@@ -2398,17 +2398,17 @@
       "home_team": "Everton",
       "away_team": "Fulham",
       "club": "EVE",
-      "anytime_goal": 0.294118,
-      "first_goal": null,
+      "anytime_goal": 0.284848,
+      "first_goal": 0.125,
       "last_goal": 0.125,
       "anytime_assist": null,
-      "any_card": 0.59505,
+      "any_card": 0.210526,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 3,
+      "books": 2,
       "kickoff": "2026-12-06T14:00:00+00:00",
-      "observed_at": "2026-12-06T03:15:57.073397+00:00"
+      "observed_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "element_id": 209,
@@ -2416,17 +2416,17 @@
       "home_team": "Everton",
       "away_team": "Fulham",
       "club": "EVE",
-      "anytime_goal": 0.285714,
-      "first_goal": 0.125,
-      "last_goal": 0.125,
+      "anytime_goal": 0.269162,
+      "first_goal": 0.142857,
+      "last_goal": 0.142857,
       "anytime_assist": null,
-      "any_card": 0.213959,
+      "any_card": 0.210526,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 5,
+      "books": 2,
       "kickoff": "2026-12-06T14:00:00+00:00",
-      "observed_at": "2026-12-06T03:15:57.073397+00:00"
+      "observed_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "element_id": 257,
@@ -2434,17 +2434,17 @@
       "home_team": "Everton",
       "away_team": "Fulham",
       "club": "FUL",
-      "anytime_goal": 0.066667,
-      "first_goal": 0.022304,
+      "anytime_goal": 0.06036,
+      "first_goal": 0.020221,
       "last_goal": 0.029412,
       "anytime_assist": null,
-      "any_card": 0.230947,
+      "any_card": 0.226585,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
       "books": 5,
       "kickoff": "2026-12-06T14:00:00+00:00",
-      "observed_at": "2026-12-06T03:15:57.073397+00:00"
+      "observed_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "element_id": 243,
@@ -2452,17 +2452,17 @@
       "home_team": "Everton",
       "away_team": "Fulham",
       "club": "EVE",
-      "anytime_goal": 0.181818,
-      "first_goal": 0.062745,
+      "anytime_goal": 0.174242,
+      "first_goal": 0.058824,
       "last_goal": 0.058824,
       "anytime_assist": null,
-      "any_card": 0.246951,
+      "any_card": 0.249226,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 5,
+      "books": 2,
       "kickoff": "2026-12-06T14:00:00+00:00",
-      "observed_at": "2026-12-06T03:15:57.073397+00:00"
+      "observed_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "element_id": 570,
@@ -2470,17 +2470,17 @@
       "home_team": "Everton",
       "away_team": "Fulham",
       "club": "FUL",
-      "anytime_goal": 0.205263,
-      "first_goal": 0.090909,
+      "anytime_goal": 0.190909,
+      "first_goal": 0.083333,
       "last_goal": 0.090909,
       "anytime_assist": null,
-      "any_card": 0.263158,
+      "any_card": 0.236842,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
       "books": 5,
       "kickoff": "2026-12-06T14:00:00+00:00",
-      "observed_at": "2026-12-06T03:15:57.073397+00:00"
+      "observed_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "element_id": null,
@@ -2498,25 +2498,7 @@
       "shots_on_target": null,
       "books": 1,
       "kickoff": "2026-12-06T14:00:00+00:00",
-      "observed_at": "2026-12-06T03:15:57.073397+00:00"
-    },
-    {
-      "element_id": 21,
-      "quoted_name": "Christian Norgaard",
-      "home_team": "Everton",
-      "away_team": "Fulham",
-      "club": "EVE",
-      "anytime_goal": 0.536716,
-      "first_goal": 0.038462,
-      "last_goal": null,
-      "anytime_assist": null,
-      "any_card": 0.291986,
-      "red_card": null,
-      "shots": null,
-      "shots_on_target": null,
-      "books": 3,
-      "kickoff": "2026-12-06T14:00:00+00:00",
-      "observed_at": "2026-12-06T03:15:57.073397+00:00"
+      "observed_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "element_id": 650,
@@ -2524,35 +2506,17 @@
       "home_team": "Everton",
       "away_team": "Fulham",
       "club": "FUL",
-      "anytime_goal": 0.074176,
-      "first_goal": 0.026901,
+      "anytime_goal": 0.060714,
+      "first_goal": 0.019804,
       "last_goal": 0.029412,
       "anytime_assist": null,
-      "any_card": 0.253846,
+      "any_card": 0.2,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
       "books": 5,
       "kickoff": "2026-12-06T14:00:00+00:00",
-      "observed_at": "2026-12-06T03:15:57.073397+00:00"
-    },
-    {
-      "element_id": 262,
-      "quoted_name": "Emile Smith-Rowe",
-      "home_team": "Everton",
-      "away_team": "Fulham",
-      "club": "FUL",
-      "anytime_goal": 0.585959,
-      "first_goal": 0.083333,
-      "last_goal": null,
-      "anytime_assist": null,
-      "any_card": 0.578383,
-      "red_card": null,
-      "shots": null,
-      "shots_on_target": null,
-      "books": 3,
-      "kickoff": "2026-12-06T14:00:00+00:00",
-      "observed_at": "2026-12-06T03:15:57.073397+00:00"
+      "observed_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "element_id": 569,
@@ -2560,17 +2524,17 @@
       "home_team": "Everton",
       "away_team": "Fulham",
       "club": "FUL",
-      "anytime_goal": 0.267857,
-      "first_goal": 0.105556,
-      "last_goal": 0.111111,
+      "anytime_goal": 0.280338,
+      "first_goal": 0.090909,
+      "last_goal": 0.090909,
       "anytime_assist": null,
-      "any_card": 0.213959,
+      "any_card": 0.195238,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 5,
+      "books": 2,
       "kickoff": "2026-12-06T14:00:00+00:00",
-      "observed_at": "2026-12-06T03:15:57.073397+00:00"
+      "observed_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "element_id": 244,
@@ -2578,17 +2542,17 @@
       "home_team": "Everton",
       "away_team": "Fulham",
       "club": "EVE",
-      "anytime_goal": 0.114379,
-      "first_goal": 0.04097,
+      "anytime_goal": 0.118056,
+      "first_goal": 0.038462,
       "last_goal": 0.038462,
       "anytime_assist": null,
-      "any_card": 0.235327,
+      "any_card": 0.252381,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 5,
+      "books": 2,
       "kickoff": "2026-12-06T14:00:00+00:00",
-      "observed_at": "2026-12-06T03:15:57.073397+00:00"
+      "observed_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "element_id": 270,
@@ -2596,17 +2560,17 @@
       "home_team": "Everton",
       "away_team": "Fulham",
       "club": "FUL",
-      "anytime_goal": 0.114379,
-      "first_goal": 0.03536,
-      "last_goal": 0.038462,
+      "anytime_goal": 0.104278,
+      "first_goal": 0.029412,
+      "last_goal": 0.029412,
       "anytime_assist": null,
-      "any_card": 0.283702,
+      "any_card": 0.285948,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 5,
+      "books": 2,
       "kickoff": "2026-12-06T14:00:00+00:00",
-      "observed_at": "2026-12-06T03:15:57.073397+00:00"
+      "observed_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "element_id": 247,
@@ -2615,16 +2579,16 @@
       "away_team": "Fulham",
       "club": "EVE",
       "anytime_goal": 0.154762,
-      "first_goal": 0.055728,
+      "first_goal": 0.053221,
       "last_goal": 0.058824,
       "anytime_assist": null,
-      "any_card": 0.235327,
+      "any_card": 0.226585,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
       "books": 5,
       "kickoff": "2026-12-06T14:00:00+00:00",
-      "observed_at": "2026-12-06T03:15:57.073397+00:00"
+      "observed_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "element_id": 635,
@@ -2632,17 +2596,17 @@
       "home_team": "Everton",
       "away_team": "Fulham",
       "club": "FUL",
-      "anytime_goal": 0.097619,
-      "first_goal": 0.038462,
-      "last_goal": 0.038462,
+      "anytime_goal": 0.145833,
+      "first_goal": 0.062745,
+      "last_goal": 0.058824,
       "anytime_assist": null,
-      "any_card": 0.2189,
+      "any_card": 0.210526,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
       "books": 5,
       "kickoff": "2026-12-06T14:00:00+00:00",
-      "observed_at": "2026-12-06T03:15:57.073397+00:00"
+      "observed_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "element_id": 238,
@@ -2650,17 +2614,17 @@
       "home_team": "Everton",
       "away_team": "Fulham",
       "club": "EVE",
-      "anytime_goal": 0.205263,
-      "first_goal": 0.083916,
+      "anytime_goal": 0.190909,
+      "first_goal": 0.080128,
       "last_goal": 0.090909,
       "anytime_assist": null,
-      "any_card": 0.246951,
+      "any_card": 0.239943,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
       "books": 5,
       "kickoff": "2026-12-06T14:00:00+00:00",
-      "observed_at": "2026-12-06T03:15:57.073397+00:00"
+      "observed_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "element_id": 232,
@@ -2672,13 +2636,13 @@
       "first_goal": 0.029412,
       "last_goal": 0.029412,
       "anytime_assist": null,
-      "any_card": 0.222222,
+      "any_card": 0.23312,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 5,
+      "books": 2,
       "kickoff": "2026-12-06T14:00:00+00:00",
-      "observed_at": "2026-12-06T03:15:57.073397+00:00"
+      "observed_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "element_id": 239,
@@ -2686,17 +2650,17 @@
       "home_team": "Everton",
       "away_team": "Fulham",
       "club": "EVE",
-      "anytime_goal": 0.114379,
-      "first_goal": 0.045549,
+      "anytime_goal": 0.106443,
+      "first_goal": 0.047619,
       "last_goal": 0.047619,
       "anytime_assist": null,
-      "any_card": 0.259784,
+      "any_card": 0.264912,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
       "books": 5,
       "kickoff": "2026-12-06T14:00:00+00:00",
-      "observed_at": "2026-12-06T03:15:57.073397+00:00"
+      "observed_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "element_id": 230,
@@ -2704,17 +2668,17 @@
       "home_team": "Everton",
       "away_team": "Fulham",
       "club": "EVE",
-      "anytime_goal": 0.087121,
+      "anytime_goal": 0.080128,
       "first_goal": 0.038462,
       "last_goal": 0.038462,
       "anytime_assist": null,
-      "any_card": 0.20098,
+      "any_card": 0.160256,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
       "books": 5,
       "kickoff": "2026-12-06T14:00:00+00:00",
-      "observed_at": "2026-12-06T03:15:57.073397+00:00"
+      "observed_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "element_id": 253,
@@ -2722,27 +2686,9 @@
       "home_team": "Everton",
       "away_team": "Fulham",
       "club": "FUL",
-      "anytime_goal": 0.066667,
-      "first_goal": 0.02439,
+      "anytime_goal": 0.0625,
+      "first_goal": null,
       "last_goal": null,
-      "anytime_assist": null,
-      "any_card": 0.22911,
-      "red_card": null,
-      "shots": null,
-      "shots_on_target": null,
-      "books": 4,
-      "kickoff": "2026-12-06T14:00:00+00:00",
-      "observed_at": "2026-12-06T03:15:57.073397+00:00"
-    },
-    {
-      "element_id": 272,
-      "quoted_name": "Jonah Kusi-Asare",
-      "home_team": "Everton",
-      "away_team": "Fulham",
-      "club": "FUL",
-      "anytime_goal": 0.416667,
-      "first_goal": 0.181818,
-      "last_goal": 0.181818,
       "anytime_assist": null,
       "any_card": null,
       "red_card": null,
@@ -2750,7 +2696,7 @@
       "shots_on_target": null,
       "books": 1,
       "kickoff": "2026-12-06T14:00:00+00:00",
-      "observed_at": "2026-12-06T03:15:57.073397+00:00"
+      "observed_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "element_id": 226,
@@ -2762,13 +2708,13 @@
       "first_goal": null,
       "last_goal": null,
       "anytime_assist": null,
-      "any_card": 0.090909,
+      "any_card": 0.116883,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 1,
+      "books": 2,
       "kickoff": "2026-12-06T14:00:00+00:00",
-      "observed_at": "2026-12-06T03:15:57.073397+00:00"
+      "observed_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "element_id": 255,
@@ -2776,17 +2722,17 @@
       "home_team": "Everton",
       "away_team": "Fulham",
       "club": "FUL",
-      "anytime_goal": 0.076923,
-      "first_goal": 0.02451,
-      "last_goal": 0.029412,
+      "anytime_goal": 0.074176,
+      "first_goal": 0.019608,
+      "last_goal": 0.019608,
       "anytime_assist": null,
-      "any_card": 0.263158,
+      "any_card": 0.236842,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 5,
+      "books": 2,
       "kickoff": "2026-12-06T14:00:00+00:00",
-      "observed_at": "2026-12-06T03:15:57.073397+00:00"
+      "observed_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "element_id": 268,
@@ -2794,17 +2740,17 @@
       "home_team": "Everton",
       "away_team": "Fulham",
       "club": "FUL",
-      "anytime_goal": 0.236111,
-      "first_goal": 0.095455,
-      "last_goal": 0.1,
+      "anytime_goal": 0.236695,
+      "first_goal": 0.090909,
+      "last_goal": 0.090909,
       "anytime_assist": null,
-      "any_card": 0.213959,
+      "any_card": 0.205263,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 5,
+      "books": 2,
       "kickoff": "2026-12-06T14:00:00+00:00",
-      "observed_at": "2026-12-06T03:15:57.073397+00:00"
+      "observed_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "element_id": 256,
@@ -2813,16 +2759,16 @@
       "away_team": "Fulham",
       "club": "FUL",
       "anytime_goal": 0.067873,
-      "first_goal": 0.022304,
-      "last_goal": 0.029412,
+      "first_goal": 0.019608,
+      "last_goal": 0.019608,
       "anytime_assist": null,
-      "any_card": 0.258333,
+      "any_card": 0.264912,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 5,
+      "books": 2,
       "kickoff": "2026-12-06T14:00:00+00:00",
-      "observed_at": "2026-12-06T03:15:57.073397+00:00"
+      "observed_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "element_id": 263,
@@ -2830,17 +2776,17 @@
       "home_team": "Everton",
       "away_team": "Fulham",
       "club": "FUL",
-      "anytime_goal": 0.222222,
+      "anytime_goal": 0.205263,
       "first_goal": 0.076923,
       "last_goal": 0.076923,
       "anytime_assist": null,
-      "any_card": 0.25,
+      "any_card": 0.238095,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 5,
+      "books": 2,
       "kickoff": "2026-12-06T14:00:00+00:00",
-      "observed_at": "2026-12-06T03:15:57.073397+00:00"
+      "observed_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "element_id": 236,
@@ -2848,7 +2794,7 @@
       "home_team": "Everton",
       "away_team": "Fulham",
       "club": "EVE",
-      "anytime_goal": 0.281746,
+      "anytime_goal": 0.266667,
       "first_goal": 0.125,
       "last_goal": 0.125,
       "anytime_assist": null,
@@ -2858,7 +2804,7 @@
       "shots_on_target": null,
       "books": 5,
       "kickoff": "2026-12-06T14:00:00+00:00",
-      "observed_at": "2026-12-06T03:15:57.073397+00:00"
+      "observed_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "element_id": 636,
@@ -2866,17 +2812,17 @@
       "home_team": "Everton",
       "away_team": "Fulham",
       "club": "FUL",
-      "anytime_goal": 0.133333,
-      "first_goal": null,
-      "last_goal": 0.038462,
+      "anytime_goal": 0.104278,
+      "first_goal": 0.029412,
+      "last_goal": 0.029412,
       "anytime_assist": null,
       "any_card": 0.347222,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 3,
+      "books": 2,
       "kickoff": "2026-12-06T14:00:00+00:00",
-      "observed_at": "2026-12-06T03:15:57.073397+00:00"
+      "observed_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "element_id": 227,
@@ -2894,7 +2840,7 @@
       "shots_on_target": null,
       "books": 1,
       "kickoff": "2026-12-06T14:00:00+00:00",
-      "observed_at": "2026-12-06T03:15:57.073397+00:00"
+      "observed_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "element_id": 246,
@@ -2902,9 +2848,9 @@
       "home_team": "Everton",
       "away_team": "Fulham",
       "club": "EVE",
-      "anytime_goal": 0.160256,
-      "first_goal": 0.05719,
-      "last_goal": 0.058824,
+      "anytime_goal": 0.126984,
+      "first_goal": 0.054094,
+      "last_goal": 0.047619,
       "anytime_assist": null,
       "any_card": 0.2,
       "red_card": null,
@@ -2912,7 +2858,7 @@
       "shots_on_target": null,
       "books": 5,
       "kickoff": "2026-12-06T14:00:00+00:00",
-      "observed_at": "2026-12-06T03:15:57.073397+00:00"
+      "observed_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "element_id": 231,
@@ -2920,17 +2866,17 @@
       "home_team": "Everton",
       "away_team": "Fulham",
       "club": "EVE",
-      "anytime_goal": 0.114379,
-      "first_goal": 0.04097,
+      "anytime_goal": 0.097222,
+      "first_goal": 0.04304,
       "last_goal": 0.038462,
       "anytime_assist": null,
-      "any_card": 0.188596,
+      "any_card": 0.160256,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
       "books": 5,
       "kickoff": "2026-12-06T14:00:00+00:00",
-      "observed_at": "2026-12-06T03:15:57.073397+00:00"
+      "observed_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "element_id": 271,
@@ -2938,17 +2884,17 @@
       "home_team": "Everton",
       "away_team": "Fulham",
       "club": "FUL",
-      "anytime_goal": 0.385185,
-      "first_goal": 0.174242,
-      "last_goal": 0.181818,
+      "anytime_goal": 0.36969,
+      "first_goal": 0.160256,
+      "last_goal": 0.166667,
       "anytime_assist": null,
-      "any_card": 0.230263,
+      "any_card": 0.205263,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
       "books": 5,
       "kickoff": "2026-12-06T14:00:00+00:00",
-      "observed_at": "2026-12-06T03:15:57.073397+00:00"
+      "observed_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "element_id": 269,
@@ -2956,17 +2902,17 @@
       "home_team": "Everton",
       "away_team": "Fulham",
       "club": "FUL",
-      "anytime_goal": 0.166667,
-      "first_goal": 0.076923,
+      "anytime_goal": 0.160256,
+      "first_goal": 0.069048,
       "last_goal": 0.076923,
       "anytime_assist": null,
-      "any_card": 0.246951,
+      "any_card": 0.240473,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
       "books": 5,
       "kickoff": "2026-12-06T14:00:00+00:00",
-      "observed_at": "2026-12-06T03:15:57.073397+00:00"
+      "observed_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "element_id": 265,
@@ -2974,17 +2920,17 @@
       "home_team": "Everton",
       "away_team": "Fulham",
       "club": "FUL",
-      "anytime_goal": 0.083333,
-      "first_goal": 0.038462,
-      "last_goal": 0.038462,
+      "anytime_goal": 0.071795,
+      "first_goal": 0.030835,
+      "last_goal": 0.029412,
       "anytime_assist": null,
-      "any_card": 0.25,
+      "any_card": 0.234521,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
       "books": 5,
       "kickoff": "2026-12-06T14:00:00+00:00",
-      "observed_at": "2026-12-06T03:15:57.073397+00:00"
+      "observed_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "element_id": 580,
@@ -2992,8 +2938,8 @@
       "home_team": "Everton",
       "away_team": "Fulham",
       "club": "FUL",
-      "anytime_goal": 0.118056,
-      "first_goal": 0.047619,
+      "anytime_goal": 0.102632,
+      "first_goal": 0.045549,
       "last_goal": 0.047619,
       "anytime_assist": null,
       "any_card": 0.264912,
@@ -3002,7 +2948,7 @@
       "shots_on_target": null,
       "books": 5,
       "kickoff": "2026-12-06T14:00:00+00:00",
-      "observed_at": "2026-12-06T03:15:57.073397+00:00"
+      "observed_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "element_id": 249,
@@ -3011,7 +2957,7 @@
       "away_team": "Fulham",
       "club": "EVE",
       "anytime_goal": 0.410084,
-      "first_goal": 0.2,
+      "first_goal": 0.205263,
       "last_goal": 0.210526,
       "anytime_assist": null,
       "any_card": 0.181818,
@@ -3020,7 +2966,7 @@
       "shots_on_target": null,
       "books": 5,
       "kickoff": "2026-12-06T14:00:00+00:00",
-      "observed_at": "2026-12-06T03:15:57.073397+00:00"
+      "observed_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "element_id": 258,
@@ -3028,17 +2974,17 @@
       "home_team": "Everton",
       "away_team": "Fulham",
       "club": "FUL",
-      "anytime_goal": 0.078788,
-      "first_goal": 0.026901,
+      "anytime_goal": 0.074866,
+      "first_goal": 0.028595,
       "last_goal": 0.029412,
       "anytime_assist": null,
-      "any_card": 0.291986,
+      "any_card": 0.267857,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
       "books": 5,
       "kickoff": "2026-12-06T14:00:00+00:00",
-      "observed_at": "2026-12-06T03:15:57.073397+00:00"
+      "observed_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "element_id": 266,
@@ -3046,17 +2992,17 @@
       "home_team": "Everton",
       "away_team": "Fulham",
       "club": "FUL",
-      "anytime_goal": 0.125,
-      "first_goal": 0.045549,
-      "last_goal": 0.047619,
+      "anytime_goal": 0.126984,
+      "first_goal": 0.038462,
+      "last_goal": 0.038462,
       "anytime_assist": null,
-      "any_card": 0.222222,
+      "any_card": 0.230947,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 5,
+      "books": 2,
       "kickoff": "2026-12-06T14:00:00+00:00",
-      "observed_at": "2026-12-06T03:15:57.073397+00:00"
+      "observed_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "element_id": 228,
@@ -3074,7 +3020,7 @@
       "shots_on_target": null,
       "books": 1,
       "kickoff": "2026-12-06T14:00:00+00:00",
-      "observed_at": "2026-12-06T03:15:57.073397+00:00"
+      "observed_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "element_id": 245,
@@ -3082,17 +3028,17 @@
       "home_team": "Everton",
       "away_team": "Fulham",
       "club": "EVE",
-      "anytime_goal": 0.174242,
-      "first_goal": 0.071795,
+      "anytime_goal": 0.153409,
+      "first_goal": 0.061111,
       "last_goal": 0.076923,
       "anytime_assist": null,
-      "any_card": 0.205263,
+      "any_card": 0.2,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
       "books": 5,
       "kickoff": "2026-12-06T14:00:00+00:00",
-      "observed_at": "2026-12-06T03:15:57.073397+00:00"
+      "observed_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "element_id": 242,
@@ -3101,16 +3047,16 @@
       "away_team": "Fulham",
       "club": "EVE",
       "anytime_goal": 0.222222,
-      "first_goal": 0.087121,
+      "first_goal": 0.090909,
       "last_goal": 0.090909,
       "anytime_assist": null,
-      "any_card": 0.205263,
+      "any_card": 0.164087,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
-      "books": 5,
+      "books": 2,
       "kickoff": "2026-12-06T14:00:00+00:00",
-      "observed_at": "2026-12-06T03:15:57.073397+00:00"
+      "observed_at": "2026-12-06T13:25:56.184095+00:00"
     },
     {
       "element_id": 233,
@@ -3118,17 +3064,17 @@
       "home_team": "Everton",
       "away_team": "Fulham",
       "club": "EVE",
-      "anytime_goal": 0.071795,
+      "anytime_goal": 0.058333,
       "first_goal": 0.019608,
       "last_goal": 0.019608,
       "anytime_assist": null,
-      "any_card": 0.174242,
+      "any_card": 0.160256,
       "red_card": null,
       "shots": null,
       "shots_on_target": null,
       "books": 5,
       "kickoff": "2026-12-06T14:00:00+00:00",
-      "observed_at": "2026-12-06T03:15:57.073397+00:00"
+      "observed_at": "2026-12-06T13:25:56.184095+00:00"
     }
   ]
 }
