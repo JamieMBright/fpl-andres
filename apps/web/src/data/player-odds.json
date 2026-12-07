@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "season": "2026-27",
-  "fetchedAt": "2026-12-07T20:03:09.048303+00:00",
+  "fetchedAt": "2026-12-07T21:58:55.383309+00:00",
   "source": "the-odds-api",
   "markets": [
     "player_goal_scorer_anytime",
@@ -17,19 +17,19 @@
   "quota": {
     "opening": {
       "cost": 0,
-      "used": 324,
-      "remaining": 176
+      "used": 341,
+      "remaining": 159
     },
     "closing": {
-      "cost": 3,
-      "used": 327,
-      "remaining": 173
+      "cost": 0,
+      "used": 341,
+      "remaining": 159
     },
-    "spentThisRun": 3
+    "spentThisRun": 0
   },
   "coverage": {
     "fixturesListed": 20,
-    "fixturesVisitedThisRun": 1,
+    "fixturesVisitedThisRun": 15,
     "fixturesWithQuotes": 2
   },
   "nameMappingGaps": [],
@@ -115,7 +115,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "visited_at": "2026-12-07T06:33:21.251273+00:00"
+      "visited_at": "2026-12-07T21:58:55.383309+00:00"
     },
     {
       "event_id": "6f104e29ae14ebba34d3b1059afbb51b",
@@ -142,7 +142,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-12T17:30:00+00:00",
-      "visited_at": "2026-12-07T06:33:21.251273+00:00"
+      "visited_at": "2026-12-07T21:58:55.383309+00:00"
     },
     {
       "event_id": "2c8e89da011b4cea07b855999e1af51d",
@@ -169,7 +169,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-13T14:00:00+00:00",
-      "visited_at": "2026-12-07T06:33:21.251273+00:00"
+      "visited_at": "2026-12-07T21:58:55.383309+00:00"
     },
     {
       "event_id": "4ca33aecfb8b326b3972b8d72f3ee179",
@@ -196,7 +196,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-13T14:00:00+00:00",
-      "visited_at": "2026-12-07T06:33:21.251273+00:00"
+      "visited_at": "2026-12-07T21:58:55.383309+00:00"
     },
     {
       "event_id": "34d1c7380c6c304f12e434c3c87e430f",
@@ -223,7 +223,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-13T14:00:00+00:00",
-      "visited_at": "2026-12-07T06:33:21.251273+00:00"
+      "visited_at": "2026-12-07T21:58:55.383309+00:00"
     },
     {
       "event_id": "df7807df6be2c01cc46b590122c1cd7c",
@@ -250,7 +250,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-13T16:30:00+00:00",
-      "visited_at": "2026-12-07T06:33:21.251273+00:00"
+      "visited_at": "2026-12-07T21:58:55.383309+00:00"
     },
     {
       "event_id": "547d4be26857a5298eebdcb3e90b2ffa",
@@ -277,7 +277,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-13T19:00:00+00:00",
-      "visited_at": "2026-12-07T06:33:21.251273+00:00"
+      "visited_at": "2026-12-07T21:58:55.383309+00:00"
     },
     {
       "event_id": "3687b7421ae896a7d4f204ac3a424207",
@@ -304,7 +304,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-14T20:00:00+00:00",
-      "visited_at": "2026-12-07T06:33:21.251273+00:00"
+      "visited_at": "2026-12-07T21:58:55.383309+00:00"
     },
     {
       "event_id": "fc73f0c76cc7c7d2a4c371486578dddd",
@@ -331,7 +331,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-19T12:30:00+00:00",
-      "visited_at": "2026-12-07T06:33:21.251273+00:00"
+      "visited_at": "2026-12-07T21:58:55.383309+00:00"
     },
     {
       "event_id": "f5e520d67f4c776f3b24ba967e835d4c",
@@ -358,7 +358,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-19T15:00:00+00:00",
-      "visited_at": "2026-12-07T06:33:21.251273+00:00"
+      "visited_at": "2026-12-07T21:58:55.383309+00:00"
     },
     {
       "event_id": "66284619d2539becc21eabc92bcfdc67",
@@ -385,7 +385,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-19T15:00:00+00:00",
-      "visited_at": "2026-12-07T06:33:21.251273+00:00"
+      "visited_at": "2026-12-07T21:58:55.383309+00:00"
     },
     {
       "event_id": "071f9e0e91b0a046d4ea64ceb0634310",
@@ -412,7 +412,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-19T15:00:00+00:00",
-      "visited_at": "2026-12-07T06:33:21.251273+00:00"
+      "visited_at": "2026-12-07T21:58:55.383309+00:00"
     },
     {
       "event_id": "6a21bda9a4928a268d1cf1c325cc4c2e",
@@ -420,26 +420,26 @@
       "away_team": "Tottenham Hotspur",
       "home_short": "LIV",
       "away_short": "TOT",
-      "status": "parse-error",
+      "status": "no-bookmaker",
       "books": 0,
-      "outcomes": null,
+      "outcomes": 0,
       "offered_markets": [],
       "missing_markets": [
-        "player_goal_scorer_anytime",
-        "player_first_goal_scorer",
-        "player_last_goal_scorer",
         "player_assists",
-        "player_to_receive_card",
-        "player_to_receive_red_card",
+        "player_first_goal_scorer",
+        "player_goal_scorer_anytime",
+        "player_last_goal_scorer",
         "player_shots",
-        "player_shots_on_target"
+        "player_shots_on_target",
+        "player_to_receive_card",
+        "player_to_receive_red_card"
       ],
       "player_rows_parsed": 0,
       "player_rows_matched": 0,
       "unmatched_names": [],
-      "error": "HTTPStatusError",
+      "error": null,
       "kickoff": "2026-12-19T17:30:00+00:00",
-      "visited_at": "2026-12-07T06:33:21.251273+00:00"
+      "visited_at": "2026-12-07T21:58:55.383309+00:00"
     },
     {
       "event_id": "e659a79df5633ddadf312a6330fbc67b",
@@ -466,7 +466,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-20T14:00:00+00:00",
-      "visited_at": "2026-12-07T03:27:39.129613+00:00"
+      "visited_at": "2026-12-07T21:58:55.383309+00:00"
     },
     {
       "event_id": "d77966ec6ba0c8de6c15541c939b1485",
@@ -474,26 +474,26 @@
       "away_team": "Crystal Palace",
       "home_short": "SUN",
       "away_short": "CRY",
-      "status": "no-bookmaker",
+      "status": "parse-error",
       "books": 0,
-      "outcomes": 0,
+      "outcomes": null,
       "offered_markets": [],
       "missing_markets": [
-        "player_assists",
-        "player_first_goal_scorer",
         "player_goal_scorer_anytime",
+        "player_first_goal_scorer",
         "player_last_goal_scorer",
-        "player_shots",
-        "player_shots_on_target",
+        "player_assists",
         "player_to_receive_card",
-        "player_to_receive_red_card"
+        "player_to_receive_red_card",
+        "player_shots",
+        "player_shots_on_target"
       ],
       "player_rows_parsed": 0,
       "player_rows_matched": 0,
       "unmatched_names": [],
-      "error": null,
+      "error": "HTTPStatusError",
       "kickoff": "2026-12-20T14:00:00+00:00",
-      "visited_at": "2026-12-07T03:27:39.129613+00:00"
+      "visited_at": "2026-12-07T21:58:55.383309+00:00"
     },
     {
       "event_id": "4f187b95a94aa710c1110225c05a7313",
