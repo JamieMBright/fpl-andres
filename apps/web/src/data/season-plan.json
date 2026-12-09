@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "modelVersion": "8.23",
-  "generatedAt": "2026-12-08T21:17:51.509778Z",
+  "generatedAt": "2026-12-09T03:45:39.635535Z",
   "season": "2026-27",
   "recordSeason": "2026-27",
   "basis": "opening squad, fixture-adjusted projections, solved in overlapping windows and committed 24 gameweeks deep",
@@ -20,7 +20,7 @@
       "chip": "Wildcard",
       "half": "first",
       "gain": 0.0,
-      "ceiling": 4.61,
+      "ceiling": 4.84,
       "note": "Every rebuild week offered for this half was worth less than carrying on with one transfer a week, so this copy of the chip is left unplayed."
     },
     {
@@ -28,7 +28,7 @@
       "chip": "Free Hit",
       "half": "first",
       "gain": 0.0,
-      "ceiling": 1.48,
+      "ceiling": 1.09,
       "note": "The best temporary squad moves only 9 of the fifteen; a Free Hit needs 10 or more changes."
     },
     {
@@ -53,7 +53,7 @@
       "half": "second",
       "gain": 1.2,
       "ceiling": 7.02,
-      "note": "Rebuilding in gameweek 33 is worth 1.2 over the season, because the weeks before it no longer have to leave a squad that still works afterwards; the legal fifteen changes 3 players between xPts5 and xPts7, which is under the 20 a chip wants, but an unplayed chip expires at nothing"
+      "note": "Rebuilding in gameweek 33 is worth 1.2 over the season, because the weeks before it no longer have to leave a squad that still works afterwards; the legal fifteen changes 2 players between xPts3 and xPts5, which is under the 20 a chip wants, but an unplayed chip expires at nothing"
     },
     {
       "event": null,
@@ -195,7 +195,7 @@
       "name": "Lewis-Potter",
       "position": "MID",
       "club": "BRE",
-      "priceTenths": 55,
+      "priceTenths": 56,
       "squadNumber": null
     },
     "432720": {
@@ -1832,7 +1832,7 @@
       "transferCostPoints": 0,
       "projectedPoints": 67.87,
       "netExpectedPoints": 67.87,
-      "bankAfterTenths": 3,
+      "bankAfterTenths": 2,
       "chip": "Wildcard"
     },
     {
@@ -1911,7 +1911,7 @@
       "transferCostPoints": 0,
       "projectedPoints": 66.89,
       "netExpectedPoints": 66.89,
-      "bankAfterTenths": 5
+      "bankAfterTenths": 4
     },
     {
       "event": 35,
@@ -1989,7 +1989,7 @@
       "transferCostPoints": 0,
       "projectedPoints": 74.02,
       "netExpectedPoints": 74.02,
-      "bankAfterTenths": 5
+      "bankAfterTenths": 4
     },
     {
       "event": 36,
@@ -2067,7 +2067,7 @@
       "transferCostPoints": 0,
       "projectedPoints": 66.86,
       "netExpectedPoints": 66.86,
-      "bankAfterTenths": 5
+      "bankAfterTenths": 4
     },
     {
       "event": 37,
@@ -2145,7 +2145,7 @@
       "transferCostPoints": 0,
       "projectedPoints": 75.28,
       "netExpectedPoints": 75.28,
-      "bankAfterTenths": 5
+      "bankAfterTenths": 4
     },
     {
       "event": 38,
@@ -2225,7 +2225,7 @@
       "transferCostPoints": 0,
       "projectedPoints": 59.14,
       "netExpectedPoints": 59.14,
-      "bankAfterTenths": 3
+      "bankAfterTenths": 2
     }
   ]
 }
