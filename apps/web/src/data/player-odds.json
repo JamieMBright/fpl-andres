@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "season": "2026-27",
-  "fetchedAt": "2026-12-09T23:59:02.066194+00:00",
+  "fetchedAt": "2026-12-10T23:19:28.467540+00:00",
   "source": "the-odds-api",
   "markets": [
     "player_goal_scorer_anytime",
@@ -17,15 +17,15 @@
   "quota": {
     "opening": {
       "cost": 0,
-      "used": 433,
-      "remaining": 67
+      "used": 450,
+      "remaining": 50
     },
     "closing": {
-      "cost": 6,
-      "used": 439,
-      "remaining": 61
+      "cost": 7,
+      "used": 457,
+      "remaining": 43
     },
-    "spentThisRun": 6
+    "spentThisRun": 7
   },
   "coverage": {
     "fixturesListed": 20,
@@ -41,23 +41,24 @@
       "home_short": "FUL",
       "away_short": "BRE",
       "status": "returned",
-      "books": 5,
-      "outcomes": 567,
+      "books": 6,
+      "outcomes": 764,
       "offered_markets": [
         "player_assists",
         "player_first_goal_scorer",
         "player_goal_scorer_anytime",
         "player_last_goal_scorer",
         "player_shots_on_target",
-        "player_to_receive_card"
+        "player_to_receive_card",
+        "player_to_receive_red_card"
       ],
-      "missing_markets": ["player_shots", "player_to_receive_red_card"],
-      "player_rows_parsed": 50,
+      "missing_markets": ["player_shots"],
+      "player_rows_parsed": 51,
       "player_rows_matched": 48,
-      "unmatched_names": ["Chibuzo Nwoko", "Macauley Zepa"],
+      "unmatched_names": ["Alex Borto", "Chibuzo Nwoko", "Macauley Zepa"],
       "error": null,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "visited_at": "2026-12-09T23:59:02.066194+00:00"
+      "visited_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "event_id": "719efb642d4e7a8c77f8eb9bd37e0039",
@@ -348,7 +349,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-19T12:30:00+00:00",
-      "visited_at": "2026-12-09T23:59:02.066194+00:00"
+      "visited_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "event_id": "f5e520d67f4c776f3b24ba967e835d4c",
@@ -375,7 +376,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-19T15:00:00+00:00",
-      "visited_at": "2026-12-09T23:59:02.066194+00:00"
+      "visited_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "event_id": "66284619d2539becc21eabc92bcfdc67",
@@ -402,7 +403,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-19T15:00:00+00:00",
-      "visited_at": "2026-12-09T23:59:02.066194+00:00"
+      "visited_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "event_id": "071f9e0e91b0a046d4ea64ceb0634310",
@@ -429,7 +430,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-19T15:00:00+00:00",
-      "visited_at": "2026-12-09T23:59:02.066194+00:00"
+      "visited_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "event_id": "6a21bda9a4928a268d1cf1c325cc4c2e",
@@ -456,7 +457,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-19T17:30:00+00:00",
-      "visited_at": "2026-12-09T23:59:02.066194+00:00"
+      "visited_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "event_id": "e659a79df5633ddadf312a6330fbc67b",
@@ -483,7 +484,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-20T14:00:00+00:00",
-      "visited_at": "2026-12-09T23:59:02.066194+00:00"
+      "visited_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "event_id": "d77966ec6ba0c8de6c15541c939b1485",
@@ -510,7 +511,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-20T14:00:00+00:00",
-      "visited_at": "2026-12-09T23:59:02.066194+00:00"
+      "visited_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "event_id": "4f187b95a94aa710c1110225c05a7313",
@@ -537,7 +538,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-20T14:00:00+00:00",
-      "visited_at": "2026-12-09T23:59:02.066194+00:00"
+      "visited_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "event_id": "62a071dd8ec7c330800083b0cec9f74c",
@@ -564,7 +565,7 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-20T16:30:00+00:00",
-      "visited_at": "2026-12-09T23:59:02.066194+00:00"
+      "visited_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "event_id": "99bda48fd8bed04e7157ac15a1b50a9a",
@@ -591,10 +592,11 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-21T20:00:00+00:00",
-      "visited_at": "2026-12-09T23:59:02.066194+00:00"
+      "visited_at": "2026-12-10T23:19:28.467540+00:00"
     }
   ],
   "unmatched": [
+    "Alex Borto",
     "Ben Doak",
     "Ben Winterburn",
     "Bruno Guimar\u00e3es",
@@ -8344,7 +8346,25 @@
       "shots_on_target": null,
       "books": 2,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "observed_at": "2026-12-09T23:59:02.066194+00:00"
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
+    },
+    {
+      "element_id": null,
+      "quoted_name": "Alex Borto",
+      "home_team": "Fulham",
+      "away_team": "Brentford",
+      "club": null,
+      "anytime_goal": null,
+      "first_goal": null,
+      "last_goal": null,
+      "anytime_assist": null,
+      "any_card": 0.153846,
+      "red_card": 0.017857,
+      "shots": null,
+      "shots_on_target": null,
+      "books": 1,
+      "kickoff": "2026-12-12T15:00:00+00:00",
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "element_id": 261,
@@ -8357,12 +8377,12 @@
       "last_goal": 0.076923,
       "anytime_assist": 0.210526,
       "any_card": 0.166667,
-      "red_card": null,
+      "red_card": 0.009901,
       "shots": null,
       "shots_on_target": 1.076521,
-      "books": 5,
+      "books": 6,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "observed_at": "2026-12-09T23:59:02.066194+00:00"
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "element_id": 254,
@@ -8371,16 +8391,16 @@
       "away_team": "Brentford",
       "club": "FUL",
       "anytime_goal": 0.066667,
-      "first_goal": 0.027778,
-      "last_goal": 0.029412,
+      "first_goal": 0.019608,
+      "last_goal": 0.019608,
       "anytime_assist": 0.142857,
       "any_card": 0.277778,
-      "red_card": null,
+      "red_card": 0.021739,
       "shots": null,
       "shots_on_target": 0.284431,
-      "books": 5,
+      "books": 6,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "observed_at": "2026-12-09T23:59:02.066194+00:00"
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "element_id": 99,
@@ -8398,7 +8418,7 @@
       "shots_on_target": null,
       "books": 1,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "observed_at": "2026-12-09T23:59:02.066194+00:00"
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "element_id": 660,
@@ -8408,15 +8428,15 @@
       "club": "BRE",
       "anytime_goal": 0.058824,
       "first_goal": 0.019608,
-      "last_goal": 0.019608,
+      "last_goal": 0.029412,
       "anytime_assist": null,
-      "any_card": 0.238095,
-      "red_card": null,
+      "any_card": 0.230947,
+      "red_card": 0.014925,
       "shots": null,
       "shots_on_target": null,
-      "books": 5,
+      "books": 6,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "observed_at": "2026-12-09T23:59:02.066194+00:00"
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "element_id": 250,
@@ -8428,13 +8448,13 @@
       "first_goal": null,
       "last_goal": null,
       "anytime_assist": null,
-      "any_card": 0.142857,
-      "red_card": null,
+      "any_card": 0.139423,
+      "red_card": 0.017857,
       "shots": null,
       "shots_on_target": null,
-      "books": 1,
+      "books": 2,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "observed_at": "2026-12-09T23:59:02.066194+00:00"
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "element_id": 108,
@@ -8442,7 +8462,7 @@
       "home_team": "Fulham",
       "away_team": "Brentford",
       "club": "BRE",
-      "anytime_goal": 0.446429,
+      "anytime_goal": 0.434174,
       "first_goal": 0.2,
       "last_goal": 0.2,
       "anytime_assist": null,
@@ -8452,25 +8472,7 @@
       "shots_on_target": null,
       "books": 2,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "observed_at": "2026-12-09T23:59:02.066194+00:00"
-    },
-    {
-      "element_id": 257,
-      "quoted_name": "Calvin Bassey",
-      "home_team": "Fulham",
-      "away_team": "Brentford",
-      "club": "FUL",
-      "anytime_goal": 0.088462,
-      "first_goal": 0.029412,
-      "last_goal": 0.029412,
-      "anytime_assist": null,
-      "any_card": null,
-      "red_card": null,
-      "shots": null,
-      "shots_on_target": null,
-      "books": 2,
-      "kickoff": "2026-12-12T15:00:00+00:00",
-      "observed_at": "2026-12-09T23:59:02.066194+00:00"
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "element_id": 82,
@@ -8482,13 +8484,13 @@
       "first_goal": null,
       "last_goal": null,
       "anytime_assist": null,
-      "any_card": 0.142857,
-      "red_card": null,
+      "any_card": 0.139423,
+      "red_card": 0.017857,
       "shots": null,
       "shots_on_target": null,
-      "books": 1,
+      "books": 2,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "observed_at": "2026-12-09T23:59:02.066194+00:00"
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "element_id": 570,
@@ -8497,16 +8499,16 @@
       "away_team": "Brentford",
       "club": "FUL",
       "anytime_goal": 0.208333,
-      "first_goal": 0.076923,
-      "last_goal": 0.076923,
+      "first_goal": 0.083333,
+      "last_goal": 0.090909,
       "anytime_assist": 0.172414,
-      "any_card": 0.30303,
-      "red_card": null,
+      "any_card": 0.294118,
+      "red_card": 0.021739,
       "shots": null,
       "shots_on_target": 1.053299,
-      "books": 5,
+      "books": 6,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "observed_at": "2026-12-09T23:59:02.066194+00:00"
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "element_id": null,
@@ -8524,7 +8526,7 @@
       "shots_on_target": null,
       "books": 1,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "observed_at": "2026-12-09T23:59:02.066194+00:00"
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "element_id": 95,
@@ -8536,13 +8538,13 @@
       "first_goal": 0.111111,
       "last_goal": 0.111111,
       "anytime_assist": 0.181818,
-      "any_card": 0.210526,
-      "red_card": null,
+      "any_card": 0.2,
+      "red_card": 0.016393,
       "shots": null,
       "shots_on_target": 1.028377,
-      "books": 5,
+      "books": 6,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "observed_at": "2026-12-09T23:59:02.066194+00:00"
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "element_id": 650,
@@ -8551,16 +8553,16 @@
       "away_team": "Brentford",
       "club": "FUL",
       "anytime_goal": 0.058824,
-      "first_goal": 0.02439,
+      "first_goal": 0.019608,
       "last_goal": 0.019608,
       "anytime_assist": 0.058824,
-      "any_card": 0.238095,
-      "red_card": null,
+      "any_card": 0.230947,
+      "red_card": 0.019608,
       "shots": null,
       "shots_on_target": 0.305475,
-      "books": 5,
+      "books": 6,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "observed_at": "2026-12-09T23:59:02.066194+00:00"
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "element_id": 620,
@@ -8569,16 +8571,34 @@
       "away_team": "Brentford",
       "club": "BRE",
       "anytime_goal": 0.090909,
-      "first_goal": 0.034483,
+      "first_goal": 0.03125,
       "last_goal": 0.029412,
       "anytime_assist": 0.153846,
       "any_card": 0.322581,
-      "red_card": null,
+      "red_card": 0.02439,
       "shots": null,
       "shots_on_target": 0.536266,
-      "books": 5,
+      "books": 6,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "observed_at": "2026-12-09T23:59:02.066194+00:00"
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
+    },
+    {
+      "element_id": 661,
+      "quoted_name": "Ellery Balcombe",
+      "home_team": "Fulham",
+      "away_team": "Brentford",
+      "club": "BRE",
+      "anytime_goal": null,
+      "first_goal": null,
+      "last_goal": null,
+      "anytime_assist": null,
+      "any_card": 0.153846,
+      "red_card": 0.017857,
+      "shots": null,
+      "shots_on_target": null,
+      "books": 1,
+      "kickoff": "2026-12-12T15:00:00+00:00",
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "element_id": 262,
@@ -8590,13 +8610,13 @@
       "first_goal": 0.076923,
       "last_goal": 0.076923,
       "anytime_assist": 0.133333,
-      "any_card": 0.2,
-      "red_card": null,
+      "any_card": 0.181818,
+      "red_card": 0.009901,
       "shots": null,
       "shots_on_target": 1.053299,
-      "books": 5,
+      "books": 6,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "observed_at": "2026-12-09T23:59:02.066194+00:00"
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "element_id": 100,
@@ -8604,17 +8624,17 @@
       "home_team": "Fulham",
       "away_team": "Brentford",
       "club": "BRE",
-      "anytime_goal": 0.27027,
+      "anytime_goal": 0.266667,
       "first_goal": 0.111111,
       "last_goal": 0.111111,
       "anytime_assist": 0.208333,
-      "any_card": 0.210526,
-      "red_card": null,
+      "any_card": 0.2,
+      "red_card": 0.014085,
       "shots": null,
       "shots_on_target": 1.005716,
-      "books": 5,
+      "books": 6,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "observed_at": "2026-12-09T23:59:02.066194+00:00"
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "element_id": 569,
@@ -8623,16 +8643,16 @@
       "away_team": "Brentford",
       "club": "FUL",
       "anytime_goal": 0.25,
-      "first_goal": 0.090909,
+      "first_goal": 0.1,
       "last_goal": 0.090909,
       "anytime_assist": 0.142857,
       "any_card": 0.238095,
-      "red_card": null,
+      "red_card": 0.014085,
       "shots": null,
       "shots_on_target": 1.076521,
-      "books": 5,
+      "books": 6,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "observed_at": "2026-12-09T23:59:02.066194+00:00"
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "element_id": 657,
@@ -8640,17 +8660,35 @@
       "home_team": "Fulham",
       "away_team": "Brentford",
       "club": "BRE",
-      "anytime_goal": 0.277778,
-      "first_goal": 0.117647,
+      "anytime_goal": 0.266667,
+      "first_goal": 0.111111,
       "last_goal": 0.111111,
       "anytime_assist": 0.172414,
       "any_card": 0.238095,
-      "red_card": null,
+      "red_card": 0.016393,
       "shots": null,
       "shots_on_target": 1.005716,
-      "books": 5,
+      "books": 6,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "observed_at": "2026-12-09T23:59:02.066194+00:00"
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
+    },
+    {
+      "element_id": 83,
+      "quoted_name": "Hakon Rafn Valdimarsson",
+      "home_team": "Fulham",
+      "away_team": "Brentford",
+      "club": "BRE",
+      "anytime_goal": null,
+      "first_goal": null,
+      "last_goal": null,
+      "anytime_assist": null,
+      "any_card": 0.153846,
+      "red_card": 0.017857,
+      "shots": null,
+      "shots_on_target": null,
+      "books": 1,
+      "kickoff": "2026-12-12T15:00:00+00:00",
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "element_id": 270,
@@ -8663,12 +8701,12 @@
       "last_goal": 0.038462,
       "anytime_assist": 0.117647,
       "any_card": 0.322581,
-      "red_card": null,
+      "red_card": 0.02439,
       "shots": null,
       "shots_on_target": 0.375711,
-      "books": 5,
+      "books": 6,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "observed_at": "2026-12-09T23:59:02.066194+00:00"
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "element_id": 635,
@@ -8676,17 +8714,17 @@
       "home_team": "Fulham",
       "away_team": "Brentford",
       "club": "FUL",
-      "anytime_goal": 0.2,
+      "anytime_goal": 0.196078,
       "first_goal": 0.076923,
       "last_goal": 0.076923,
       "anytime_assist": 0.117647,
-      "any_card": 0.263158,
-      "red_card": null,
+      "any_card": 0.266667,
+      "red_card": 0.012346,
       "shots": null,
       "shots_on_target": 0.431668,
-      "books": 5,
+      "books": 6,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "observed_at": "2026-12-09T23:59:02.066194+00:00"
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "element_id": 106,
@@ -8694,17 +8732,17 @@
       "home_team": "Fulham",
       "away_team": "Brentford",
       "club": "BRE",
-      "anytime_goal": 0.344828,
-      "first_goal": 0.142857,
-      "last_goal": 0.142857,
+      "anytime_goal": 0.434783,
+      "first_goal": 0.181818,
+      "last_goal": 0.181818,
       "anytime_assist": 0.172414,
-      "any_card": 0.263158,
-      "red_card": null,
+      "any_card": 0.266667,
+      "red_card": 0.02439,
       "shots": null,
       "shots_on_target": 1.181827,
-      "books": 5,
+      "books": 6,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "observed_at": "2026-12-09T23:59:02.066194+00:00"
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "element_id": 105,
@@ -8712,17 +8750,17 @@
       "home_team": "Fulham",
       "away_team": "Brentford",
       "club": "BRE",
-      "anytime_goal": 0.285714,
-      "first_goal": 0.111111,
-      "last_goal": 0.111111,
+      "anytime_goal": 0.25641,
+      "first_goal": 0.105263,
+      "last_goal": 0.1,
       "anytime_assist": 0.172414,
       "any_card": 0.181818,
-      "red_card": null,
+      "red_card": 0.012346,
       "shots": null,
       "shots_on_target": 0.987172,
-      "books": 5,
+      "books": 6,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "observed_at": "2026-12-09T23:59:02.066194+00:00"
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "element_id": 93,
@@ -8731,16 +8769,16 @@
       "away_team": "Brentford",
       "club": "BRE",
       "anytime_goal": 0.066667,
-      "first_goal": 0.027778,
+      "first_goal": 0.02439,
       "last_goal": 0.029412,
       "anytime_assist": 0.083333,
-      "any_card": 0.277778,
-      "red_card": null,
+      "any_card": 0.266667,
+      "red_card": 0.014085,
       "shots": null,
       "shots_on_target": 0.514737,
-      "books": 5,
+      "books": 6,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "observed_at": "2026-12-09T23:59:02.066194+00:00"
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "element_id": 253,
@@ -8749,16 +8787,16 @@
       "away_team": "Brentford",
       "club": "FUL",
       "anytime_goal": 0.058824,
-      "first_goal": 0.02439,
+      "first_goal": 0.021739,
       "last_goal": 0.019608,
       "anytime_assist": 0.083333,
       "any_card": 0.277778,
-      "red_card": null,
+      "red_card": 0.021739,
       "shots": null,
       "shots_on_target": 0.284431,
-      "books": 5,
+      "books": 6,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "observed_at": "2026-12-09T23:59:02.066194+00:00"
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "element_id": 272,
@@ -8776,7 +8814,7 @@
       "shots_on_target": null,
       "books": 1,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "observed_at": "2026-12-09T23:59:02.066194+00:00"
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "element_id": 255,
@@ -8785,16 +8823,16 @@
       "away_team": "Brentford",
       "club": "FUL",
       "anytime_goal": 0.058824,
-      "first_goal": 0.02439,
+      "first_goal": 0.021739,
       "last_goal": 0.019608,
       "anytime_assist": 0.083333,
       "any_card": 0.294118,
-      "red_card": null,
+      "red_card": 0.02439,
       "shots": null,
       "shots_on_target": 0.227933,
-      "books": 5,
+      "books": 6,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "observed_at": "2026-12-09T23:59:02.066194+00:00"
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "element_id": 103,
@@ -8803,16 +8841,16 @@
       "away_team": "Brentford",
       "club": "BRE",
       "anytime_goal": 0.142857,
-      "first_goal": 0.052632,
+      "first_goal": 0.054054,
       "last_goal": 0.047619,
       "anytime_assist": 0.153846,
-      "any_card": 0.294118,
-      "red_card": null,
+      "any_card": 0.30303,
+      "red_card": 0.012346,
       "shots": null,
       "shots_on_target": 0.579432,
-      "books": 5,
+      "books": 6,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "observed_at": "2026-12-09T23:59:02.066194+00:00"
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "element_id": 268,
@@ -8825,12 +8863,12 @@
       "last_goal": 0.090909,
       "anytime_assist": 0.2,
       "any_card": 0.230947,
-      "red_card": null,
+      "red_card": 0.014085,
       "shots": null,
       "shots_on_target": 1.376736,
-      "books": 5,
+      "books": 6,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "observed_at": "2026-12-09T23:59:02.066194+00:00"
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "element_id": 86,
@@ -8838,17 +8876,17 @@
       "home_team": "Fulham",
       "away_team": "Brentford",
       "club": "BRE",
-      "anytime_goal": 0.222222,
+      "anytime_goal": 0.2,
       "first_goal": 0.090909,
       "last_goal": 0.090909,
       "anytime_assist": 0.166667,
-      "any_card": 0.285714,
-      "red_card": null,
+      "any_card": 0.2,
+      "red_card": 0.02439,
       "shots": null,
       "shots_on_target": 0.864396,
-      "books": 5,
+      "books": 6,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "observed_at": "2026-12-09T23:59:02.066194+00:00"
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "element_id": 256,
@@ -8857,16 +8895,16 @@
       "away_team": "Brentford",
       "club": "FUL",
       "anytime_goal": 0.071429,
-      "first_goal": 0.029412,
+      "first_goal": 0.02439,
       "last_goal": 0.029412,
       "anytime_assist": 0.117647,
-      "any_card": 0.294118,
-      "red_card": null,
+      "any_card": 0.285714,
+      "red_card": 0.021739,
       "shots": null,
       "shots_on_target": 0.391229,
-      "books": 5,
+      "books": 6,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "observed_at": "2026-12-09T23:59:02.066194+00:00"
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "element_id": 94,
@@ -8878,13 +8916,13 @@
       "first_goal": 0.125,
       "last_goal": 0.125,
       "anytime_assist": 0.172414,
-      "any_card": 0.266667,
-      "red_card": null,
+      "any_card": 0.277778,
+      "red_card": 0.021739,
       "shots": null,
       "shots_on_target": 1.118471,
-      "books": 5,
+      "books": 6,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "observed_at": "2026-12-09T23:59:02.066194+00:00"
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "element_id": 87,
@@ -8897,12 +8935,12 @@
       "last_goal": 0.038462,
       "anytime_assist": 0.1,
       "any_card": 0.230947,
-      "red_card": null,
+      "red_card": 0.016393,
       "shots": null,
       "shots_on_target": 0.353248,
-      "books": 5,
+      "books": 6,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "observed_at": "2026-12-09T23:59:02.066194+00:00"
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "element_id": null,
@@ -8910,17 +8948,17 @@
       "home_team": "Fulham",
       "away_team": "Brentford",
       "club": null,
-      "anytime_goal": 0.228205,
+      "anytime_goal": 0.233333,
       "first_goal": 0.083333,
       "last_goal": null,
       "anytime_assist": null,
-      "any_card": null,
-      "red_card": null,
+      "any_card": 0.172414,
+      "red_card": 0.014085,
       "shots": null,
       "shots_on_target": null,
       "books": 2,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "observed_at": "2026-12-09T23:59:02.066194+00:00"
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "element_id": 565,
@@ -8929,16 +8967,16 @@
       "away_team": "Brentford",
       "club": "BRE",
       "anytime_goal": 0.142857,
-      "first_goal": 0.047619,
+      "first_goal": 0.043478,
       "last_goal": 0.047619,
       "anytime_assist": 0.153846,
       "any_card": 0.30303,
-      "red_card": null,
+      "red_card": 0.027778,
       "shots": null,
       "shots_on_target": 0.603725,
-      "books": 5,
+      "books": 6,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "observed_at": "2026-12-09T23:59:02.066194+00:00"
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "element_id": 636,
@@ -8946,17 +8984,17 @@
       "home_team": "Fulham",
       "away_team": "Brentford",
       "club": "FUL",
-      "anytime_goal": 0.1,
+      "anytime_goal": 0.105556,
       "first_goal": 0.038462,
       "last_goal": 0.038462,
       "anytime_assist": 0.125,
-      "any_card": null,
-      "red_card": null,
+      "any_card": 0.344828,
+      "red_card": 0.02439,
       "shots": null,
       "shots_on_target": 0.375711,
-      "books": 5,
+      "books": 4,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "observed_at": "2026-12-09T23:59:02.066194+00:00"
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "element_id": 97,
@@ -8965,16 +9003,16 @@
       "away_team": "Brentford",
       "club": "BRE",
       "anytime_goal": 0.142857,
-      "first_goal": 0.052632,
+      "first_goal": 0.058824,
       "last_goal": 0.047619,
       "anytime_assist": 0.153846,
       "any_card": 0.2,
-      "red_card": null,
+      "red_card": 0.014085,
       "shots": null,
       "shots_on_target": 0.460638,
-      "books": 5,
+      "books": 6,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "observed_at": "2026-12-09T23:59:02.066194+00:00"
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "element_id": 88,
@@ -8983,16 +9021,16 @@
       "away_team": "Brentford",
       "club": "BRE",
       "anytime_goal": 0.066667,
-      "first_goal": 0.027778,
+      "first_goal": 0.02439,
       "last_goal": 0.029412,
       "anytime_assist": 0.117647,
-      "any_card": 0.307692,
-      "red_card": null,
+      "any_card": 0.277778,
+      "red_card": 0.017857,
       "shots": null,
       "shots_on_target": 0.353248,
-      "books": 5,
+      "books": 6,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "observed_at": "2026-12-09T23:59:02.066194+00:00"
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "element_id": 96,
@@ -9001,16 +9039,16 @@
       "away_team": "Brentford",
       "club": "BRE",
       "anytime_goal": 0.181818,
-      "first_goal": 0.076923,
+      "first_goal": 0.071429,
       "last_goal": 0.076923,
       "anytime_assist": 0.210526,
       "any_card": 0.2,
-      "red_card": null,
+      "red_card": 0.012346,
       "shots": null,
       "shots_on_target": 0.533886,
-      "books": 5,
+      "books": 6,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "observed_at": "2026-12-09T23:59:02.066194+00:00"
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "element_id": 84,
@@ -9028,25 +9066,7 @@
       "shots_on_target": null,
       "books": 2,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "observed_at": "2026-12-09T23:59:02.066194+00:00"
-    },
-    {
-      "element_id": 264,
-      "quoted_name": "Oscar Bobb",
-      "home_team": "Fulham",
-      "away_team": "Brentford",
-      "club": "FUL",
-      "anytime_goal": 0.25,
-      "first_goal": 0.090909,
-      "last_goal": 0.090909,
-      "anytime_assist": null,
-      "any_card": null,
-      "red_card": null,
-      "shots": null,
-      "shots_on_target": null,
-      "books": 2,
-      "kickoff": "2026-12-12T15:00:00+00:00",
-      "observed_at": "2026-12-09T23:59:02.066194+00:00"
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "element_id": 89,
@@ -9055,16 +9075,16 @@
       "away_team": "Brentford",
       "club": "BRE",
       "anytime_goal": 0.066667,
-      "first_goal": 0.02439,
+      "first_goal": 0.021739,
       "last_goal": 0.019608,
       "anytime_assist": 0.133333,
-      "any_card": 0.210526,
-      "red_card": null,
+      "any_card": 0.2,
+      "red_card": 0.012346,
       "shots": null,
       "shots_on_target": 0.425314,
-      "books": 5,
+      "books": 6,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "observed_at": "2026-12-09T23:59:02.066194+00:00"
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "element_id": 271,
@@ -9072,17 +9092,17 @@
       "home_team": "Fulham",
       "away_team": "Brentford",
       "club": "FUL",
-      "anytime_goal": 0.434783,
-      "first_goal": 0.2,
+      "anytime_goal": 0.420168,
+      "first_goal": 0.181818,
       "last_goal": 0.2,
       "anytime_assist": 0.166667,
       "any_card": 0.230947,
-      "red_card": null,
+      "red_card": 0.017857,
       "shots": null,
       "shots_on_target": 1.326722,
-      "books": 5,
+      "books": 6,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "observed_at": "2026-12-09T23:59:02.066194+00:00"
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "element_id": 269,
@@ -9090,17 +9110,17 @@
       "home_team": "Fulham",
       "away_team": "Brentford",
       "club": "FUL",
-      "anytime_goal": 0.208333,
+      "anytime_goal": 0.181818,
       "first_goal": 0.076923,
       "last_goal": 0.076923,
       "anytime_assist": 0.153846,
       "any_card": 0.277778,
-      "red_card": null,
+      "red_card": 0.014085,
       "shots": null,
       "shots_on_target": 0.931869,
-      "books": 5,
+      "books": 6,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "observed_at": "2026-12-09T23:59:02.066194+00:00"
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "element_id": 265,
@@ -9108,17 +9128,17 @@
       "home_team": "Fulham",
       "away_team": "Brentford",
       "club": "FUL",
-      "anytime_goal": 0.1,
+      "anytime_goal": 0.095238,
       "first_goal": 0.038462,
       "last_goal": 0.038462,
       "anytime_assist": 0.117647,
-      "any_card": 0.277778,
-      "red_card": null,
+      "any_card": 0.263158,
+      "red_card": 0.017857,
       "shots": null,
       "shots_on_target": 0.305475,
-      "books": 5,
+      "books": 6,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "observed_at": "2026-12-09T23:59:02.066194+00:00"
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "element_id": 85,
@@ -9131,12 +9151,12 @@
       "last_goal": 0.029412,
       "anytime_assist": 0.083333,
       "any_card": 0.2,
-      "red_card": null,
+      "red_card": 0.016393,
       "shots": null,
       "shots_on_target": 0.26459,
-      "books": 5,
+      "books": 6,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "observed_at": "2026-12-09T23:59:02.066194+00:00"
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "element_id": 580,
@@ -9144,17 +9164,17 @@
       "home_team": "Fulham",
       "away_team": "Brentford",
       "club": "FUL",
-      "anytime_goal": 0.125,
-      "first_goal": 0.047619,
+      "anytime_goal": 0.131579,
+      "first_goal": 0.052632,
       "last_goal": 0.047619,
       "anytime_assist": 0.1,
-      "any_card": 0.30303,
-      "red_card": null,
+      "any_card": 0.294118,
+      "red_card": 0.027778,
       "shots": null,
       "shots_on_target": 0.431668,
-      "books": 5,
+      "books": 6,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "observed_at": "2026-12-09T23:59:02.066194+00:00"
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "element_id": 258,
@@ -9163,16 +9183,16 @@
       "away_team": "Brentford",
       "club": "FUL",
       "anytime_goal": 0.066667,
-      "first_goal": 0.027778,
+      "first_goal": 0.02439,
       "last_goal": 0.029412,
       "anytime_assist": 0.117647,
       "any_card": 0.263158,
-      "red_card": null,
+      "red_card": 0.014085,
       "shots": null,
       "shots_on_target": 0.536266,
-      "books": 5,
+      "books": 6,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "observed_at": "2026-12-09T23:59:02.066194+00:00"
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "element_id": 266,
@@ -9181,16 +9201,16 @@
       "away_team": "Brentford",
       "club": "FUL",
       "anytime_goal": 0.111111,
-      "first_goal": 0.047619,
+      "first_goal": 0.043478,
       "last_goal": 0.047619,
       "anytime_assist": 0.2,
       "any_card": 0.25,
-      "red_card": null,
+      "red_card": 0.016393,
       "shots": null,
       "shots_on_target": 0.566953,
-      "books": 5,
+      "books": 6,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "observed_at": "2026-12-09T23:59:02.066194+00:00"
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "element_id": 98,
@@ -9198,17 +9218,17 @@
       "home_team": "Fulham",
       "away_team": "Brentford",
       "club": "BRE",
-      "anytime_goal": 0.181818,
+      "anytime_goal": 0.178571,
       "first_goal": 0.076923,
       "last_goal": 0.076923,
       "anytime_assist": 0.125,
-      "any_card": 0.3125,
-      "red_card": null,
+      "any_card": 0.307692,
+      "red_card": 0.019608,
       "shots": null,
       "shots_on_target": 0.460638,
-      "books": 5,
+      "books": 6,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "observed_at": "2026-12-09T23:59:02.066194+00:00"
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
     },
     {
       "element_id": 102,
@@ -9216,17 +9236,17 @@
       "home_team": "Fulham",
       "away_team": "Brentford",
       "club": "BRE",
-      "anytime_goal": 0.125,
-      "first_goal": 0.038462,
+      "anytime_goal": 0.117647,
+      "first_goal": 0.041667,
       "last_goal": 0.038462,
       "anytime_assist": 0.181818,
-      "any_card": 0.285714,
-      "red_card": null,
+      "any_card": 0.294118,
+      "red_card": 0.02439,
       "shots": null,
       "shots_on_target": 0.494854,
-      "books": 5,
+      "books": 6,
       "kickoff": "2026-12-12T15:00:00+00:00",
-      "observed_at": "2026-12-09T23:59:02.066194+00:00"
+      "observed_at": "2026-12-10T23:19:28.467540+00:00"
     }
   ]
 }
