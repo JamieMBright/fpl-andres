@@ -1,6 +1,6 @@
 {
   "schemaVersion": 7,
-  "generatedAt": "2026-12-10T23:18:12.071745Z",
+  "generatedAt": "2026-12-10T23:25:30.919469Z",
   "recordSeason": "2026-27",
   "events": [
     15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33,
@@ -44,14 +44,14 @@
     "playerMarkets": {
       "source": "the-odds-api",
       "level": "observed",
-      "updatedAt": "2026-12-09T23:59:02.066194+00:00",
-      "contentHash": "sha256:12361650d1f5a334be5416cabeb2fca6982462d1ef5b8aa3929eb8c359a878dc"
+      "updatedAt": "2026-12-10T23:19:28.467540+00:00",
+      "contentHash": "sha256:77d97b8af7a1b7974305412c882efa09d4bfa7f93b01d624875022976a8f220f"
     },
     "fixtureMarkets": {
       "source": "football-data.co.uk",
       "level": "observed",
-      "updatedAt": "2026-12-09T23:30:14.716055+00:00",
-      "contentHash": "sha256:bdafaef4611a1c39535e22d4aebcfc6d5fd1611b96b8f986bcb807e6aeb49081"
+      "updatedAt": "2026-12-10T23:18:07.774185+00:00",
+      "contentHash": "sha256:b0d9e75decca49053bcc7159cc3efdd6046ae05a3b8b230510a559c092c25691"
     },
     "understat": {
       "source": "understat",
@@ -108,10 +108,10 @@
     }
   },
   "market": {
-    "attackingRoutes": 447,
-    "playersQuoted": 447,
-    "cardRoutes": 68,
-    "playersQuotedForCards": 68,
+    "attackingRoutes": 445,
+    "playersQuoted": 445,
+    "cardRoutes": 71,
+    "playersQuotedForCards": 71,
     "shotRoutes": 0,
     "playersQuotedForShots": 38,
     "startRatesCut": 0,
@@ -205,6 +205,7 @@
       "566": [0.0, 0.995, 1.0, 0.008, -0.283, -0.0],
       "608": [0.0, 0.004, 1.0, 0.006, -0.0, -0.0],
       "82": [0.0, 0.999, 1.0, 0.0, -0.0, 0.0],
+      "83": [0.0, 0.005, 1.0, 0.0, -0.0, 0.0],
       "85": [0.0, 0.572, 1.0, 0.006, -0.001, -0.0],
       "86": [0.0, 0.998, 1.0, 1.633, -0.001, -0.0],
       "87": [0.0, 0.999, 1.0, 0.854, -0.214, -0.0],
@@ -224,6 +225,7 @@
       "620": [0.0, 0.09, 1.0, 0.009, -0.003, -0.0],
       "657": [0.0, 0.007, 1.0, 0.008, -0.002, -0.0],
       "660": [0.0, 0.018, 1.0, 0.011, -0.003, -0.0],
+      "661": [0.0, 0.001, 1.0, 0.0, 0.0, 0.0],
       "113": [0.0, 0.713, 1.0, 0.005, -0.072, -0.0],
       "114": [0.0, 0.851, 1.0, 0.215, -0.354, -0.0],
       "115": [0.0, 0.999, 1.0, 1.703, -0.284, -0.0],
@@ -583,7 +585,7 @@
       }
     ],
     "sourceReference": "FPL rules page, Transfers section",
-    "dataAvailableAt": "2026-12-10T23:18:12.071745Z",
+    "dataAvailableAt": "2026-12-10T23:25:30.919469Z",
     "playableStartRate": 0.35,
     "transferMarginPoints": 0.5
   },
@@ -1209,7 +1211,7 @@
   },
   "fixtureEvidence": {
     "source": "football-data.co.uk",
-    "updatedAt": "2026-12-09T23:30:14.716055+00:00",
+    "updatedAt": "2026-12-10T23:18:07.774185+00:00",
     "level": "observed",
     "byClub": {}
   },
@@ -2034,14 +2036,15 @@
       "priceTenths": 50,
       "availabilityStatus": "a",
       "chanceOfPlaying": null,
-      "basePoints": 3.934,
+      "basePoints": 3.922,
       "routes": {
         "appearance": 1.998,
         "cleanSheet": 1.426,
         "bonus": 0.143,
         "saves": 0.713,
         "conceding": -0.286,
-        "yellowCards": -0.06
+        "yellowCards": -0.053,
+        "redCards": -0.019
       },
       "startRate": 0.999,
       "startEvidence": {
@@ -2158,14 +2161,15 @@
       "priceTenths": 45,
       "availabilityStatus": "a",
       "chanceOfPlaying": null,
-      "basePoints": 3.26,
+      "basePoints": 3.248,
       "routes": {
         "appearance": 1.998,
         "cleanSheet": 0.857,
         "bonus": 0.285,
         "saves": 0.571,
         "conceding": -0.359,
-        "yellowCards": -0.092
+        "yellowCards": -0.085,
+        "redCards": -0.019
       },
       "startRate": 0.999,
       "startEvidence": {
@@ -2879,46 +2883,6 @@
       }
     },
     {
-      "id": 83,
-      "code": 507433,
-      "name": "Valdimarsson",
-      "position": "GKP",
-      "positionId": 1,
-      "club": "BRE",
-      "teamId": 4,
-      "priceTenths": 44,
-      "availabilityStatus": "a",
-      "chanceOfPlaying": null,
-      "basePoints": 0.013,
-      "routes": {
-        "appearance": 0.009,
-        "cleanSheet": 0.003,
-        "bonus": 0.001,
-        "saves": 0.003,
-        "conceding": -0.003
-      },
-      "startRate": 0.005,
-      "startEvidence": {
-        "sourceStartRate": 0.261,
-        "finalStartRate": 0.005,
-        "observedAppearances": 14,
-        "recentStarts": 0,
-        "recentMatches": 14,
-        "recentMinutes": 0,
-        "appearanceSource": "currentSeasonLineup",
-        "lineupAdjustment": -0.256,
-        "marketAdjustment": 0.0,
-        "availabilityAdjustment": 0.0
-      },
-      "squadNumber": null,
-      "rated": false,
-      "depthRank": 2,
-      "evidence": {
-        "all": "currentSeasonRoutes",
-        "appearance": "currentSeasonLineup"
-      }
-    },
-    {
       "id": 111,
       "code": 49262,
       "name": "Steele",
@@ -3323,40 +3287,6 @@
       "squadNumber": null,
       "rated": false,
       "depthRank": 4,
-      "evidence": {
-        "all": "currentSeasonRoutes",
-        "appearance": "currentSeasonLineup"
-      }
-    },
-    {
-      "id": 661,
-      "code": 235448,
-      "name": "Balcombe",
-      "position": "GKP",
-      "positionId": 1,
-      "club": "BRE",
-      "teamId": 4,
-      "priceTenths": 40,
-      "availabilityStatus": "a",
-      "chanceOfPlaying": null,
-      "basePoints": 0.001,
-      "routes": { "appearance": 0.001 },
-      "startRate": 0.001,
-      "startEvidence": {
-        "sourceStartRate": 0.027,
-        "finalStartRate": 0.001,
-        "observedAppearances": 10,
-        "recentStarts": 0,
-        "recentMatches": 10,
-        "recentMinutes": 0,
-        "appearanceSource": "currentSeasonLineup",
-        "lineupAdjustment": -0.026,
-        "marketAdjustment": 0.0,
-        "availabilityAdjustment": 0.0
-      },
-      "squadNumber": null,
-      "rated": false,
-      "depthRank": 3,
       "evidence": {
         "all": "currentSeasonRoutes",
         "appearance": "currentSeasonLineup"
@@ -4587,6 +4517,90 @@
       }
     },
     {
+      "id": 83,
+      "code": 507433,
+      "name": "Valdimarsson",
+      "position": "GKP",
+      "positionId": 1,
+      "club": "BRE",
+      "teamId": 4,
+      "priceTenths": 44,
+      "availabilityStatus": "a",
+      "chanceOfPlaying": null,
+      "basePoints": -0.062,
+      "routes": {
+        "appearance": 0.009,
+        "cleanSheet": 0.003,
+        "bonus": 0.001,
+        "saves": 0.003,
+        "conceding": -0.003,
+        "yellowCards": -0.056,
+        "redCards": -0.019
+      },
+      "startRate": 0.005,
+      "startEvidence": {
+        "sourceStartRate": 0.261,
+        "finalStartRate": 0.005,
+        "observedAppearances": 14,
+        "recentStarts": 0,
+        "recentMatches": 14,
+        "recentMinutes": 0,
+        "appearanceSource": "currentSeasonLineup",
+        "lineupAdjustment": -0.256,
+        "marketAdjustment": 0.0,
+        "availabilityAdjustment": 0.0
+      },
+      "squadNumber": null,
+      "rated": false,
+      "depthRank": 2,
+      "evidence": {
+        "all": "currentSeasonRoutes",
+        "appearance": "currentSeasonLineup",
+        "yellowCards": "marketCards",
+        "redCards": "marketCards"
+      }
+    },
+    {
+      "id": 661,
+      "code": 235448,
+      "name": "Balcombe",
+      "position": "GKP",
+      "positionId": 1,
+      "club": "BRE",
+      "teamId": 4,
+      "priceTenths": 40,
+      "availabilityStatus": "a",
+      "chanceOfPlaying": null,
+      "basePoints": -0.07,
+      "routes": {
+        "appearance": 0.001,
+        "yellowCards": -0.052,
+        "redCards": -0.019
+      },
+      "startRate": 0.001,
+      "startEvidence": {
+        "sourceStartRate": 0.027,
+        "finalStartRate": 0.001,
+        "observedAppearances": 10,
+        "recentStarts": 0,
+        "recentMatches": 10,
+        "recentMinutes": 0,
+        "appearanceSource": "currentSeasonLineup",
+        "lineupAdjustment": -0.026,
+        "marketAdjustment": 0.0,
+        "availabilityAdjustment": 0.0
+      },
+      "squadNumber": null,
+      "rated": false,
+      "depthRank": 3,
+      "evidence": {
+        "all": "currentSeasonRoutes",
+        "appearance": "currentSeasonLineup",
+        "yellowCards": "marketCards",
+        "redCards": "marketCards"
+      }
+    },
+    {
       "id": 115,
       "code": 465730,
       "name": "De Cuyper",
@@ -5106,52 +5120,6 @@
       }
     },
     {
-      "id": 87,
-      "code": 191866,
-      "name": "Ajer",
-      "position": "DEF",
-      "positionId": 2,
-      "club": "BRE",
-      "teamId": 4,
-      "priceTenths": 46,
-      "availabilityStatus": "a",
-      "chanceOfPlaying": null,
-      "basePoints": 4.553,
-      "routes": {
-        "appearance": 1.995,
-        "attacking": 0.711,
-        "cleanSheet": 1.423,
-        "bonus": 0.072,
-        "conceding": -0.286,
-        "yellowCards": -0.208,
-        "redCards": -0.008,
-        "defensiveContribution": 0.854
-      },
-      "startRate": 0.999,
-      "startEvidence": {
-        "sourceStartRate": 0.949,
-        "finalStartRate": 0.999,
-        "observedAppearances": 14,
-        "recentStarts": 14,
-        "recentMatches": 14,
-        "recentMinutes": 1260,
-        "appearanceSource": "currentSeasonLineup",
-        "lineupAdjustment": 0.05,
-        "marketAdjustment": 0.0,
-        "availabilityAdjustment": 0.0
-      },
-      "squadNumber": null,
-      "rated": true,
-      "depthRank": 3,
-      "evidence": {
-        "all": "currentSeasonRoutes",
-        "appearance": "currentSeasonLineup",
-        "attacking": "marketAttack",
-        "yellowCards": "marketCards",
-        "redCards": "marketCards"
-      }
-    },
-    {
       "id": 449,
       "code": 487838,
       "name": "Hall",
@@ -5192,6 +5160,52 @@
         "all": "currentSeasonRoutes",
         "appearance": "currentSeasonLineup",
         "attacking": "marketAttack"
+      }
+    },
+    {
+      "id": 87,
+      "code": 191866,
+      "name": "Ajer",
+      "position": "DEF",
+      "positionId": 2,
+      "club": "BRE",
+      "teamId": 4,
+      "priceTenths": 46,
+      "availabilityStatus": "a",
+      "chanceOfPlaying": null,
+      "basePoints": 4.544,
+      "routes": {
+        "appearance": 1.995,
+        "attacking": 0.711,
+        "cleanSheet": 1.423,
+        "bonus": 0.072,
+        "conceding": -0.286,
+        "yellowCards": -0.203,
+        "redCards": -0.022,
+        "defensiveContribution": 0.854
+      },
+      "startRate": 0.999,
+      "startEvidence": {
+        "sourceStartRate": 0.949,
+        "finalStartRate": 0.999,
+        "observedAppearances": 14,
+        "recentStarts": 14,
+        "recentMatches": 14,
+        "recentMinutes": 1260,
+        "appearanceSource": "currentSeasonLineup",
+        "lineupAdjustment": 0.05,
+        "marketAdjustment": 0.0,
+        "availabilityAdjustment": 0.0
+      },
+      "squadNumber": null,
+      "rated": true,
+      "depthRank": 3,
+      "evidence": {
+        "all": "currentSeasonRoutes",
+        "appearance": "currentSeasonLineup",
+        "attacking": "marketAttack",
+        "yellowCards": "marketCards",
+        "redCards": "marketCards"
       }
     },
     {
@@ -5595,15 +5609,15 @@
       "priceTenths": 44,
       "availabilityStatus": "a",
       "chanceOfPlaying": 100,
-      "basePoints": 3.801,
+      "basePoints": 3.794,
       "routes": {
         "appearance": 1.83,
         "attacking": 0.619,
         "cleanSheet": 0.983,
         "bonus": 0.001,
         "conceding": -0.262,
-        "yellowCards": -0.182,
-        "redCards": -0.01,
+        "yellowCards": -0.173,
+        "redCards": -0.026,
         "defensiveContribution": 0.822
       },
       "startRate": 0.913,
@@ -5949,15 +5963,15 @@
       "priceTenths": 45,
       "availabilityStatus": "a",
       "chanceOfPlaying": null,
-      "basePoints": 3.587,
+      "basePoints": 3.593,
       "routes": {
         "appearance": 1.856,
         "attacking": 0.541,
         "cleanSheet": 1.423,
         "bonus": 0.072,
         "conceding": -0.216,
-        "yellowCards": -0.222,
-        "redCards": -0.011,
+        "yellowCards": -0.203,
+        "redCards": -0.024,
         "defensiveContribution": 0.144
       },
       "startRate": 0.928,
@@ -6084,15 +6098,15 @@
       "priceTenths": 45,
       "availabilityStatus": "a",
       "chanceOfPlaying": null,
-      "basePoints": 3.425,
+      "basePoints": 3.419,
       "routes": {
         "appearance": 1.421,
         "attacking": 0.632,
         "cleanSheet": 1.411,
         "bonus": 0.284,
         "conceding": -0.142,
-        "yellowCards": -0.173,
-        "redCards": -0.009,
+        "yellowCards": -0.169,
+        "redCards": -0.019,
         "defensiveContribution": 0.001
       },
       "startRate": 0.707,
@@ -6173,15 +6187,15 @@
       "priceTenths": 43,
       "availabilityStatus": "a",
       "chanceOfPlaying": 100,
-      "basePoints": 3.362,
+      "basePoints": 3.353,
       "routes": {
         "appearance": 1.714,
         "attacking": 0.698,
         "cleanSheet": 0.854,
         "bonus": 0.214,
         "conceding": -0.217,
-        "yellowCards": -0.173,
-        "redCards": -0.014,
+        "yellowCards": -0.168,
+        "redCards": -0.028,
         "defensiveContribution": 0.286
       },
       "startRate": 0.785,
@@ -7263,15 +7277,15 @@
       "priceTenths": 49,
       "availabilityStatus": "a",
       "chanceOfPlaying": 100,
-      "basePoints": 2.514,
+      "basePoints": 2.51,
       "routes": {
         "appearance": 1.143,
         "attacking": 0.421,
         "cleanSheet": 0.855,
         "bonus": 0.213,
         "conceding": -0.144,
-        "yellowCards": -0.103,
-        "redCards": -0.016,
+        "yellowCards": -0.101,
+        "redCards": -0.022,
         "defensiveContribution": 0.145
       },
       "startRate": 0.572,
@@ -8260,14 +8274,14 @@
       "priceTenths": 43,
       "availabilityStatus": "d",
       "chanceOfPlaying": 75,
-      "basePoints": 1.775,
+      "basePoints": 1.731,
       "routes": {
         "appearance": 0.923,
-        "attacking": 1.186,
+        "attacking": 1.072,
         "cleanSheet": 0.001,
         "conceding": -0.072,
-        "yellowCards": -0.101,
-        "redCards": -0.163,
+        "yellowCards": -0.136,
+        "redCards": -0.058,
         "defensiveContribution": 0.001
       },
       "startRate": 0.353,
@@ -8349,15 +8363,15 @@
       "priceTenths": 44,
       "availabilityStatus": "a",
       "chanceOfPlaying": 100,
-      "basePoints": 1.652,
+      "basePoints": 1.646,
       "routes": {
         "appearance": 0.933,
         "attacking": 0.623,
         "cleanSheet": 0.002,
         "bonus": 0.001,
         "conceding": -0.146,
-        "yellowCards": -0.176,
-        "redCards": -0.013,
+        "yellowCards": -0.168,
+        "redCards": -0.027,
         "defensiveContribution": 0.428
       },
       "startRate": 0.286,
@@ -8787,15 +8801,15 @@
       "priceTenths": 43,
       "availabilityStatus": "a",
       "chanceOfPlaying": 100,
-      "basePoints": 1.448,
+      "basePoints": 1.456,
       "routes": {
         "appearance": 0.496,
         "attacking": 0.245,
         "cleanSheet": 0.282,
         "bonus": 0.212,
         "conceding": -0.071,
-        "yellowCards": -0.117,
-        "redCards": -0.022,
+        "yellowCards": -0.114,
+        "redCards": -0.017,
         "defensiveContribution": 0.423
       },
       "startRate": 0.212,
@@ -9176,15 +9190,15 @@
       "priceTenths": 44,
       "availabilityStatus": "a",
       "chanceOfPlaying": null,
-      "basePoints": 1.167,
+      "basePoints": 1.154,
       "routes": {
         "appearance": 0.862,
         "attacking": 0.621,
         "cleanSheet": 0.003,
         "bonus": 0.001,
         "conceding": -0.091,
-        "yellowCards": -0.222,
-        "redCards": -0.012,
+        "yellowCards": -0.216,
+        "redCards": -0.031,
         "defensiveContribution": 0.005
       },
       "startRate": 0.09,
@@ -10838,14 +10852,14 @@
       "priceTenths": 44,
       "availabilityStatus": "a",
       "chanceOfPlaying": null,
-      "basePoints": 0.449,
+      "basePoints": 0.443,
       "routes": {
         "appearance": 0.143,
         "attacking": 0.377,
         "cleanSheet": 0.001,
         "conceding": -0.071,
-        "yellowCards": -0.125,
-        "redCards": -0.018,
+        "yellowCards": -0.122,
+        "redCards": -0.027,
         "defensiveContribution": 0.142
       },
       "startRate": 0.072,
@@ -10968,15 +10982,15 @@
       "priceTenths": 40,
       "availabilityStatus": "a",
       "chanceOfPlaying": null,
-      "basePoints": 0.348,
+      "basePoints": 0.344,
       "routes": {
         "appearance": 0.041,
         "attacking": 0.507,
         "cleanSheet": 0.004,
         "bonus": 0.001,
         "conceding": -0.02,
-        "yellowCards": -0.182,
-        "redCards": -0.01,
+        "yellowCards": -0.175,
+        "redCards": -0.021,
         "defensiveContribution": 0.007
       },
       "startRate": 0.018,
@@ -12599,8 +12613,7 @@
       "depthRank": 2,
       "evidence": {
         "all": "currentSeasonRoutes",
-        "appearance": "fplAvailability",
-        "attacking": "marketAttack"
+        "appearance": "fplAvailability"
       }
     },
     {
@@ -13858,14 +13871,14 @@
       "priceTenths": 54,
       "availabilityStatus": "a",
       "chanceOfPlaying": null,
-      "basePoints": 4.298,
+      "basePoints": 4.294,
       "routes": {
         "appearance": 1.926,
         "attacking": 1.645,
         "cleanSheet": 0.355,
         "bonus": 0.498,
-        "yellowCards": -0.12,
-        "redCards": -0.007,
+        "yellowCards": -0.117,
+        "redCards": -0.014,
         "defensiveContribution": 0.001
       },
       "startRate": 0.927,
@@ -14151,50 +14164,6 @@
       }
     },
     {
-      "id": 268,
-      "code": 577725,
-      "name": "King",
-      "position": "MID",
-      "positionId": 3,
-      "club": "FUL",
-      "teamId": 10,
-      "priceTenths": 52,
-      "availabilityStatus": "d",
-      "chanceOfPlaying": 75,
-      "basePoints": 3.98,
-      "routes": {
-        "appearance": 1.917,
-        "attacking": 1.533,
-        "cleanSheet": 0.425,
-        "bonus": 0.284,
-        "yellowCards": -0.174,
-        "redCards": -0.005
-      },
-      "startRate": 0.924,
-      "startEvidence": {
-        "sourceStartRate": 0.644,
-        "finalStartRate": 0.924,
-        "observedAppearances": 14,
-        "recentStarts": 13,
-        "recentMatches": 14,
-        "recentMinutes": 1063,
-        "appearanceSource": "currentSeasonLineup",
-        "lineupAdjustment": 0.28,
-        "marketAdjustment": 0.0,
-        "availabilityAdjustment": 0.0
-      },
-      "squadNumber": null,
-      "rated": true,
-      "depthRank": 3,
-      "evidence": {
-        "all": "currentSeasonRoutes",
-        "appearance": "currentSeasonLineup",
-        "attacking": "marketAttack",
-        "yellowCards": "marketCards",
-        "redCards": "marketCards"
-      }
-    },
-    {
       "id": 428,
       "code": 430871,
       "name": "Cunha",
@@ -14234,6 +14203,50 @@
         "all": "currentSeasonRoutes",
         "appearance": "currentSeasonLineup",
         "attacking": "marketAttack"
+      }
+    },
+    {
+      "id": 268,
+      "code": 577725,
+      "name": "King",
+      "position": "MID",
+      "positionId": 3,
+      "club": "FUL",
+      "teamId": 10,
+      "priceTenths": 52,
+      "availabilityStatus": "d",
+      "chanceOfPlaying": 75,
+      "basePoints": 3.972,
+      "routes": {
+        "appearance": 1.917,
+        "attacking": 1.533,
+        "cleanSheet": 0.425,
+        "bonus": 0.284,
+        "yellowCards": -0.17,
+        "redCards": -0.017
+      },
+      "startRate": 0.924,
+      "startEvidence": {
+        "sourceStartRate": 0.644,
+        "finalStartRate": 0.924,
+        "observedAppearances": 14,
+        "recentStarts": 13,
+        "recentMatches": 14,
+        "recentMinutes": 1063,
+        "appearanceSource": "currentSeasonLineup",
+        "lineupAdjustment": 0.28,
+        "marketAdjustment": 0.0,
+        "availabilityAdjustment": 0.0
+      },
+      "squadNumber": null,
+      "rated": true,
+      "depthRank": 3,
+      "evidence": {
+        "all": "currentSeasonRoutes",
+        "appearance": "currentSeasonLineup",
+        "attacking": "marketAttack",
+        "yellowCards": "marketCards",
+        "redCards": "marketCards"
       }
     },
     {
@@ -14460,14 +14473,14 @@
       "priceTenths": 56,
       "availabilityStatus": "a",
       "chanceOfPlaying": null,
-      "basePoints": 3.851,
+      "basePoints": 3.841,
       "routes": {
         "appearance": 1.856,
-        "attacking": 1.231,
+        "attacking": 1.189,
         "cleanSheet": 0.356,
         "bonus": 0.569,
-        "yellowCards": -0.144,
-        "redCards": -0.018,
+        "yellowCards": -0.1,
+        "redCards": -0.03,
         "defensiveContribution": 0.001
       },
       "startRate": 0.998,
@@ -14595,8 +14608,8 @@
         "attacking": 1.45,
         "cleanSheet": 0.284,
         "bonus": 0.57,
-        "yellowCards": -0.114,
-        "redCards": -0.013,
+        "yellowCards": -0.106,
+        "redCards": -0.021,
         "defensiveContribution": 0.001
       },
       "startRate": 0.713,
@@ -14615,6 +14628,51 @@
       "squadNumber": null,
       "rated": true,
       "depthRank": 1,
+      "evidence": {
+        "all": "currentSeasonRoutes",
+        "appearance": "currentSeasonLineup",
+        "attacking": "marketAttack",
+        "yellowCards": "marketCards",
+        "redCards": "marketCards"
+      }
+    },
+    {
+      "id": 580,
+      "code": 463210,
+      "name": "Charles",
+      "position": "MID",
+      "positionId": 3,
+      "club": "FUL",
+      "teamId": 10,
+      "priceTenths": 49,
+      "availabilityStatus": "a",
+      "chanceOfPlaying": null,
+      "basePoints": 3.674,
+      "routes": {
+        "appearance": 1.852,
+        "attacking": 1.011,
+        "cleanSheet": 0.284,
+        "bonus": 0.214,
+        "yellowCards": -0.222,
+        "redCards": -0.033,
+        "defensiveContribution": 0.568
+      },
+      "startRate": 0.855,
+      "startEvidence": {
+        "sourceStartRate": 0.728,
+        "finalStartRate": 0.855,
+        "observedAppearances": 14,
+        "recentStarts": 12,
+        "recentMatches": 14,
+        "recentMinutes": 1081,
+        "appearanceSource": "currentSeasonLineup",
+        "lineupAdjustment": 0.127,
+        "marketAdjustment": 0.0,
+        "availabilityAdjustment": 0.0
+      },
+      "squadNumber": null,
+      "rated": true,
+      "depthRank": 9,
       "evidence": {
         "all": "currentSeasonRoutes",
         "appearance": "currentSeasonLineup",
@@ -14663,51 +14721,6 @@
         "all": "currentSeasonRoutes",
         "appearance": "currentSeasonLineup",
         "attacking": "marketAttack"
-      }
-    },
-    {
-      "id": 580,
-      "code": 463210,
-      "name": "Charles",
-      "position": "MID",
-      "positionId": 3,
-      "club": "FUL",
-      "teamId": 10,
-      "priceTenths": 49,
-      "availabilityStatus": "a",
-      "chanceOfPlaying": null,
-      "basePoints": 3.666,
-      "routes": {
-        "appearance": 1.852,
-        "attacking": 0.989,
-        "cleanSheet": 0.284,
-        "bonus": 0.214,
-        "yellowCards": -0.235,
-        "redCards": -0.006,
-        "defensiveContribution": 0.568
-      },
-      "startRate": 0.855,
-      "startEvidence": {
-        "sourceStartRate": 0.728,
-        "finalStartRate": 0.855,
-        "observedAppearances": 14,
-        "recentStarts": 12,
-        "recentMatches": 14,
-        "recentMinutes": 1081,
-        "appearanceSource": "currentSeasonLineup",
-        "lineupAdjustment": 0.127,
-        "marketAdjustment": 0.0,
-        "availabilityAdjustment": 0.0
-      },
-      "squadNumber": null,
-      "rated": true,
-      "depthRank": 9,
-      "evidence": {
-        "all": "currentSeasonRoutes",
-        "appearance": "currentSeasonLineup",
-        "attacking": "marketAttack",
-        "yellowCards": "marketCards",
-        "redCards": "marketCards"
       }
     },
     {
@@ -14795,6 +14808,51 @@
       }
     },
     {
+      "id": 98,
+      "code": 204580,
+      "name": "Janelt",
+      "position": "MID",
+      "positionId": 3,
+      "club": "BRE",
+      "teamId": 4,
+      "priceTenths": 50,
+      "availabilityStatus": "a",
+      "chanceOfPlaying": 100,
+      "basePoints": 3.604,
+      "routes": {
+        "appearance": 1.849,
+        "attacking": 0.679,
+        "cleanSheet": 0.355,
+        "bonus": 0.355,
+        "yellowCards": -0.246,
+        "redCards": -0.098,
+        "defensiveContribution": 0.71
+      },
+      "startRate": 0.928,
+      "startEvidence": {
+        "sourceStartRate": 0.887,
+        "finalStartRate": 0.928,
+        "observedAppearances": 14,
+        "recentStarts": 13,
+        "recentMatches": 14,
+        "recentMinutes": 1150,
+        "appearanceSource": "currentSeasonLineup",
+        "lineupAdjustment": 0.041,
+        "marketAdjustment": 0.0,
+        "availabilityAdjustment": 0.0
+      },
+      "squadNumber": null,
+      "rated": true,
+      "depthRank": 8,
+      "evidence": {
+        "all": "currentSeasonRoutes",
+        "appearance": "currentSeasonLineup",
+        "attacking": "marketAttack",
+        "yellowCards": "marketCards",
+        "redCards": "marketCards"
+      }
+    },
+    {
       "id": 94,
       "code": 513418,
       "name": "Schade",
@@ -14805,14 +14863,14 @@
       "priceTenths": 59,
       "availabilityStatus": "a",
       "chanceOfPlaying": 100,
-      "basePoints": 3.62,
+      "basePoints": 3.602,
       "routes": {
         "appearance": 1.641,
         "attacking": 1.541,
         "cleanSheet": 0.213,
         "bonus": 0.427,
-        "yellowCards": -0.195,
-        "redCards": -0.008,
+        "yellowCards": -0.194,
+        "redCards": -0.027,
         "defensiveContribution": 0.001
       },
       "startRate": 0.713,
@@ -14880,51 +14938,6 @@
         "all": "currentSeasonRoutes",
         "appearance": "currentSeasonLineup",
         "attacking": "marketAttack"
-      }
-    },
-    {
-      "id": 98,
-      "code": 204580,
-      "name": "Janelt",
-      "position": "MID",
-      "positionId": 3,
-      "club": "BRE",
-      "teamId": 4,
-      "priceTenths": 50,
-      "availabilityStatus": "a",
-      "chanceOfPlaying": 100,
-      "basePoints": 3.576,
-      "routes": {
-        "appearance": 1.849,
-        "attacking": 0.684,
-        "cleanSheet": 0.355,
-        "bonus": 0.355,
-        "yellowCards": -0.233,
-        "redCards": -0.144,
-        "defensiveContribution": 0.71
-      },
-      "startRate": 0.928,
-      "startEvidence": {
-        "sourceStartRate": 0.887,
-        "finalStartRate": 0.928,
-        "observedAppearances": 14,
-        "recentStarts": 13,
-        "recentMatches": 14,
-        "recentMinutes": 1150,
-        "appearanceSource": "currentSeasonLineup",
-        "lineupAdjustment": 0.041,
-        "marketAdjustment": 0.0,
-        "availabilityAdjustment": 0.0
-      },
-      "squadNumber": null,
-      "rated": true,
-      "depthRank": 8,
-      "evidence": {
-        "all": "currentSeasonRoutes",
-        "appearance": "currentSeasonLineup",
-        "attacking": "marketAttack",
-        "yellowCards": "marketCards",
-        "redCards": "marketCards"
       }
     },
     {
@@ -15703,14 +15716,14 @@
       "priceTenths": 48,
       "availabilityStatus": "a",
       "chanceOfPlaying": null,
-      "basePoints": 3.118,
+      "basePoints": 3.102,
       "routes": {
         "appearance": 1.856,
-        "attacking": 0.95,
+        "attacking": 0.935,
         "cleanSheet": 0.214,
         "bonus": 0.001,
-        "yellowCards": -0.178,
-        "redCards": -0.01,
+        "yellowCards": -0.166,
+        "redCards": -0.023,
         "defensiveContribution": 0.285
       },
       "startRate": 0.857,
@@ -16043,14 +16056,14 @@
       "priceTenths": 52,
       "availabilityStatus": "a",
       "chanceOfPlaying": null,
-      "basePoints": 2.994,
+      "basePoints": 2.977,
       "routes": {
         "appearance": 1.57,
         "attacking": 0.636,
         "cleanSheet": 0.213,
         "bonus": 0.214,
-        "yellowCards": -0.199,
-        "redCards": -0.008,
+        "yellowCards": -0.191,
+        "redCards": -0.033,
         "defensiveContribution": 0.568
       },
       "startRate": 0.712,
@@ -16069,51 +16082,6 @@
       "squadNumber": null,
       "rated": true,
       "depthRank": 6,
-      "evidence": {
-        "all": "currentSeasonRoutes",
-        "appearance": "currentSeasonLineup",
-        "attacking": "marketAttack",
-        "yellowCards": "marketCards",
-        "redCards": "marketCards"
-      }
-    },
-    {
-      "id": 105,
-      "code": 444180,
-      "name": "Anthony",
-      "position": "MID",
-      "positionId": 3,
-      "club": "BRE",
-      "teamId": 4,
-      "priceTenths": 59,
-      "availabilityStatus": "a",
-      "chanceOfPlaying": null,
-      "basePoints": 2.988,
-      "routes": {
-        "appearance": 1.499,
-        "attacking": 1.121,
-        "cleanSheet": 0.284,
-        "bonus": 0.214,
-        "yellowCards": -0.124,
-        "redCards": -0.007,
-        "defensiveContribution": 0.001
-      },
-      "startRate": 0.643,
-      "startEvidence": {
-        "sourceStartRate": 0.634,
-        "finalStartRate": 0.643,
-        "observedAppearances": 14,
-        "recentStarts": 9,
-        "recentMatches": 14,
-        "recentMinutes": 783,
-        "appearanceSource": "currentSeasonLineup",
-        "lineupAdjustment": 0.009,
-        "marketAdjustment": 0.0,
-        "availabilityAdjustment": 0.0
-      },
-      "squadNumber": null,
-      "rated": true,
-      "depthRank": 2,
       "evidence": {
         "all": "currentSeasonRoutes",
         "appearance": "currentSeasonLineup",
@@ -16162,6 +16130,51 @@
         "all": "currentSeasonRoutes",
         "appearance": "currentSeasonLineup",
         "attacking": "marketAttack"
+      }
+    },
+    {
+      "id": 105,
+      "code": 444180,
+      "name": "Anthony",
+      "position": "MID",
+      "positionId": 3,
+      "club": "BRE",
+      "teamId": 4,
+      "priceTenths": 59,
+      "availabilityStatus": "a",
+      "chanceOfPlaying": null,
+      "basePoints": 2.923,
+      "routes": {
+        "appearance": 1.499,
+        "attacking": 1.062,
+        "cleanSheet": 0.284,
+        "bonus": 0.214,
+        "yellowCards": -0.121,
+        "redCards": -0.016,
+        "defensiveContribution": 0.001
+      },
+      "startRate": 0.643,
+      "startEvidence": {
+        "sourceStartRate": 0.634,
+        "finalStartRate": 0.643,
+        "observedAppearances": 14,
+        "recentStarts": 9,
+        "recentMatches": 14,
+        "recentMinutes": 783,
+        "appearanceSource": "currentSeasonLineup",
+        "lineupAdjustment": 0.009,
+        "marketAdjustment": 0.0,
+        "availabilityAdjustment": 0.0
+      },
+      "squadNumber": null,
+      "rated": true,
+      "depthRank": 2,
+      "evidence": {
+        "all": "currentSeasonRoutes",
+        "appearance": "currentSeasonLineup",
+        "attacking": "marketAttack",
+        "yellowCards": "marketCards",
+        "redCards": "marketCards"
       }
     },
     {
@@ -16639,14 +16652,14 @@
       "priceTenths": 52,
       "availabilityStatus": "a",
       "chanceOfPlaying": 100,
-      "basePoints": 2.657,
+      "basePoints": 2.654,
       "routes": {
         "appearance": 1.356,
         "attacking": 0.919,
         "cleanSheet": 0.283,
         "bonus": 0.214,
-        "yellowCards": -0.105,
-        "redCards": -0.011,
+        "yellowCards": -0.103,
+        "redCards": -0.016,
         "defensiveContribution": 0.001
       },
       "startRate": 0.5,
@@ -17823,13 +17836,13 @@
       "priceTenths": 52,
       "availabilityStatus": "a",
       "chanceOfPlaying": null,
-      "basePoints": 2.155,
+      "basePoints": 2.147,
       "routes": {
         "appearance": 1.07,
         "attacking": 1.191,
         "bonus": 0.072,
-        "yellowCards": -0.17,
-        "redCards": -0.009,
+        "yellowCards": -0.161,
+        "redCards": -0.026,
         "defensiveContribution": 0.001
       },
       "startRate": 0.281,
@@ -18493,14 +18506,14 @@
       "priceTenths": 50,
       "availabilityStatus": "d",
       "chanceOfPlaying": 75,
-      "basePoints": 1.923,
+      "basePoints": 1.902,
       "routes": {
         "appearance": 0.92,
-        "attacking": 1.099,
+        "attacking": 1.085,
         "cleanSheet": 0.083,
         "bonus": 0.004,
-        "yellowCards": -0.176,
-        "redCards": -0.008,
+        "yellowCards": -0.175,
+        "redCards": -0.016,
         "defensiveContribution": 0.001
       },
       "startRate": 0.17,
@@ -19211,14 +19224,14 @@
       "priceTenths": 54,
       "availabilityStatus": "a",
       "chanceOfPlaying": 100,
-      "basePoints": 1.573,
+      "basePoints": 1.569,
       "routes": {
         "appearance": 0.933,
         "attacking": 0.606,
         "cleanSheet": 0.141,
         "bonus": 0.001,
-        "yellowCards": -0.098,
-        "redCards": -0.011,
+        "yellowCards": -0.096,
+        "redCards": -0.017,
         "defensiveContribution": 0.001
       },
       "startRate": 0.284,
@@ -19863,6 +19876,51 @@
       }
     },
     {
+      "id": 102,
+      "code": 508395,
+      "name": "Yarmoliuk",
+      "position": "MID",
+      "positionId": 3,
+      "club": "BRE",
+      "teamId": 4,
+      "priceTenths": 46,
+      "availabilityStatus": "a",
+      "chanceOfPlaying": 100,
+      "basePoints": 1.407,
+      "routes": {
+        "appearance": 1.0,
+        "attacking": 0.474,
+        "cleanSheet": 0.141,
+        "bonus": 0.072,
+        "yellowCards": -0.183,
+        "redCards": -0.098,
+        "defensiveContribution": 0.001
+      },
+      "startRate": 0.356,
+      "startEvidence": {
+        "sourceStartRate": 0.267,
+        "finalStartRate": 0.356,
+        "observedAppearances": 14,
+        "recentStarts": 5,
+        "recentMatches": 14,
+        "recentMinutes": 500,
+        "appearanceSource": "currentSeasonLineup",
+        "lineupAdjustment": 0.089,
+        "marketAdjustment": 0.0,
+        "availabilityAdjustment": 0.0
+      },
+      "squadNumber": null,
+      "rated": true,
+      "depthRank": 12,
+      "evidence": {
+        "all": "currentSeasonRoutes",
+        "appearance": "currentSeasonLineup",
+        "attacking": "marketAttack",
+        "yellowCards": "marketCards",
+        "redCards": "marketCards"
+      }
+    },
+    {
       "id": 164,
       "code": 593117,
       "name": "Quenda",
@@ -19945,51 +20003,6 @@
         "all": "currentSeasonRoutes",
         "appearance": "currentSeasonLineup",
         "attacking": "marketAttack"
-      }
-    },
-    {
-      "id": 102,
-      "code": 508395,
-      "name": "Yarmoliuk",
-      "position": "MID",
-      "positionId": 3,
-      "club": "BRE",
-      "teamId": 4,
-      "priceTenths": 46,
-      "availabilityStatus": "a",
-      "chanceOfPlaying": 100,
-      "basePoints": 1.38,
-      "routes": {
-        "appearance": 1.0,
-        "attacking": 0.486,
-        "cleanSheet": 0.141,
-        "bonus": 0.072,
-        "yellowCards": -0.157,
-        "redCards": -0.163,
-        "defensiveContribution": 0.001
-      },
-      "startRate": 0.356,
-      "startEvidence": {
-        "sourceStartRate": 0.267,
-        "finalStartRate": 0.356,
-        "observedAppearances": 14,
-        "recentStarts": 5,
-        "recentMatches": 14,
-        "recentMinutes": 500,
-        "appearanceSource": "currentSeasonLineup",
-        "lineupAdjustment": 0.089,
-        "marketAdjustment": 0.0,
-        "availabilityAdjustment": 0.0
-      },
-      "squadNumber": null,
-      "rated": true,
-      "depthRank": 12,
-      "evidence": {
-        "all": "currentSeasonRoutes",
-        "appearance": "currentSeasonLineup",
-        "attacking": "marketAttack",
-        "yellowCards": "marketCards",
-        "redCards": "marketCards"
       }
     },
     {
@@ -20153,49 +20166,6 @@
       }
     },
     {
-      "id": 266,
-      "code": 76357,
-      "name": "Cairney",
-      "position": "MID",
-      "positionId": 3,
-      "club": "FUL",
-      "teamId": 10,
-      "priceTenths": 49,
-      "availabilityStatus": "a",
-      "chanceOfPlaying": 100,
-      "basePoints": 1.201,
-      "routes": {
-        "appearance": 0.507,
-        "attacking": 0.839,
-        "bonus": 0.001,
-        "yellowCards": -0.137,
-        "redCards": -0.009
-      },
-      "startRate": 0.0,
-      "startEvidence": {
-        "sourceStartRate": 0.027,
-        "finalStartRate": 0.0,
-        "observedAppearances": 14,
-        "recentStarts": 0,
-        "recentMatches": 14,
-        "recentMinutes": 91,
-        "appearanceSource": "currentSeasonLineup",
-        "lineupAdjustment": -0.027,
-        "marketAdjustment": 0.0,
-        "availabilityAdjustment": 0.0
-      },
-      "squadNumber": null,
-      "rated": true,
-      "depthRank": 9,
-      "evidence": {
-        "all": "currentSeasonRoutes",
-        "appearance": "currentSeasonLineup",
-        "attacking": "marketAttack",
-        "yellowCards": "marketCards",
-        "redCards": "marketCards"
-      }
-    },
-    {
       "id": 243,
       "code": 502697,
       "name": "Alcaraz",
@@ -20233,6 +20203,49 @@
         "all": "currentSeasonRoutes",
         "appearance": "currentSeasonLineup",
         "attacking": "marketAttack"
+      }
+    },
+    {
+      "id": 266,
+      "code": 76357,
+      "name": "Cairney",
+      "position": "MID",
+      "positionId": 3,
+      "club": "FUL",
+      "teamId": 10,
+      "priceTenths": 49,
+      "availabilityStatus": "a",
+      "chanceOfPlaying": 100,
+      "basePoints": 1.194,
+      "routes": {
+        "appearance": 0.507,
+        "attacking": 0.839,
+        "bonus": 0.001,
+        "yellowCards": -0.133,
+        "redCards": -0.02
+      },
+      "startRate": 0.0,
+      "startEvidence": {
+        "sourceStartRate": 0.027,
+        "finalStartRate": 0.0,
+        "observedAppearances": 14,
+        "recentStarts": 0,
+        "recentMatches": 14,
+        "recentMinutes": 91,
+        "appearanceSource": "currentSeasonLineup",
+        "lineupAdjustment": -0.027,
+        "marketAdjustment": 0.0,
+        "availabilityAdjustment": 0.0
+      },
+      "squadNumber": null,
+      "rated": true,
+      "depthRank": 9,
+      "evidence": {
+        "all": "currentSeasonRoutes",
+        "appearance": "currentSeasonLineup",
+        "attacking": "marketAttack",
+        "yellowCards": "marketCards",
+        "redCards": "marketCards"
       }
     },
     {
@@ -20446,14 +20459,14 @@
       "priceTenths": 50,
       "availabilityStatus": "a",
       "chanceOfPlaying": 100,
-      "basePoints": 1.126,
+      "basePoints": 1.117,
       "routes": {
         "appearance": 0.37,
-        "attacking": 0.91,
+        "attacking": 0.903,
         "cleanSheet": 0.001,
         "bonus": 0.004,
-        "yellowCards": -0.153,
-        "redCards": -0.007,
+        "yellowCards": -0.144,
+        "redCards": -0.018,
         "defensiveContribution": 0.001
       },
       "startRate": 0.005,
@@ -21136,48 +21149,6 @@
       }
     },
     {
-      "id": 636,
-      "code": 500033,
-      "name": "\u00c1ngel",
-      "position": "MID",
-      "positionId": 3,
-      "club": "FUL",
-      "teamId": 10,
-      "priceTenths": 50,
-      "availabilityStatus": "a",
-      "chanceOfPlaying": null,
-      "basePoints": 0.801,
-      "routes": {
-        "appearance": 0.104,
-        "attacking": 0.774,
-        "cleanSheet": 0.002,
-        "bonus": 0.004,
-        "yellowCards": -0.084,
-        "defensiveContribution": 0.001
-      },
-      "startRate": 0.006,
-      "startEvidence": {
-        "sourceStartRate": 0.306,
-        "finalStartRate": 0.006,
-        "observedAppearances": 12,
-        "recentStarts": 0,
-        "recentMatches": 12,
-        "recentMinutes": 19,
-        "appearanceSource": "currentSeasonLineup",
-        "lineupAdjustment": -0.3,
-        "marketAdjustment": 0.0,
-        "availabilityAdjustment": 0.0
-      },
-      "squadNumber": null,
-      "rated": false,
-      "depthRank": 7,
-      "evidence": {
-        "all": "currentSeasonRoutes",
-        "appearance": "currentSeasonLineup",
-        "attacking": "marketAttack"
-      }
-    },
-    {
       "id": 78,
       "code": 560262,
       "name": "Kroupi.Jr",
@@ -21567,51 +21538,6 @@
       }
     },
     {
-      "id": 657,
-      "code": 626464,
-      "name": "Nunes",
-      "position": "MID",
-      "positionId": 3,
-      "club": "BRE",
-      "teamId": 4,
-      "priceTenths": 45,
-      "availabilityStatus": "a",
-      "chanceOfPlaying": null,
-      "basePoints": 0.746,
-      "routes": {
-        "appearance": 0.024,
-        "attacking": 0.886,
-        "cleanSheet": 0.002,
-        "bonus": 0.005,
-        "yellowCards": -0.165,
-        "redCards": -0.007,
-        "defensiveContribution": 0.001
-      },
-      "startRate": 0.007,
-      "startEvidence": {
-        "sourceStartRate": 0.306,
-        "finalStartRate": 0.007,
-        "observedAppearances": 11,
-        "recentStarts": 0,
-        "recentMatches": 11,
-        "recentMinutes": 0,
-        "appearanceSource": "currentSeasonLineup",
-        "lineupAdjustment": -0.299,
-        "marketAdjustment": 0.0,
-        "availabilityAdjustment": 0.0
-      },
-      "squadNumber": null,
-      "rated": false,
-      "depthRank": 13,
-      "evidence": {
-        "all": "currentSeasonRoutes",
-        "appearance": "currentSeasonLineup",
-        "attacking": "marketAttack",
-        "yellowCards": "marketCards",
-        "redCards": "marketCards"
-      }
-    },
-    {
       "id": 595,
       "code": 559152,
       "name": "Gozo",
@@ -21773,6 +21699,51 @@
       }
     },
     {
+      "id": 657,
+      "code": 626464,
+      "name": "Nunes",
+      "position": "MID",
+      "positionId": 3,
+      "club": "BRE",
+      "teamId": 4,
+      "priceTenths": 45,
+      "availabilityStatus": "a",
+      "chanceOfPlaying": null,
+      "basePoints": 0.716,
+      "routes": {
+        "appearance": 0.024,
+        "attacking": 0.864,
+        "cleanSheet": 0.002,
+        "bonus": 0.005,
+        "yellowCards": -0.16,
+        "redCards": -0.02,
+        "defensiveContribution": 0.001
+      },
+      "startRate": 0.007,
+      "startEvidence": {
+        "sourceStartRate": 0.306,
+        "finalStartRate": 0.007,
+        "observedAppearances": 11,
+        "recentStarts": 0,
+        "recentMatches": 11,
+        "recentMinutes": 0,
+        "appearanceSource": "currentSeasonLineup",
+        "lineupAdjustment": -0.299,
+        "marketAdjustment": 0.0,
+        "availabilityAdjustment": 0.0
+      },
+      "squadNumber": null,
+      "rated": false,
+      "depthRank": 13,
+      "evidence": {
+        "all": "currentSeasonRoutes",
+        "appearance": "currentSeasonLineup",
+        "attacking": "marketAttack",
+        "yellowCards": "marketCards",
+        "redCards": "marketCards"
+      }
+    },
+    {
       "id": 294,
       "code": 553783,
       "name": "Zambrano",
@@ -21896,6 +21867,51 @@
         "all": "currentSeasonRoutes",
         "appearance": "currentSeasonLineup",
         "attacking": "marketAttack"
+      }
+    },
+    {
+      "id": 636,
+      "code": 500033,
+      "name": "\u00c1ngel",
+      "position": "MID",
+      "positionId": 3,
+      "club": "FUL",
+      "teamId": 10,
+      "priceTenths": 50,
+      "availabilityStatus": "a",
+      "chanceOfPlaying": null,
+      "basePoints": 0.664,
+      "routes": {
+        "appearance": 0.104,
+        "attacking": 0.792,
+        "cleanSheet": 0.002,
+        "bonus": 0.004,
+        "yellowCards": -0.21,
+        "redCards": -0.029,
+        "defensiveContribution": 0.001
+      },
+      "startRate": 0.006,
+      "startEvidence": {
+        "sourceStartRate": 0.306,
+        "finalStartRate": 0.006,
+        "observedAppearances": 12,
+        "recentStarts": 0,
+        "recentMatches": 12,
+        "recentMinutes": 19,
+        "appearanceSource": "currentSeasonLineup",
+        "lineupAdjustment": -0.3,
+        "marketAdjustment": 0.0,
+        "availabilityAdjustment": 0.0
+      },
+      "squadNumber": null,
+      "rated": false,
+      "depthRank": 7,
+      "evidence": {
+        "all": "currentSeasonRoutes",
+        "appearance": "currentSeasonLineup",
+        "attacking": "marketAttack",
+        "yellowCards": "marketCards",
+        "redCards": "marketCards"
       }
     },
     {
@@ -22077,14 +22093,14 @@
       "priceTenths": 43,
       "availabilityStatus": "a",
       "chanceOfPlaying": null,
-      "basePoints": 0.57,
+      "basePoints": 0.556,
       "routes": {
         "appearance": 0.019,
         "attacking": 0.759,
         "cleanSheet": 0.001,
         "bonus": 0.004,
-        "yellowCards": -0.205,
-        "redCards": -0.009,
+        "yellowCards": -0.199,
+        "redCards": -0.029,
         "defensiveContribution": 0.001
       },
       "startRate": 0.005,
@@ -22352,14 +22368,14 @@
       "priceTenths": 48,
       "availabilityStatus": "a",
       "chanceOfPlaying": 100,
-      "basePoints": 0.44,
+      "basePoints": 0.43,
       "routes": {
         "appearance": 0.019,
         "attacking": 0.614,
         "cleanSheet": 0.001,
         "bonus": 0.004,
-        "yellowCards": -0.191,
-        "redCards": -0.008,
+        "yellowCards": -0.193,
+        "redCards": -0.016,
         "defensiveContribution": 0.001
       },
       "startRate": 0.005,
@@ -24121,8 +24137,7 @@
       "depthRank": 1,
       "evidence": {
         "all": "currentSeasonRoutes",
-        "appearance": "fplAvailability",
-        "attacking": "marketAttack"
+        "appearance": "fplAvailability"
       }
     },
     {
@@ -26006,49 +26021,6 @@
       }
     },
     {
-      "id": 271,
-      "code": 244042,
-      "name": "Muniz",
-      "position": "FWD",
-      "positionId": 4,
-      "club": "FUL",
-      "teamId": 10,
-      "priceTenths": 53,
-      "availabilityStatus": "a",
-      "chanceOfPlaying": null,
-      "basePoints": 3.46,
-      "routes": {
-        "appearance": 1.144,
-        "attacking": 1.992,
-        "bonus": 0.499,
-        "yellowCards": -0.165,
-        "redCards": -0.01
-      },
-      "startRate": 0.287,
-      "startEvidence": {
-        "sourceStartRate": 0.344,
-        "finalStartRate": 0.287,
-        "observedAppearances": 14,
-        "recentStarts": 4,
-        "recentMatches": 14,
-        "recentMinutes": 429,
-        "appearanceSource": "currentSeasonLineup",
-        "lineupAdjustment": -0.057,
-        "marketAdjustment": 0.0,
-        "availabilityAdjustment": 0.0
-      },
-      "squadNumber": null,
-      "rated": true,
-      "depthRank": 2,
-      "evidence": {
-        "all": "currentSeasonRoutes",
-        "appearance": "currentSeasonLineup",
-        "attacking": "marketAttack",
-        "yellowCards": "marketCards",
-        "redCards": "marketCards"
-      }
-    },
-    {
       "id": 26,
       "code": 219847,
       "name": "Havertz",
@@ -26089,6 +26061,49 @@
       }
     },
     {
+      "id": 271,
+      "code": 244042,
+      "name": "Muniz",
+      "position": "FWD",
+      "positionId": 4,
+      "club": "FUL",
+      "teamId": 10,
+      "priceTenths": 53,
+      "availabilityStatus": "a",
+      "chanceOfPlaying": null,
+      "basePoints": 3.393,
+      "routes": {
+        "appearance": 1.144,
+        "attacking": 1.933,
+        "bonus": 0.499,
+        "yellowCards": -0.16,
+        "redCards": -0.023
+      },
+      "startRate": 0.287,
+      "startEvidence": {
+        "sourceStartRate": 0.344,
+        "finalStartRate": 0.287,
+        "observedAppearances": 14,
+        "recentStarts": 4,
+        "recentMatches": 14,
+        "recentMinutes": 429,
+        "appearanceSource": "currentSeasonLineup",
+        "lineupAdjustment": -0.057,
+        "marketAdjustment": 0.0,
+        "availabilityAdjustment": 0.0
+      },
+      "squadNumber": null,
+      "rated": true,
+      "depthRank": 2,
+      "evidence": {
+        "all": "currentSeasonRoutes",
+        "appearance": "currentSeasonLineup",
+        "attacking": "marketAttack",
+        "yellowCards": "marketCards",
+        "redCards": "marketCards"
+      }
+    },
+    {
       "id": 316,
       "code": 543968,
       "name": "Emersonn",
@@ -26126,6 +26141,50 @@
         "all": "currentSeasonRoutes",
         "appearance": "currentSeasonLineup",
         "attacking": "marketAttack"
+      }
+    },
+    {
+      "id": 106,
+      "code": 502500,
+      "name": "Thiago",
+      "position": "FWD",
+      "positionId": 4,
+      "club": "BRE",
+      "teamId": 4,
+      "priceTenths": 77,
+      "availabilityStatus": "a",
+      "chanceOfPlaying": 100,
+      "basePoints": 3.079,
+      "routes": {
+        "appearance": 1.493,
+        "attacking": 1.606,
+        "bonus": 0.426,
+        "yellowCards": -0.208,
+        "redCards": -0.096,
+        "penaltiesMissed": -0.142
+      },
+      "startRate": 0.783,
+      "startEvidence": {
+        "sourceStartRate": 0.626,
+        "finalStartRate": 0.783,
+        "observedAppearances": 14,
+        "recentStarts": 11,
+        "recentMatches": 14,
+        "recentMinutes": 914,
+        "appearanceSource": "currentSeasonLineup",
+        "lineupAdjustment": 0.157,
+        "marketAdjustment": 0.0,
+        "availabilityAdjustment": 0.0
+      },
+      "squadNumber": null,
+      "rated": true,
+      "depthRank": 1,
+      "evidence": {
+        "all": "currentSeasonRoutes",
+        "appearance": "currentSeasonLineup",
+        "attacking": "marketAttack",
+        "yellowCards": "marketCards",
+        "redCards": "marketCards"
       }
     },
     {
@@ -26207,50 +26266,6 @@
         "all": "currentSeasonRoutes",
         "appearance": "currentSeasonLineup",
         "attacking": "marketAttack"
-      }
-    },
-    {
-      "id": 106,
-      "code": 502500,
-      "name": "Thiago",
-      "position": "FWD",
-      "positionId": 4,
-      "club": "BRE",
-      "teamId": 4,
-      "priceTenths": 77,
-      "availabilityStatus": "a",
-      "chanceOfPlaying": 100,
-      "basePoints": 2.885,
-      "routes": {
-        "appearance": 1.493,
-        "attacking": 1.432,
-        "bonus": 0.426,
-        "yellowCards": -0.196,
-        "redCards": -0.128,
-        "penaltiesMissed": -0.142
-      },
-      "startRate": 0.783,
-      "startEvidence": {
-        "sourceStartRate": 0.626,
-        "finalStartRate": 0.783,
-        "observedAppearances": 14,
-        "recentStarts": 11,
-        "recentMatches": 14,
-        "recentMinutes": 914,
-        "appearanceSource": "currentSeasonLineup",
-        "lineupAdjustment": 0.157,
-        "marketAdjustment": 0.0,
-        "availabilityAdjustment": 0.0
-      },
-      "squadNumber": null,
-      "rated": true,
-      "depthRank": 1,
-      "evidence": {
-        "all": "currentSeasonRoutes",
-        "appearance": "currentSeasonLineup",
-        "attacking": "marketAttack",
-        "yellowCards": "marketCards",
-        "redCards": "marketCards"
       }
     },
     {
@@ -26344,13 +26359,13 @@
       "priceTenths": 56,
       "availabilityStatus": "a",
       "chanceOfPlaying": null,
-      "basePoints": 2.72,
+      "basePoints": 2.723,
       "routes": {
         "appearance": 1.63,
         "attacking": 1.211,
         "bonus": 0.001,
-        "yellowCards": -0.101,
-        "redCards": -0.021
+        "yellowCards": -0.102,
+        "redCards": -0.017
       },
       "startRate": 0.776,
       "startEvidence": {
