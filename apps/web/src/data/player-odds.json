@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "season": "2026-27",
-  "fetchedAt": "2026-12-11T01:39:13.276888+00:00",
+  "fetchedAt": "2026-12-11T02:29:21.578582+00:00",
   "source": "the-odds-api",
   "markets": [
     "player_goal_scorer_anytime",
@@ -17,19 +17,19 @@
   "quota": {
     "opening": {
       "cost": 0,
-      "used": 486,
-      "remaining": 14
-    },
-    "closing": {
-      "cost": 7,
       "used": 493,
       "remaining": 7
     },
-    "spentThisRun": 7
+    "closing": {
+      "cost": 0,
+      "used": 493,
+      "remaining": 7
+    },
+    "spentThisRun": 0
   },
   "coverage": {
     "fixturesListed": 20,
-    "fixturesVisitedThisRun": 11,
+    "fixturesVisitedThisRun": 1,
     "fixturesWithQuotes": 10
   },
   "nameMappingGaps": [],
@@ -330,26 +330,26 @@
       "away_team": "Newcastle United",
       "home_short": "BRE",
       "away_short": "NEW",
-      "status": "no-bookmaker",
+      "status": "parse-error",
       "books": 0,
-      "outcomes": 0,
+      "outcomes": null,
       "offered_markets": [],
       "missing_markets": [
-        "player_assists",
-        "player_first_goal_scorer",
         "player_goal_scorer_anytime",
+        "player_first_goal_scorer",
         "player_last_goal_scorer",
-        "player_shots",
-        "player_shots_on_target",
+        "player_assists",
         "player_to_receive_card",
-        "player_to_receive_red_card"
+        "player_to_receive_red_card",
+        "player_shots",
+        "player_shots_on_target"
       ],
       "player_rows_parsed": 0,
       "player_rows_matched": 0,
       "unmatched_names": [],
-      "error": null,
+      "error": "HTTPStatusError",
       "kickoff": "2026-12-19T12:30:00+00:00",
-      "visited_at": "2026-12-11T01:39:13.276888+00:00"
+      "visited_at": "2026-12-11T02:29:21.578582+00:00"
     },
     {
       "event_id": "f5e520d67f4c776f3b24ba967e835d4c",
