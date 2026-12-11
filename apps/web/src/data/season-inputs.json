@@ -1,6 +1,6 @@
 {
   "schemaVersion": 7,
-  "generatedAt": "2026-12-11T23:49:23.179013Z",
+  "generatedAt": "2026-12-11T23:54:29.644166Z",
   "recordSeason": "2026-27",
   "events": [
     15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33,
@@ -44,14 +44,14 @@
     "playerMarkets": {
       "source": "the-odds-api",
       "level": "observed",
-      "updatedAt": "2026-12-11T18:07:29.095154+00:00",
-      "contentHash": "sha256:17c0d13cb7cd7d630d7411b04f0ef5bc7565922356c7178e60ed96fbc317aa23"
+      "updatedAt": "2026-12-11T23:50:57.423953+00:00",
+      "contentHash": "sha256:f5b6332856c2a777e1800320613215149bcad5185358fb88c2741c8bef9e3cde"
     },
     "fixtureMarkets": {
       "source": "football-data.co.uk",
       "level": "observed",
-      "updatedAt": "2026-12-11T18:06:04.928799+00:00",
-      "contentHash": "sha256:46393499d58e9358d7a9e3ee3d6b9a2babd762d181fecfb93a0aeeacd125377e"
+      "updatedAt": "2026-12-11T23:49:26.672676+00:00",
+      "contentHash": "sha256:4f972df07482af1524b544415628f90c1df36c449295fb30a3385938a5296aa6"
     },
     "understat": {
       "source": "understat",
@@ -720,7 +720,7 @@
       }
     ],
     "sourceReference": "FPL rules page, Transfers section",
-    "dataAvailableAt": "2026-12-11T23:49:23.179013Z",
+    "dataAvailableAt": "2026-12-11T23:54:29.644166Z",
     "playableStartRate": 0.35,
     "transferMarginPoints": 0.5
   },
@@ -1350,7 +1350,7 @@
   },
   "fixtureEvidence": {
     "source": "football-data.co.uk",
-    "updatedAt": "2026-12-11T18:06:04.928799+00:00",
+    "updatedAt": "2026-12-11T23:49:26.672676+00:00",
     "level": "observed",
     "byClub": {
       "ARS": [
