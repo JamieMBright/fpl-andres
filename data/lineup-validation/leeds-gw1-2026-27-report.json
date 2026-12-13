@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T00:28:29.449578+00:00",
+  "generatedAt": "2026-12-13T07:41:05.463470+00:00",
   "season": "2026-27",
   "event": 1,
   "fixtureId": 6,
@@ -25,16 +25,16 @@
     "Ampadu",
     "Calvert-Lewin",
     "Trafford",
-    "Muharemovi\u0107",
     "Justin",
+    "Muharemovi\u0107",
     "Bogle",
     "Tanaka",
-    "Elvedi",
     "Gudmundsson",
-    "Okafor",
-    "Stach"
+    "Elvedi",
+    "Stach",
+    "Longstaff"
   ],
-  "overlap": 8,
+  "overlap": 7,
   "actual_names": [
     "Aaronson",
     "Ampadu",
@@ -50,7 +50,7 @@
   ],
   "actual_overlap": 10,
   "model_actual_overlap": 7,
-  "brier_score": 0.17185541935483872,
+  "brier_score": 0.17104848387096777,
   "players": [
     {
       "elementId": 385,
@@ -70,97 +70,87 @@
     {
       "elementId": 334,
       "name": "Muharemovi\u0107",
-      "startProbability": 0.995
+      "startProbability": 0.996
     },
     {
       "elementId": 332,
       "name": "Justin",
-      "startProbability": 0.994
+      "startProbability": 0.996
     },
     {
       "elementId": 330,
       "name": "Bogle",
-      "startProbability": 0.927
+      "startProbability": 0.932
     },
     {
       "elementId": 345,
       "name": "Tanaka",
-      "startProbability": 0.852
+      "startProbability": 0.863
     },
     {
       "elementId": 598,
       "name": "Elvedi",
-      "startProbability": 0.784
+      "startProbability": 0.798
     },
     {
       "elementId": 331,
       "name": "Gudmundsson",
-      "startProbability": 0.783
-    },
-    {
-      "elementId": 336,
-      "name": "Okafor",
-      "startProbability": 0.714
+      "startProbability": 0.798
     },
     {
       "elementId": 335,
       "name": "Stach",
-      "startProbability": 0.5
+      "startProbability": 0.466
     },
     {
       "elementId": 339,
       "name": "Longstaff",
-      "startProbability": 0.355
-    },
-    {
-      "elementId": 329,
-      "name": "Rodon",
-      "startProbability": 0.215
+      "startProbability": 0.398
     },
     {
       "elementId": 260,
       "name": "Wilson",
-      "startProbability": 0.215
+      "startProbability": 0.266
     },
     {
       "elementId": 327,
       "name": "Bijol",
-      "startProbability": 0.214
+      "startProbability": 0.2
     },
     {
-      "elementId": 337,
-      "name": "Aaronson",
-      "startProbability": 0.214
+      "elementId": 329,
+      "name": "Rodon",
+      "startProbability": 0.2
     },
     {
       "elementId": 641,
       "name": "Bard",
-      "startProbability": 0.096
+      "startProbability": 0.09
     },
     {
       "elementId": 347,
       "name": "Nmecha",
-      "startProbability": 0.072
+      "startProbability": 0.067
+    },
+    {
+      "elementId": 343,
+      "name": "James",
+      "startProbability": 0.066
     },
     {
       "elementId": 603,
       "name": "Lienou",
-      "startProbability": 0.013
+      "startProbability": 0.012
     },
     {
       "elementId": 648,
       "name": "Bahoya",
-      "startProbability": 0.005
+      "startProbability": 0.006
     },
     {
       "elementId": 604,
       "name": "Cresswell",
-      "startProbability": 0.004
-    },
-    {
-      "elementId": 625,
-      "name": "Cairns",
-      "startProbability": 0.001
+      "startProbability": 0.005
     },
     {
       "elementId": 629,
@@ -168,9 +158,9 @@
       "startProbability": 0.001
     },
     {
-      "elementId": 344,
-      "name": "Gruev",
-      "startProbability": 0.001
+      "elementId": 625,
+      "name": "Cairns",
+      "startProbability": 0.0
     },
     {
       "elementId": 326,
@@ -183,6 +173,21 @@
       "startProbability": 0.0
     },
     {
+      "elementId": 344,
+      "name": "Gruev",
+      "startProbability": 0.0
+    },
+    {
+      "elementId": 336,
+      "name": "Okafor",
+      "startProbability": 0.0
+    },
+    {
+      "elementId": 337,
+      "name": "Aaronson",
+      "startProbability": 0.0
+    },
+    {
       "elementId": 341,
       "name": "Gnonto",
       "startProbability": 0.0
@@ -190,11 +195,6 @@
     {
       "elementId": 342,
       "name": "Harrison",
-      "startProbability": 0.0
-    },
-    {
-      "elementId": 343,
-      "name": "James",
       "startProbability": 0.0
     },
     {
