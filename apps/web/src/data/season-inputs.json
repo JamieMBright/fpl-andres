@@ -1,6 +1,6 @@
 {
   "schemaVersion": 7,
-  "generatedAt": "2026-12-15T06:28:30.109637Z",
+  "generatedAt": "2026-12-15T22:31:15.911333Z",
   "recordSeason": "2026-27",
   "events": [
     16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34,
@@ -181,7 +181,7 @@
       }
     ],
     "sourceReference": "FPL rules page, Transfers section",
-    "dataAvailableAt": "2026-12-15T06:28:30.109637Z",
+    "dataAvailableAt": "2026-12-15T22:31:15.911333Z",
     "playableStartRate": 0.35,
     "transferMarginPoints": 0.5
   },
@@ -20957,47 +20957,6 @@
       }
     },
     {
-      "id": 673,
-      "code": 171422,
-      "name": "Browne",
-      "position": "MID",
-      "positionId": 3,
-      "club": "SUN",
-      "teamId": 20,
-      "priceTenths": 45,
-      "availabilityStatus": "a",
-      "chanceOfPlaying": null,
-      "basePoints": 0.079,
-      "routes": {
-        "appearance": 0.048,
-        "attacking": 0.018,
-        "cleanSheet": 0.002,
-        "bonus": 0.013,
-        "yellowCards": -0.004,
-        "defensiveContribution": 0.002
-      },
-      "startRate": 0.013,
-      "startEvidence": {
-        "sourceStartRate": 0.269,
-        "finalStartRate": 0.013,
-        "observedAppearances": 5,
-        "recentStarts": 0,
-        "recentMatches": 5,
-        "recentMinutes": 0,
-        "appearanceSource": "currentSeasonLineup",
-        "lineupAdjustment": -0.256,
-        "marketAdjustment": 0.0,
-        "availabilityAdjustment": 0.0
-      },
-      "squadNumber": null,
-      "rated": false,
-      "depthRank": 13,
-      "evidence": {
-        "all": "currentSeasonRoutes",
-        "appearance": "currentSeasonLineup"
-      }
-    },
-    {
       "id": 370,
       "code": 223541,
       "name": "Chiesa",
@@ -21962,47 +21921,6 @@
       "squadNumber": null,
       "rated": false,
       "depthRank": 13,
-      "evidence": {
-        "all": "currentSeasonRoutes",
-        "appearance": "currentSeasonLineup"
-      }
-    },
-    {
-      "id": 374,
-      "code": 158983,
-      "name": "Endo",
-      "position": "MID",
-      "positionId": 3,
-      "club": "LIV",
-      "teamId": 14,
-      "priceTenths": 48,
-      "availabilityStatus": "a",
-      "chanceOfPlaying": 100,
-      "basePoints": 0.029,
-      "routes": {
-        "appearance": 0.017,
-        "attacking": 0.006,
-        "cleanSheet": 0.001,
-        "bonus": 0.005,
-        "yellowCards": -0.001,
-        "defensiveContribution": 0.001
-      },
-      "startRate": 0.004,
-      "startEvidence": {
-        "sourceStartRate": 0.269,
-        "finalStartRate": 0.004,
-        "observedAppearances": 15,
-        "recentStarts": 0,
-        "recentMatches": 15,
-        "recentMinutes": 0,
-        "appearanceSource": "currentSeasonLineup",
-        "lineupAdjustment": -0.265,
-        "marketAdjustment": 0.0,
-        "availabilityAdjustment": 0.0
-      },
-      "squadNumber": null,
-      "rated": false,
-      "depthRank": 14,
       "evidence": {
         "all": "currentSeasonRoutes",
         "appearance": "currentSeasonLineup"
@@ -23907,6 +23825,40 @@
       }
     },
     {
+      "id": 374,
+      "code": 158983,
+      "name": "Endo",
+      "position": "MID",
+      "positionId": 3,
+      "club": "LIV",
+      "teamId": 14,
+      "priceTenths": 48,
+      "availabilityStatus": "i",
+      "chanceOfPlaying": 0,
+      "basePoints": 0,
+      "routes": {},
+      "startRate": 0.0,
+      "startEvidence": {
+        "sourceStartRate": 0.269,
+        "finalStartRate": 0.0,
+        "observedAppearances": 15,
+        "recentStarts": 0,
+        "recentMatches": 15,
+        "recentMinutes": 0,
+        "appearanceSource": "fplAvailability",
+        "lineupAdjustment": -0.265,
+        "marketAdjustment": 0.0,
+        "availabilityAdjustment": -0.004
+      },
+      "squadNumber": null,
+      "rated": false,
+      "depthRank": 14,
+      "evidence": {
+        "all": "currentSeasonRoutes",
+        "appearance": "fplAvailability"
+      }
+    },
+    {
       "id": 376,
       "code": 535928,
       "name": "Bajcetic",
@@ -24751,6 +24703,40 @@
       "squadNumber": null,
       "rated": true,
       "depthRank": 9,
+      "evidence": {
+        "all": "currentSeasonRoutes",
+        "appearance": "fplAvailability"
+      }
+    },
+    {
+      "id": 673,
+      "code": 171422,
+      "name": "Browne",
+      "position": "MID",
+      "positionId": 3,
+      "club": "SUN",
+      "teamId": 20,
+      "priceTenths": 45,
+      "availabilityStatus": "i",
+      "chanceOfPlaying": 0,
+      "basePoints": 0,
+      "routes": {},
+      "startRate": 0.0,
+      "startEvidence": {
+        "sourceStartRate": 0.269,
+        "finalStartRate": 0.0,
+        "observedAppearances": 5,
+        "recentStarts": 0,
+        "recentMatches": 5,
+        "recentMinutes": 0,
+        "appearanceSource": "fplAvailability",
+        "lineupAdjustment": -0.256,
+        "marketAdjustment": -0.0,
+        "availabilityAdjustment": -0.013
+      },
+      "squadNumber": null,
+      "rated": false,
+      "depthRank": 13,
       "evidence": {
         "all": "currentSeasonRoutes",
         "appearance": "fplAvailability"

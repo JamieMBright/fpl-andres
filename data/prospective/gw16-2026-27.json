@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "season": "2026-27",
+  "event": 16,
+  "deadline": "2026-12-19T11:00:00+00:00",
+  "frozenAt": "2026-12-15T22:38:08+00:00",
+  "modelVersion": "8.23",
+  "codeRevision": "c9f8a6877f427f54945c1c7953267b353c21a113",
+  "outcomesObserved": false,
+  "evidenceLevel": "observed",
+  "parameters": {
+    "path": "docs/PARAMETERS.md",
+    "sha256": "sha256:92d46dd4dc113743b53134442d6a64007f777b40bbd8d51fed128600b968050f"
+  },
+  "artifacts": {
+    "apps/web/src/data/projections.json": "sha256:48824d2aa4a87ba39233f0b432d43ea1ff5bc78294bf8adfdb57abbe35d9c7a8",
+    "apps/web/src/data/projections-meta.json": "sha256:1dfcfb173e6df7b810b5a3f49b9fbf7f26b77c9188accec8cb29ee05dd65dfce",
+    "apps/web/src/data/season-inputs.json": "sha256:adac29712d9d54a23167c549b9ecdbe41dd50071a55919b19917bd14204689e9",
+    "apps/web/src/data/opening-squad.json": "sha256:68e8ab33a9179f26f48330744f84e082bed90cce77a921cf8d11d62f2d1000b4",
+    "apps/web/src/data/season-plan.json": "sha256:0e3f776eef1535802e5569f765a0f5d1d599e19024bb027d0b453aba7dade11b"
+  }
+}
