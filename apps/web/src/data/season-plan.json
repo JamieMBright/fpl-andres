@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "modelVersion": "8.23",
-  "generatedAt": "2026-12-17T02:27:25.950881Z",
+  "generatedAt": "2026-12-17T09:09:19.707305Z",
   "season": "2026-27",
   "recordSeason": "2026-27",
   "basis": "opening squad, fixture-adjusted projections, solved in overlapping windows and committed 23 gameweeks deep",
@@ -45,7 +45,7 @@
       "half": "first",
       "gain": 0.0,
       "ceiling": 3.75,
-      "note": "No week in this half rebuilds 5 or more of the fifteen. A rebuild smaller than that is a transfer, and the free transfer makes it without spending the chip."
+      "note": "Re-planning the season around a rebuild here, with the weeks before it freed from having to stay viable afterwards, still scored no more than one transfer a week. Nothing in this projection breaks, so there is nothing for a Wildcard to repair."
     },
     {
       "event": null,
@@ -53,7 +53,7 @@
       "half": "second",
       "gain": 0.0,
       "ceiling": 4.79,
-      "note": "No week in this half rebuilds 5 or more of the fifteen. A rebuild smaller than that is a transfer, and the free transfer makes it without spending the chip."
+      "note": "Re-planning the season around a rebuild here, with the weeks before it freed from having to stay viable afterwards, still scored no more than one transfer a week. Nothing in this projection breaks, so there is nothing for a Wildcard to repair."
     },
     {
       "event": null,
@@ -91,6 +91,20 @@
       "position": "MID",
       "club": "BHA",
       "priceTenths": 63,
+      "squadNumber": null
+    },
+    "101282": {
+      "name": "Crooks",
+      "position": "MID",
+      "club": "HUL",
+      "priceTenths": 43,
+      "squadNumber": null
+    },
+    "146426": {
+      "name": "Ajayi",
+      "position": "DEF",
+      "club": "HUL",
+      "priceTenths": 42,
       "squadNumber": null
     },
     "154561": {
@@ -135,11 +149,25 @@
       "priceTenths": 65,
       "squadNumber": null
     },
+    "204480": {
+      "name": "Rice",
+      "position": "MID",
+      "club": "ARS",
+      "priceTenths": 74,
+      "squadNumber": null
+    },
     "207189": {
       "name": "Berge",
       "position": "MID",
       "club": "FUL",
       "priceTenths": 48,
+      "squadNumber": null
+    },
+    "215379": {
+      "name": "Anderson",
+      "position": "MID",
+      "club": "MCI",
+      "priceTenths": 62,
       "squadNumber": null
     },
     "223094": {
@@ -170,6 +198,13 @@
       "priceTenths": 50,
       "squadNumber": null
     },
+    "243413": {
+      "name": "Slater",
+      "position": "MID",
+      "club": "HUL",
+      "priceTenths": 45,
+      "squadNumber": null
+    },
     "249231": {
       "name": "Lewis-Potter",
       "position": "MID",
@@ -191,6 +226,13 @@
       "priceTenths": 56,
       "squadNumber": null
     },
+    "444102": {
+      "name": "Evanilson",
+      "position": "FWD",
+      "club": "BOU",
+      "priceTenths": 67,
+      "squadNumber": null
+    },
     "463981": {
       "name": "Hill",
       "position": "DEF",
@@ -205,6 +247,20 @@
       "priceTenths": 57,
       "squadNumber": null
     },
+    "472739": {
+      "name": "Rushworth",
+      "position": "GKP",
+      "club": "COV",
+      "priceTenths": 44,
+      "squadNumber": null
+    },
+    "473284": {
+      "name": "Tzolakis",
+      "position": "GKP",
+      "club": "HUL",
+      "priceTenths": 47,
+      "squadNumber": null
+    },
     "480457": {
       "name": "Rudoni",
       "position": "MID",
@@ -217,6 +273,13 @@
       "position": "GKP",
       "club": "TOT",
       "priceTenths": 45,
+      "squadNumber": null
+    },
+    "489639": {
+      "name": "Verbruggen",
+      "position": "GKP",
+      "club": "BHA",
+      "priceTenths": 49,
       "squadNumber": null
     },
     "494595": {
@@ -238,6 +301,20 @@
       "position": "DEF",
       "club": "LEE",
       "priceTenths": 54,
+      "squadNumber": null
+    },
+    "533463": {
+      "name": "O.Dango",
+      "position": "MID",
+      "club": "BRE",
+      "priceTenths": 63,
+      "squadNumber": null
+    },
+    "543968": {
+      "name": "Emersonn",
+      "position": "FWD",
+      "club": "IPS",
+      "priceTenths": 53,
       "squadNumber": null
     },
     "586309": {

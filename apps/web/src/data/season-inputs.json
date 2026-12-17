@@ -1,6 +1,6 @@
 {
   "schemaVersion": 7,
-  "generatedAt": "2026-12-17T02:27:23.686862Z",
+  "generatedAt": "2026-12-17T09:09:17.239219Z",
   "recordSeason": "2026-27",
   "events": [
     16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34,
@@ -181,7 +181,7 @@
       }
     ],
     "sourceReference": "FPL rules page, Transfers section",
-    "dataAvailableAt": "2026-12-17T02:27:23.686862Z",
+    "dataAvailableAt": "2026-12-17T09:09:17.239219Z",
     "playableStartRate": 0.35,
     "transferMarginPoints": 0.5
   },
@@ -18168,8 +18168,8 @@
       "club": "SUN",
       "teamId": 20,
       "priceTenths": 47,
-      "availabilityStatus": "a",
-      "chanceOfPlaying": null,
+      "availabilityStatus": "d",
+      "chanceOfPlaying": 75,
       "basePoints": 1.208,
       "routes": {
         "appearance": 1.003,
@@ -18559,45 +18559,6 @@
       "squadNumber": null,
       "rated": true,
       "depthRank": 15,
-      "evidence": {
-        "all": "currentSeasonRoutes",
-        "appearance": "currentSeasonLineup"
-      }
-    },
-    {
-      "id": 549,
-      "code": 549912,
-      "name": "Talbi",
-      "position": "MID",
-      "positionId": 3,
-      "club": "SUN",
-      "teamId": 20,
-      "priceTenths": 52,
-      "availabilityStatus": "d",
-      "chanceOfPlaying": 75,
-      "basePoints": 1.134,
-      "routes": {
-        "appearance": 0.931,
-        "attacking": 0.004,
-        "cleanSheet": 0.198,
-        "bonus": 0.001
-      },
-      "startRate": 0.397,
-      "startEvidence": {
-        "sourceStartRate": 0.223,
-        "finalStartRate": 0.397,
-        "observedAppearances": 15,
-        "recentStarts": 6,
-        "recentMatches": 15,
-        "recentMinutes": 501,
-        "appearanceSource": "currentSeasonLineup",
-        "lineupAdjustment": 0.174,
-        "marketAdjustment": 0.0,
-        "availabilityAdjustment": 0.0
-      },
-      "squadNumber": null,
-      "rated": true,
-      "depthRank": 4,
       "evidence": {
         "all": "currentSeasonRoutes",
         "appearance": "currentSeasonLineup"
@@ -24664,6 +24625,40 @@
       }
     },
     {
+      "id": 549,
+      "code": 549912,
+      "name": "Talbi",
+      "position": "MID",
+      "positionId": 3,
+      "club": "SUN",
+      "teamId": 20,
+      "priceTenths": 52,
+      "availabilityStatus": "i",
+      "chanceOfPlaying": 0,
+      "basePoints": 0,
+      "routes": {},
+      "startRate": 0.0,
+      "startEvidence": {
+        "sourceStartRate": 0.223,
+        "finalStartRate": 0.0,
+        "observedAppearances": 15,
+        "recentStarts": 6,
+        "recentMatches": 15,
+        "recentMinutes": 501,
+        "appearanceSource": "fplAvailability",
+        "lineupAdjustment": 0.174,
+        "marketAdjustment": 0.0,
+        "availabilityAdjustment": -0.397
+      },
+      "squadNumber": null,
+      "rated": true,
+      "depthRank": 4,
+      "evidence": {
+        "all": "currentSeasonRoutes",
+        "appearance": "fplAvailability"
+      }
+    },
+    {
       "id": 673,
       "code": 171422,
       "name": "Browne",
@@ -25215,7 +25210,7 @@
       "teamId": 20,
       "priceTenths": 53,
       "availabilityStatus": "d",
-      "chanceOfPlaying": 75,
+      "chanceOfPlaying": 50,
       "basePoints": 2.782,
       "routes": { "appearance": 1.194, "attacking": 1.19, "bonus": 0.398 },
       "startRate": 0.397,
