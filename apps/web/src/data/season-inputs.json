@@ -1,6 +1,6 @@
 {
   "schemaVersion": 7,
-  "generatedAt": "2026-12-18T09:03:36.069495Z",
+  "generatedAt": "2026-12-18T13:11:00.872659Z",
   "recordSeason": "2026-27",
   "events": [
     16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34,
@@ -181,7 +181,7 @@
       }
     ],
     "sourceReference": "FPL rules page, Transfers section",
-    "dataAvailableAt": "2026-12-18T09:03:36.069495Z",
+    "dataAvailableAt": "2026-12-18T13:11:00.872659Z",
     "playableStartRate": 0.35,
     "transferMarginPoints": 0.5
   },
@@ -8974,7 +8974,7 @@
       "teamId": 16,
       "priceTenths": 48,
       "availabilityStatus": "d",
-      "chanceOfPlaying": 25,
+      "chanceOfPlaying": 50,
       "basePoints": 0.659,
       "routes": {
         "appearance": 1.25,
@@ -14404,6 +14404,48 @@
       }
     },
     {
+      "id": 542,
+      "code": 484420,
+      "name": "E.Le F\u00e9e",
+      "position": "MID",
+      "positionId": 3,
+      "club": "SUN",
+      "teamId": 20,
+      "priceTenths": 56,
+      "availabilityStatus": "d",
+      "chanceOfPlaying": 50,
+      "basePoints": 3.278,
+      "routes": {
+        "appearance": 1.574,
+        "attacking": 1.18,
+        "cleanSheet": 0.262,
+        "bonus": 0.328,
+        "yellowCards": -0.066,
+        "penaltiesMissed": -0.131,
+        "defensiveContribution": 0.131
+      },
+      "startRate": 0.787,
+      "startEvidence": {
+        "sourceStartRate": 0.0,
+        "finalStartRate": 0.787,
+        "observedAppearances": 15,
+        "recentStarts": 12,
+        "recentMatches": 15,
+        "recentMinutes": 1021,
+        "appearanceSource": "currentSeasonLineup",
+        "lineupAdjustment": 0.787,
+        "marketAdjustment": 0.0,
+        "availabilityAdjustment": 0.0
+      },
+      "squadNumber": null,
+      "rated": true,
+      "depthRank": 1,
+      "evidence": {
+        "all": "currentSeasonRoutes",
+        "appearance": "currentSeasonLineup"
+      }
+    },
+    {
       "id": 214,
       "code": 209400,
       "name": "Kamada",
@@ -19314,40 +19356,6 @@
       }
     },
     {
-      "id": 406,
-      "code": 91651,
-      "name": "Kova\u010di\u0107",
-      "position": "MID",
-      "positionId": 3,
-      "club": "MCI",
-      "teamId": 15,
-      "priceTenths": 53,
-      "availabilityStatus": "d",
-      "chanceOfPlaying": 75,
-      "basePoints": 0.665,
-      "routes": { "appearance": 0.399, "attacking": 0.199, "bonus": 0.067 },
-      "startRate": 0.131,
-      "startEvidence": {
-        "sourceStartRate": 0.0,
-        "finalStartRate": 0.131,
-        "observedAppearances": 15,
-        "recentStarts": 2,
-        "recentMatches": 15,
-        "recentMinutes": 173,
-        "appearanceSource": "currentSeasonLineup",
-        "lineupAdjustment": 0.131,
-        "marketAdjustment": 0.0,
-        "availabilityAdjustment": 0.0
-      },
-      "squadNumber": null,
-      "rated": true,
-      "depthRank": 12,
-      "evidence": {
-        "all": "currentSeasonRoutes",
-        "appearance": "currentSeasonLineup"
-      }
-    },
-    {
       "id": 568,
       "code": 543158,
       "name": "Barco",
@@ -23876,6 +23884,40 @@
       }
     },
     {
+      "id": 406,
+      "code": 91651,
+      "name": "Kova\u010di\u0107",
+      "position": "MID",
+      "positionId": 3,
+      "club": "MCI",
+      "teamId": 15,
+      "priceTenths": 53,
+      "availabilityStatus": "i",
+      "chanceOfPlaying": 0,
+      "basePoints": 0,
+      "routes": {},
+      "startRate": 0.0,
+      "startEvidence": {
+        "sourceStartRate": 0.0,
+        "finalStartRate": 0.0,
+        "observedAppearances": 15,
+        "recentStarts": 2,
+        "recentMatches": 15,
+        "recentMinutes": 173,
+        "appearanceSource": "fplAvailability",
+        "lineupAdjustment": 0.131,
+        "marketAdjustment": 0.0,
+        "availabilityAdjustment": -0.131
+      },
+      "squadNumber": null,
+      "rated": true,
+      "depthRank": 12,
+      "evidence": {
+        "all": "currentSeasonRoutes",
+        "appearance": "fplAvailability"
+      }
+    },
+    {
       "id": 407,
       "code": 575204,
       "name": "Echeverri",
@@ -24448,40 +24490,6 @@
       "squadNumber": null,
       "rated": false,
       "depthRank": 11,
-      "evidence": {
-        "all": "currentSeasonRoutes",
-        "appearance": "fplAvailability"
-      }
-    },
-    {
-      "id": 542,
-      "code": 484420,
-      "name": "E.Le F\u00e9e",
-      "position": "MID",
-      "positionId": 3,
-      "club": "SUN",
-      "teamId": 20,
-      "priceTenths": 56,
-      "availabilityStatus": "i",
-      "chanceOfPlaying": 0,
-      "basePoints": 0,
-      "routes": {},
-      "startRate": 0.0,
-      "startEvidence": {
-        "sourceStartRate": 0.0,
-        "finalStartRate": 0.0,
-        "observedAppearances": 15,
-        "recentStarts": 12,
-        "recentMatches": 15,
-        "recentMinutes": 1021,
-        "appearanceSource": "fplAvailability",
-        "lineupAdjustment": 0.787,
-        "marketAdjustment": 0.0,
-        "availabilityAdjustment": -0.787
-      },
-      "squadNumber": null,
-      "rated": true,
-      "depthRank": 1,
       "evidence": {
         "all": "currentSeasonRoutes",
         "appearance": "fplAvailability"
