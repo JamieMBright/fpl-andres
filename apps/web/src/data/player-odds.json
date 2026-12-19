@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "season": "2026-27",
-  "fetchedAt": "2026-12-19T18:24:56.352734+00:00",
+  "fetchedAt": "2026-12-19T23:02:22.284796+00:00",
   "source": "the-odds-api",
   "markets": [
     "player_goal_scorer_anytime",
@@ -28,18 +28,18 @@
     "spentThisRun": 0
   },
   "coverage": {
-    "fixturesListed": 16,
+    "fixturesListed": 15,
     "fixturesVisitedThisRun": 1,
     "fixturesWithQuotes": 0
   },
   "nameMappingGaps": [],
   "fixtures": [
     {
-      "event_id": "6a21bda9a4928a268d1cf1c325cc4c2e",
-      "home_team": "Liverpool",
-      "away_team": "Tottenham Hotspur",
-      "home_short": "LIV",
-      "away_short": "TOT",
+      "event_id": "e659a79df5633ddadf312a6330fbc67b",
+      "home_team": "Brighton and Hove Albion",
+      "away_team": "Ipswich Town",
+      "home_short": "BHA",
+      "away_short": "IPS",
       "status": "parse-error",
       "books": 0,
       "outcomes": null,
@@ -58,35 +58,8 @@
       "player_rows_matched": 0,
       "unmatched_names": [],
       "error": "HTTPStatusError",
-      "kickoff": "2026-12-19T17:30:00+00:00",
-      "visited_at": "2026-12-19T18:24:56.352734+00:00"
-    },
-    {
-      "event_id": "e659a79df5633ddadf312a6330fbc67b",
-      "home_team": "Brighton and Hove Albion",
-      "away_team": "Ipswich Town",
-      "home_short": "BHA",
-      "away_short": "IPS",
-      "status": "no-bookmaker",
-      "books": 0,
-      "outcomes": 0,
-      "offered_markets": [],
-      "missing_markets": [
-        "player_assists",
-        "player_first_goal_scorer",
-        "player_goal_scorer_anytime",
-        "player_last_goal_scorer",
-        "player_shots",
-        "player_shots_on_target",
-        "player_to_receive_card",
-        "player_to_receive_red_card"
-      ],
-      "player_rows_parsed": 0,
-      "player_rows_matched": 0,
-      "unmatched_names": [],
-      "error": null,
       "kickoff": "2026-12-20T14:00:00+00:00",
-      "visited_at": "2026-12-11T01:39:13.276888+00:00"
+      "visited_at": "2026-12-19T23:02:22.284796+00:00"
     },
     {
       "event_id": "d77966ec6ba0c8de6c15541c939b1485",
