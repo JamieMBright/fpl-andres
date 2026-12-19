@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "season": "2026-27",
-  "fetchedAt": "2026-12-19T14:56:17.269518+00:00",
+  "fetchedAt": "2026-12-19T18:24:56.352734+00:00",
   "source": "the-odds-api",
   "markets": [
     "player_goal_scorer_anytime",
@@ -28,18 +28,18 @@
     "spentThisRun": 0
   },
   "coverage": {
-    "fixturesListed": 19,
+    "fixturesListed": 16,
     "fixturesVisitedThisRun": 1,
     "fixturesWithQuotes": 0
   },
   "nameMappingGaps": [],
   "fixtures": [
     {
-      "event_id": "f5e520d67f4c776f3b24ba967e835d4c",
-      "home_team": "Bournemouth",
-      "away_team": "Coventry City",
-      "home_short": "BOU",
-      "away_short": "COV",
+      "event_id": "6a21bda9a4928a268d1cf1c325cc4c2e",
+      "home_team": "Liverpool",
+      "away_team": "Tottenham Hotspur",
+      "home_short": "LIV",
+      "away_short": "TOT",
       "status": "parse-error",
       "books": 0,
       "outcomes": null,
@@ -58,89 +58,8 @@
       "player_rows_matched": 0,
       "unmatched_names": [],
       "error": "HTTPStatusError",
-      "kickoff": "2026-12-19T15:00:00+00:00",
-      "visited_at": "2026-12-19T14:56:17.269518+00:00"
-    },
-    {
-      "event_id": "66284619d2539becc21eabc92bcfdc67",
-      "home_team": "Leeds United",
-      "away_team": "Fulham",
-      "home_short": "LEE",
-      "away_short": "FUL",
-      "status": "no-bookmaker",
-      "books": 0,
-      "outcomes": 0,
-      "offered_markets": [],
-      "missing_markets": [
-        "player_assists",
-        "player_first_goal_scorer",
-        "player_goal_scorer_anytime",
-        "player_last_goal_scorer",
-        "player_shots",
-        "player_shots_on_target",
-        "player_to_receive_card",
-        "player_to_receive_red_card"
-      ],
-      "player_rows_parsed": 0,
-      "player_rows_matched": 0,
-      "unmatched_names": [],
-      "error": null,
-      "kickoff": "2026-12-19T15:00:00+00:00",
-      "visited_at": "2026-12-11T01:39:13.276888+00:00"
-    },
-    {
-      "event_id": "071f9e0e91b0a046d4ea64ceb0634310",
-      "home_team": "Manchester City",
-      "away_team": "Hull City",
-      "home_short": "MCI",
-      "away_short": "HUL",
-      "status": "no-bookmaker",
-      "books": 0,
-      "outcomes": 0,
-      "offered_markets": [],
-      "missing_markets": [
-        "player_assists",
-        "player_first_goal_scorer",
-        "player_goal_scorer_anytime",
-        "player_last_goal_scorer",
-        "player_shots",
-        "player_shots_on_target",
-        "player_to_receive_card",
-        "player_to_receive_red_card"
-      ],
-      "player_rows_parsed": 0,
-      "player_rows_matched": 0,
-      "unmatched_names": [],
-      "error": null,
-      "kickoff": "2026-12-19T15:00:00+00:00",
-      "visited_at": "2026-12-11T01:39:13.276888+00:00"
-    },
-    {
-      "event_id": "6a21bda9a4928a268d1cf1c325cc4c2e",
-      "home_team": "Liverpool",
-      "away_team": "Tottenham Hotspur",
-      "home_short": "LIV",
-      "away_short": "TOT",
-      "status": "no-bookmaker",
-      "books": 0,
-      "outcomes": 0,
-      "offered_markets": [],
-      "missing_markets": [
-        "player_assists",
-        "player_first_goal_scorer",
-        "player_goal_scorer_anytime",
-        "player_last_goal_scorer",
-        "player_shots",
-        "player_shots_on_target",
-        "player_to_receive_card",
-        "player_to_receive_red_card"
-      ],
-      "player_rows_parsed": 0,
-      "player_rows_matched": 0,
-      "unmatched_names": [],
-      "error": null,
       "kickoff": "2026-12-19T17:30:00+00:00",
-      "visited_at": "2026-12-11T01:39:13.276888+00:00"
+      "visited_at": "2026-12-19T18:24:56.352734+00:00"
     },
     {
       "event_id": "e659a79df5633ddadf312a6330fbc67b",
