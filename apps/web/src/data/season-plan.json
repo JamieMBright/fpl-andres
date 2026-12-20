@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "modelVersion": "8.23",
-  "generatedAt": "2026-12-20T12:53:23.624994Z",
+  "generatedAt": "2026-12-20T14:39:32.351770Z",
   "season": "2026-27",
   "recordSeason": "2026-27",
   "basis": "opening squad, fixture-adjusted projections, solved in overlapping windows and committed 22 gameweeks deep",
@@ -12,7 +12,7 @@
   "firstEvent": 17,
   "lastEvent": 38,
   "windowsSolved": 6,
-  "poolSize": 89,
+  "poolSize": 88,
   "netExpectedPoints": 1570.63,
   "chips": [
     {
@@ -52,8 +52,8 @@
       "chip": "Wildcard",
       "half": "second",
       "gain": 0.0,
-      "ceiling": 5.53,
-      "note": "Re-planning the season around a rebuild here, with the weeks before it freed from having to stay viable afterwards, still scored no more than one transfer a week. Nothing in this projection breaks, so there is nothing for a Wildcard to repair."
+      "ceiling": 5.61,
+      "note": "No week in this half rebuilds 5 or more of the fifteen. A rebuild smaller than that is a transfer, and the free transfer makes it without spending the chip."
     },
     {
       "event": 30,
@@ -176,13 +176,6 @@
       "priceTenths": 50,
       "squadNumber": null
     },
-    "243413": {
-      "name": "Slater",
-      "position": "MID",
-      "club": "HUL",
-      "priceTenths": 45,
-      "squadNumber": null
-    },
     "249231": {
       "name": "Lewis-Potter",
       "position": "MID",
@@ -204,13 +197,6 @@
       "priceTenths": 56,
       "squadNumber": null
     },
-    "457569": {
-      "name": "Petrovi\u0107",
-      "position": "GKP",
-      "club": "BOU",
-      "priceTenths": 45,
-      "squadNumber": null
-    },
     "463981": {
       "name": "Hill",
       "position": "DEF",
@@ -223,13 +209,6 @@
       "position": "DEF",
       "club": "BHA",
       "priceTenths": 58,
-      "squadNumber": null
-    },
-    "472739": {
-      "name": "Rushworth",
-      "position": "GKP",
-      "club": "COV",
-      "priceTenths": 44,
       "squadNumber": null
     },
     "485055": {
