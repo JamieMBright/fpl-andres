@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "season": "2026-27",
-  "fetchedAt": "2026-12-20T04:56:46.698150+00:00",
+  "fetchedAt": "2026-12-20T12:07:53.802961+00:00",
   "source": "the-odds-api",
   "markets": [
     "player_goal_scorer_anytime",
@@ -28,7 +28,7 @@
     "spentThisRun": 0
   },
   "coverage": {
-    "fixturesListed": 15,
+    "fixturesListed": 16,
     "fixturesVisitedThisRun": 1,
     "fixturesWithQuotes": 0
   },
@@ -59,7 +59,7 @@
       "unmatched_names": [],
       "error": "HTTPStatusError",
       "kickoff": "2026-12-20T14:00:00+00:00",
-      "visited_at": "2026-12-20T04:56:46.698150+00:00"
+      "visited_at": "2026-12-20T12:07:53.802961+00:00"
     },
     {
       "event_id": "d77966ec6ba0c8de6c15541c939b1485",
@@ -437,6 +437,33 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-27T19:00:00+00:00",
+      "visited_at": null
+    },
+    {
+      "event_id": "ffc65ae8ead9100f9beb4b2f1733b70f",
+      "home_team": "Sunderland",
+      "away_team": "Hull City",
+      "home_short": "SUN",
+      "away_short": "HUL",
+      "status": "unvisited",
+      "books": 0,
+      "outcomes": 0,
+      "offered_markets": [],
+      "missing_markets": [
+        "player_goal_scorer_anytime",
+        "player_first_goal_scorer",
+        "player_last_goal_scorer",
+        "player_assists",
+        "player_to_receive_card",
+        "player_to_receive_red_card",
+        "player_shots",
+        "player_shots_on_target"
+      ],
+      "player_rows_parsed": 0,
+      "player_rows_matched": 0,
+      "unmatched_names": [],
+      "error": null,
+      "kickoff": "2027-01-02T15:00:00+00:00",
       "visited_at": null
     }
   ],
