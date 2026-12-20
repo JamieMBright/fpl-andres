@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "modelVersion": "8.23",
-  "generatedAt": "2026-12-19T23:08:46.826965Z",
+  "generatedAt": "2026-12-20T04:55:19.882011Z",
   "season": "2026-27",
   "recordSeason": "2026-27",
   "basis": "opening squad, fixture-adjusted projections, solved in overlapping windows and committed 22 gameweeks deep",
@@ -53,7 +53,7 @@
       "half": "second",
       "gain": 0.0,
       "ceiling": 5.53,
-      "note": "No week in this half rebuilds 5 or more of the fifteen. A rebuild smaller than that is a transfer, and the free transfer makes it without spending the chip."
+      "note": "Re-planning the season around a rebuild here, with the weeks before it freed from having to stay viable afterwards, still scored no more than one transfer a week. Nothing in this projection breaks, so there is nothing for a Wildcard to repair."
     },
     {
       "event": 30,
@@ -152,7 +152,7 @@
       "name": "Haaland",
       "position": "FWD",
       "club": "MCI",
-      "priceTenths": 158,
+      "priceTenths": 159,
       "squadNumber": null
     },
     "226182": {
@@ -176,11 +176,18 @@
       "priceTenths": 50,
       "squadNumber": null
     },
+    "243413": {
+      "name": "Slater",
+      "position": "MID",
+      "club": "HUL",
+      "priceTenths": 45,
+      "squadNumber": null
+    },
     "249231": {
       "name": "Lewis-Potter",
       "position": "MID",
       "club": "BRE",
-      "priceTenths": 56,
+      "priceTenths": 57,
       "squadNumber": null
     },
     "432720": {
@@ -197,6 +204,13 @@
       "priceTenths": 56,
       "squadNumber": null
     },
+    "457569": {
+      "name": "Petrovi\u0107",
+      "position": "GKP",
+      "club": "BOU",
+      "priceTenths": 45,
+      "squadNumber": null
+    },
     "463981": {
       "name": "Hill",
       "position": "DEF",
@@ -208,7 +222,14 @@
       "name": "De Cuyper",
       "position": "DEF",
       "club": "BHA",
-      "priceTenths": 57,
+      "priceTenths": 58,
+      "squadNumber": null
+    },
+    "472739": {
+      "name": "Rushworth",
+      "position": "GKP",
+      "club": "COV",
+      "priceTenths": 44,
       "squadNumber": null
     },
     "485055": {
@@ -746,7 +767,7 @@
       "transferCostPoints": 0,
       "projectedPoints": 71.07,
       "netExpectedPoints": 71.07,
-      "bankAfterTenths": 82
+      "bankAfterTenths": 83
     },
     {
       "event": 23,
@@ -1726,7 +1747,7 @@
       "transferCostPoints": 0,
       "projectedPoints": 73.51,
       "netExpectedPoints": 73.51,
-      "bankAfterTenths": 3
+      "bankAfterTenths": 4
     },
     {
       "event": 35,
