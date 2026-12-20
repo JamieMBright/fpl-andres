@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "season": "2026-27",
-  "fetchedAt": "2026-12-20T15:10:50.111938+00:00",
+  "fetchedAt": "2026-12-20T17:19:29.321408+00:00",
   "source": "the-odds-api",
   "markets": [
     "player_goal_scorer_anytime",
@@ -28,18 +28,18 @@
     "spentThisRun": 0
   },
   "coverage": {
-    "fixturesListed": 16,
+    "fixturesListed": 13,
     "fixturesVisitedThisRun": 1,
     "fixturesWithQuotes": 0
   },
   "nameMappingGaps": [],
   "fixtures": [
     {
-      "event_id": "e659a79df5633ddadf312a6330fbc67b",
-      "home_team": "Brighton and Hove Albion",
-      "away_team": "Ipswich Town",
-      "home_short": "BHA",
-      "away_short": "IPS",
+      "event_id": "62a071dd8ec7c330800083b0cec9f74c",
+      "home_team": "Arsenal",
+      "away_team": "Manchester United",
+      "home_short": "ARS",
+      "away_short": "MUN",
       "status": "parse-error",
       "books": 0,
       "outcomes": null,
@@ -58,89 +58,8 @@
       "player_rows_matched": 0,
       "unmatched_names": [],
       "error": "HTTPStatusError",
-      "kickoff": "2026-12-20T14:00:00+00:00",
-      "visited_at": "2026-12-20T15:10:50.111938+00:00"
-    },
-    {
-      "event_id": "d77966ec6ba0c8de6c15541c939b1485",
-      "home_team": "Sunderland",
-      "away_team": "Crystal Palace",
-      "home_short": "SUN",
-      "away_short": "CRY",
-      "status": "no-bookmaker",
-      "books": 0,
-      "outcomes": 0,
-      "offered_markets": [],
-      "missing_markets": [
-        "player_assists",
-        "player_first_goal_scorer",
-        "player_goal_scorer_anytime",
-        "player_last_goal_scorer",
-        "player_shots",
-        "player_shots_on_target",
-        "player_to_receive_card",
-        "player_to_receive_red_card"
-      ],
-      "player_rows_parsed": 0,
-      "player_rows_matched": 0,
-      "unmatched_names": [],
-      "error": null,
-      "kickoff": "2026-12-20T14:00:00+00:00",
-      "visited_at": "2026-12-11T01:39:13.276888+00:00"
-    },
-    {
-      "event_id": "4f187b95a94aa710c1110225c05a7313",
-      "home_team": "Nottingham Forest",
-      "away_team": "Everton",
-      "home_short": "NFO",
-      "away_short": "EVE",
-      "status": "no-bookmaker",
-      "books": 0,
-      "outcomes": 0,
-      "offered_markets": [],
-      "missing_markets": [
-        "player_assists",
-        "player_first_goal_scorer",
-        "player_goal_scorer_anytime",
-        "player_last_goal_scorer",
-        "player_shots",
-        "player_shots_on_target",
-        "player_to_receive_card",
-        "player_to_receive_red_card"
-      ],
-      "player_rows_parsed": 0,
-      "player_rows_matched": 0,
-      "unmatched_names": [],
-      "error": null,
-      "kickoff": "2026-12-20T14:00:00+00:00",
-      "visited_at": "2026-12-11T01:39:13.276888+00:00"
-    },
-    {
-      "event_id": "62a071dd8ec7c330800083b0cec9f74c",
-      "home_team": "Arsenal",
-      "away_team": "Manchester United",
-      "home_short": "ARS",
-      "away_short": "MUN",
-      "status": "no-bookmaker",
-      "books": 0,
-      "outcomes": 0,
-      "offered_markets": [],
-      "missing_markets": [
-        "player_assists",
-        "player_first_goal_scorer",
-        "player_goal_scorer_anytime",
-        "player_last_goal_scorer",
-        "player_shots",
-        "player_shots_on_target",
-        "player_to_receive_card",
-        "player_to_receive_red_card"
-      ],
-      "player_rows_parsed": 0,
-      "player_rows_matched": 0,
-      "unmatched_names": [],
-      "error": null,
       "kickoff": "2026-12-20T16:30:00+00:00",
-      "visited_at": "2026-12-11T01:39:13.276888+00:00"
+      "visited_at": "2026-12-20T17:19:29.321408+00:00"
     },
     {
       "event_id": "99bda48fd8bed04e7157ac15a1b50a9a",
