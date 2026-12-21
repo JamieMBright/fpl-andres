@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "modelVersion": "8.23",
-  "generatedAt": "2026-12-20T21:40:14.124385Z",
+  "generatedAt": "2026-12-21T01:15:11.316408Z",
   "season": "2026-27",
   "recordSeason": "2026-27",
   "basis": "opening squad, fixture-adjusted projections, solved in overlapping windows and committed 22 gameweeks deep",
@@ -53,7 +53,7 @@
       "half": "second",
       "gain": 0.0,
       "ceiling": 5.61,
-      "note": "No week in this half rebuilds 5 or more of the fifteen. A rebuild smaller than that is a transfer, and the free transfer makes it without spending the chip."
+      "note": "Re-planning the season around a rebuild here, with the weeks before it freed from having to stay viable afterwards, still scored no more than one transfer a week. Nothing in this projection breaks, so there is nothing for a Wildcard to repair."
     },
     {
       "event": 30,
@@ -110,14 +110,14 @@
       "name": "Calvert-Lewin",
       "position": "FWD",
       "club": "LEE",
-      "priceTenths": 64,
+      "priceTenths": 65,
       "squadNumber": null
     },
     "184029": {
       "name": "\u00d8degaard",
       "position": "MID",
       "club": "ARS",
-      "priceTenths": 67,
+      "priceTenths": 68,
       "squadNumber": null
     },
     "200720": {
@@ -146,6 +146,13 @@
       "position": "FWD",
       "club": "ARS",
       "priceTenths": 74,
+      "squadNumber": null
+    },
+    "222531": {
+      "name": "Gibbs-White",
+      "position": "MID",
+      "club": "NFO",
+      "priceTenths": 80,
       "squadNumber": null
     },
     "223094": {
@@ -211,6 +218,13 @@
       "priceTenths": 58,
       "squadNumber": null
     },
+    "473284": {
+      "name": "Tzolakis",
+      "position": "GKP",
+      "club": "HUL",
+      "priceTenths": 47,
+      "squadNumber": null
+    },
     "485055": {
       "name": "Kinsky",
       "position": "GKP",
@@ -223,6 +237,13 @@
       "position": "MID",
       "club": "LIV",
       "priceTenths": 81,
+      "squadNumber": null
+    },
+    "498016": {
+      "name": "Roefs",
+      "position": "GKP",
+      "club": "SUN",
+      "priceTenths": 48,
       "squadNumber": null
     },
     "517052": {
@@ -746,7 +767,7 @@
       "transferCostPoints": 0,
       "projectedPoints": 71.07,
       "netExpectedPoints": 71.07,
-      "bankAfterTenths": 83
+      "bankAfterTenths": 82
     },
     {
       "event": 23,
@@ -1642,7 +1663,7 @@
       "transferCostPoints": 0,
       "projectedPoints": 71.3,
       "netExpectedPoints": 71.3,
-      "bankAfterTenths": 7
+      "bankAfterTenths": 8
     },
     {
       "event": 34,
