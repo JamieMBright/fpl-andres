@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "season": "2026-27",
-  "fetchedAt": "2026-12-21T19:50:58.607564+00:00",
+  "fetchedAt": "2026-12-22T02:09:44.377728+00:00",
   "source": "the-odds-api",
   "markets": [
     "player_goal_scorer_anytime",
@@ -28,18 +28,18 @@
     "spentThisRun": 0
   },
   "coverage": {
-    "fixturesListed": 22,
+    "fixturesListed": 21,
     "fixturesVisitedThisRun": 1,
     "fixturesWithQuotes": 0
   },
   "nameMappingGaps": [],
   "fixtures": [
     {
-      "event_id": "99bda48fd8bed04e7157ac15a1b50a9a",
-      "home_team": "Chelsea",
-      "away_team": "Aston Villa",
-      "home_short": "CHE",
-      "away_short": "AVL",
+      "event_id": "9b2b8f1670af8c1e03edf1e9f5e2e2f7",
+      "home_team": "Aston Villa",
+      "away_team": "Leeds United",
+      "home_short": "AVL",
+      "away_short": "LEE",
       "status": "parse-error",
       "books": 0,
       "outcomes": null,
@@ -58,35 +58,8 @@
       "player_rows_matched": 0,
       "unmatched_names": [],
       "error": "HTTPStatusError",
-      "kickoff": "2026-12-21T20:00:00+00:00",
-      "visited_at": "2026-12-21T19:50:58.607564+00:00"
-    },
-    {
-      "event_id": "9b2b8f1670af8c1e03edf1e9f5e2e2f7",
-      "home_team": "Aston Villa",
-      "away_team": "Leeds United",
-      "home_short": "AVL",
-      "away_short": "LEE",
-      "status": "unvisited",
-      "books": 0,
-      "outcomes": 0,
-      "offered_markets": [],
-      "missing_markets": [
-        "player_goal_scorer_anytime",
-        "player_first_goal_scorer",
-        "player_last_goal_scorer",
-        "player_assists",
-        "player_to_receive_card",
-        "player_to_receive_red_card",
-        "player_shots",
-        "player_shots_on_target"
-      ],
-      "player_rows_parsed": 0,
-      "player_rows_matched": 0,
-      "unmatched_names": [],
-      "error": null,
       "kickoff": "2026-12-26T12:30:00+00:00",
-      "visited_at": null
+      "visited_at": "2026-12-22T02:09:44.377728+00:00"
     },
     {
       "event_id": "0b8ecdf8f5e3a8d2aed9fb8c890c0f25",
