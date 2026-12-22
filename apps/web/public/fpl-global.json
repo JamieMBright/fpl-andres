@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T16:38:07.728022Z",
+  "generatedAt": "2026-12-22T17:33:22.358447Z",
   "bootstrap": {
     "elements": [
       {
@@ -2771,7 +2771,7 @@
         "minutes": 1007,
         "total_points": 57,
         "bonus": 6,
-        "selected_by_percent": "6.6",
+        "selected_by_percent": "6.5",
         "expected_goals": "3.82",
         "expected_assists": "0.78",
         "expected_goal_involvements": "4.60",
@@ -3655,7 +3655,7 @@
         "minutes": 1344,
         "total_points": 89,
         "bonus": 5,
-        "selected_by_percent": "5.6",
+        "selected_by_percent": "5.7",
         "expected_goals": "3.36",
         "expected_assists": "2.45",
         "expected_goal_involvements": "5.81",
@@ -4825,7 +4825,7 @@
         "minutes": 549,
         "total_points": 48,
         "bonus": 9,
-        "selected_by_percent": "23.9",
+        "selected_by_percent": "24.0",
         "expected_goals": "3.08",
         "expected_assists": "0.31",
         "expected_goal_involvements": "3.39",
@@ -6723,7 +6723,7 @@
         "minutes": 489,
         "total_points": 38,
         "bonus": 7,
-        "selected_by_percent": "3.4",
+        "selected_by_percent": "3.3",
         "expected_goals": "4.92",
         "expected_assists": "0.06",
         "expected_goal_involvements": "4.98",
@@ -14601,7 +14601,7 @@
         "minutes": 875,
         "total_points": 47,
         "bonus": 3,
-        "selected_by_percent": "0.4",
+        "selected_by_percent": "0.3",
         "expected_goals": "2.80",
         "expected_assists": "0.48",
         "expected_goal_involvements": "3.28",
@@ -18099,22 +18099,22 @@
       {
         "id": 24,
         "finished": false,
-        "deadline_time": "2027-02-06T13:30:00Z"
+        "deadline_time": "2027-02-05T18:30:00Z"
       },
       {
         "id": 25,
         "finished": false,
-        "deadline_time": "2027-02-10T18:30:00Z"
+        "deadline_time": "2027-02-09T18:00:00Z"
       },
       {
         "id": 26,
         "finished": false,
-        "deadline_time": "2027-02-20T13:30:00Z"
+        "deadline_time": "2027-02-20T11:00:00Z"
       },
       {
         "id": 27,
         "finished": false,
-        "deadline_time": "2027-02-27T13:30:00Z"
+        "deadline_time": "2027-02-26T18:30:00Z"
       },
       {
         "id": 28,
@@ -19326,8 +19326,13 @@
     },
     {
       "event": 24,
-      "team_h": 1,
-      "team_a": 14
+      "team_h": 13,
+      "team_a": 3
+    },
+    {
+      "event": 24,
+      "team_h": 12,
+      "team_a": 19
     },
     {
       "event": 24,
@@ -19341,6 +19346,21 @@
     },
     {
       "event": 24,
+      "team_h": 18,
+      "team_a": 4
+    },
+    {
+      "event": 24,
+      "team_h": 20,
+      "team_a": 2
+    },
+    {
+      "event": 24,
+      "team_h": 16,
+      "team_a": 6
+    },
+    {
+      "event": 24,
       "team_h": 9,
       "team_a": 17
     },
@@ -19351,28 +19371,8 @@
     },
     {
       "event": 24,
-      "team_h": 12,
-      "team_a": 19
-    },
-    {
-      "event": 24,
-      "team_h": 13,
-      "team_a": 3
-    },
-    {
-      "event": 24,
-      "team_h": 16,
-      "team_a": 6
-    },
-    {
-      "event": 24,
-      "team_h": 18,
-      "team_a": 4
-    },
-    {
-      "event": 24,
-      "team_h": 20,
-      "team_a": 2
+      "team_h": 1,
+      "team_a": 14
     },
     {
       "event": 25,
@@ -19381,13 +19381,23 @@
     },
     {
       "event": 25,
-      "team_h": 7,
-      "team_a": 14
+      "team_h": 8,
+      "team_a": 4
     },
     {
       "event": 25,
-      "team_h": 8,
-      "team_a": 4
+      "team_h": 11,
+      "team_a": 20
+    },
+    {
+      "event": 25,
+      "team_h": 16,
+      "team_a": 5
+    },
+    {
+      "event": 25,
+      "team_h": 7,
+      "team_a": 14
     },
     {
       "event": 25,
@@ -19401,21 +19411,6 @@
     },
     {
       "event": 25,
-      "team_h": 11,
-      "team_a": 20
-    },
-    {
-      "event": 25,
-      "team_h": 12,
-      "team_a": 1
-    },
-    {
-      "event": 25,
-      "team_h": 16,
-      "team_a": 5
-    },
-    {
-      "event": 25,
       "team_h": 17,
       "team_a": 6
     },
@@ -19423,6 +19418,11 @@
       "event": 25,
       "team_h": 19,
       "team_a": 15
+    },
+    {
+      "event": 25,
+      "team_h": 12,
+      "team_a": 1
     },
     {
       "event": 26,
@@ -19441,11 +19441,6 @@
     },
     {
       "event": 26,
-      "team_h": 5,
-      "team_a": 19
-    },
-    {
-      "event": 26,
       "team_h": 6,
       "team_a": 12
     },
@@ -19456,8 +19451,8 @@
     },
     {
       "event": 26,
-      "team_h": 14,
-      "team_a": 11
+      "team_h": 20,
+      "team_a": 9
     },
     {
       "event": 26,
@@ -19466,18 +19461,28 @@
     },
     {
       "event": 26,
+      "team_h": 14,
+      "team_a": 11
+    },
+    {
+      "event": 26,
       "team_h": 18,
       "team_a": 16
     },
     {
       "event": 26,
-      "team_h": 20,
-      "team_a": 9
+      "team_h": 5,
+      "team_a": 19
     },
     {
       "event": 27,
-      "team_h": 2,
-      "team_a": 6
+      "team_h": 10,
+      "team_a": 13
+    },
+    {
+      "event": 27,
+      "team_h": 11,
+      "team_a": 15
     },
     {
       "event": 27,
@@ -19496,23 +19501,8 @@
     },
     {
       "event": 27,
-      "team_h": 10,
-      "team_a": 13
-    },
-    {
-      "event": 27,
-      "team_h": 11,
-      "team_a": 15
-    },
-    {
-      "event": 27,
       "team_h": 12,
       "team_a": 5
-    },
-    {
-      "event": 27,
-      "team_h": 16,
-      "team_a": 1
     },
     {
       "event": 27,
@@ -19523,6 +19513,16 @@
       "event": 27,
       "team_h": 19,
       "team_a": 14
+    },
+    {
+      "event": 27,
+      "team_h": 2,
+      "team_a": 6
+    },
+    {
+      "event": 27,
+      "team_h": 16,
+      "team_a": 1
     },
     {
       "event": 28,
