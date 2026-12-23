@@ -1,6 +1,6 @@
 {
   "schemaVersion": 7,
-  "generatedAt": "2026-12-23T15:52:34.022681Z",
+  "generatedAt": "2026-12-23T16:28:37.601942Z",
   "recordSeason": "2026-27",
   "events": [
     17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35,
@@ -42,8 +42,8 @@
     "playerMarkets": {
       "source": "the-odds-api",
       "level": "observed",
-      "updatedAt": "2026-12-23T14:13:14.668252+00:00",
-      "contentHash": "sha256:9e225bc7b92700a7a728f871034e1f2167c841150e08cd81217170643f2afd36"
+      "updatedAt": "2026-12-23T16:27:17.343039+00:00",
+      "contentHash": "sha256:d78e156b4709b44916069bfff79bc819c2823220c88f6cfc7470630b1dc12a83"
     },
     "fixtureMarkets": {
       "source": "football-data.co.uk",
@@ -180,7 +180,7 @@
       }
     ],
     "sourceReference": "FPL rules page, Transfers section",
-    "dataAvailableAt": "2026-12-23T15:52:34.022681Z",
+    "dataAvailableAt": "2026-12-23T16:28:37.601942Z",
     "playableStartRate": 0.35,
     "transferMarginPoints": 0.5
   },
@@ -13482,8 +13482,8 @@
       "club": "COV",
       "teamId": 7,
       "priceTenths": 51,
-      "availabilityStatus": "a",
-      "chanceOfPlaying": 100,
+      "availabilityStatus": "d",
+      "chanceOfPlaying": 75,
       "basePoints": 4.545,
       "routes": {
         "appearance": 1.934,
