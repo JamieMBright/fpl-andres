@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T14:13:42.364505+00:00",
+  "generatedAt": "2026-12-24T15:44:56.045593+00:00",
   "season": "2026-27",
   "source": "football-data.co.uk",
   "priceTiming": "pre-match",
@@ -12,7 +12,7 @@
     },
     {
       "url": "https://www.football-data.co.uk/fixtures.csv",
-      "contentHash": "sha256:c9bbdab705f4e8fa141736326e9e4618ba2d02e1be4723af9a218a966e169138"
+      "contentHash": "sha256:43318fd7f5e275f8083a567429f2827507ddb7e4a23799d34d5e8f261696df2d"
     }
   ],
   "fixtures": [
@@ -1774,6 +1774,116 @@
       "homeCleanSheet": 0.2622,
       "awayCleanSheet": 0.158,
       "drawResidual": 0.0167,
+      "priceSource": "average"
+    },
+    {
+      "kickoff": "2026-12-26T12:30:00+00:00",
+      "home": "AVL",
+      "away": "LEE",
+      "homeExpectedGoals": 1.5292,
+      "awayExpectedGoals": 1.1977,
+      "homeCleanSheet": 0.3019,
+      "awayCleanSheet": 0.2167,
+      "drawResidual": 0.0165,
+      "priceSource": "average"
+    },
+    {
+      "kickoff": "2026-12-26T15:00:00+00:00",
+      "home": "EVE",
+      "away": "SUN",
+      "homeExpectedGoals": 1.5559,
+      "awayExpectedGoals": 0.8989,
+      "homeCleanSheet": 0.407,
+      "awayCleanSheet": 0.211,
+      "drawResidual": 0.0158,
+      "priceSource": "average"
+    },
+    {
+      "kickoff": "2026-12-26T15:00:00+00:00",
+      "home": "FUL",
+      "away": "BHA",
+      "homeExpectedGoals": 1.0955,
+      "awayExpectedGoals": 1.7141,
+      "homeCleanSheet": 0.1801,
+      "awayCleanSheet": 0.3344,
+      "drawResidual": 0.0166,
+      "priceSource": "average"
+    },
+    {
+      "kickoff": "2026-12-26T15:00:00+00:00",
+      "home": "IPS",
+      "away": "BRE",
+      "homeExpectedGoals": 1.1046,
+      "awayExpectedGoals": 1.9832,
+      "homeCleanSheet": 0.1376,
+      "awayCleanSheet": 0.3313,
+      "drawResidual": 0.0099,
+      "priceSource": "average"
+    },
+    {
+      "kickoff": "2026-12-26T15:00:00+00:00",
+      "home": "TOT",
+      "away": "BOU",
+      "homeExpectedGoals": 1.5753,
+      "awayExpectedGoals": 1.3059,
+      "homeCleanSheet": 0.2709,
+      "awayCleanSheet": 0.2069,
+      "drawResidual": 0.0183,
+      "priceSource": "average"
+    },
+    {
+      "kickoff": "2026-12-26T17:30:00+00:00",
+      "home": "HUL",
+      "away": "LIV",
+      "homeExpectedGoals": 1.0025,
+      "awayExpectedGoals": 2.153,
+      "homeCleanSheet": 0.1161,
+      "awayCleanSheet": 0.367,
+      "drawResidual": 0.0078,
+      "priceSource": "average"
+    },
+    {
+      "kickoff": "2026-12-26T20:00:00+00:00",
+      "home": "NEW",
+      "away": "MCI",
+      "homeExpectedGoals": 1.2936,
+      "awayExpectedGoals": 1.9519,
+      "homeCleanSheet": 0.142,
+      "awayCleanSheet": 0.2743,
+      "drawResidual": 0.0136,
+      "priceSource": "average"
+    },
+    {
+      "kickoff": "2026-12-27T14:00:00+00:00",
+      "home": "COV",
+      "away": "CHE",
+      "homeExpectedGoals": 1.1456,
+      "awayExpectedGoals": 2.1107,
+      "homeCleanSheet": 0.1212,
+      "awayCleanSheet": 0.318,
+      "drawResidual": 0.009,
+      "priceSource": "average"
+    },
+    {
+      "kickoff": "2026-12-27T16:30:00+00:00",
+      "home": "MUN",
+      "away": "NFO",
+      "homeExpectedGoals": 1.7583,
+      "awayExpectedGoals": 1.2845,
+      "homeCleanSheet": 0.2768,
+      "awayCleanSheet": 0.1723,
+      "drawResidual": 0.0167,
+      "priceSource": "average"
+    },
+    {
+      "kickoff": "2026-12-27T19:00:00+00:00",
+      "home": "CRY",
+      "away": "ARS",
+      "homeExpectedGoals": 0.8808,
+      "awayExpectedGoals": 2.2661,
+      "homeCleanSheet": 0.1037,
+      "awayCleanSheet": 0.4144,
+      "drawResidual": 0.0071,
       "priceSource": "average"
     }
   ],
