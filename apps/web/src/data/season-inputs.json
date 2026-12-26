@@ -1,6 +1,6 @@
 {
   "schemaVersion": 7,
-  "generatedAt": "2026-12-26T13:43:09.681965Z",
+  "generatedAt": "2026-12-26T14:58:23.948393Z",
   "recordSeason": "2026-27",
   "events": [
     18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36,
@@ -47,8 +47,8 @@
     "fixtureMarkets": {
       "source": "football-data.co.uk",
       "level": "observed",
-      "updatedAt": "2026-12-26T13:35:24.337405+00:00",
-      "contentHash": "sha256:1ce97dee77462f219a9e2a236315970037894b6f9f69a1f086fd817b16389af2"
+      "updatedAt": "2026-12-26T14:56:42.556506+00:00",
+      "contentHash": "sha256:841fb0faff3ad785696a44f75ef151d2b56abdd6490860d63dee3972f86741f0"
     },
     "understat": {
       "source": "understat",
@@ -179,7 +179,7 @@
       }
     ],
     "sourceReference": "FPL rules page, Transfers section",
-    "dataAvailableAt": "2026-12-26T13:43:09.681965Z",
+    "dataAvailableAt": "2026-12-26T14:58:23.948393Z",
     "playableStartRate": 0.35,
     "transferMarginPoints": 0.5
   },
@@ -749,7 +749,7 @@
   },
   "fixtureEvidence": {
     "source": "football-data.co.uk",
-    "updatedAt": "2026-12-26T13:35:24.337405+00:00",
+    "updatedAt": "2026-12-26T14:56:42.556506+00:00",
     "level": "observed",
     "byClub": {}
   },
@@ -8303,6 +8303,46 @@
       }
     },
     {
+      "id": 532,
+      "code": 223827,
+      "name": "Ballard",
+      "position": "DEF",
+      "positionId": 2,
+      "club": "SUN",
+      "teamId": 20,
+      "priceTenths": 47,
+      "availabilityStatus": "a",
+      "chanceOfPlaying": 100,
+      "basePoints": 0.812,
+      "routes": {
+        "appearance": 0.58,
+        "cleanSheet": 0.232,
+        "conceding": -0.232,
+        "yellowCards": -0.116,
+        "defensiveContribution": 0.348
+      },
+      "startRate": 0.29,
+      "startEvidence": {
+        "sourceStartRate": 0.0,
+        "finalStartRate": 0.29,
+        "observedAppearances": 17,
+        "recentStarts": 5,
+        "recentMatches": 17,
+        "recentMinutes": 450,
+        "appearanceSource": "currentSeasonLineup",
+        "lineupAdjustment": 0.29,
+        "marketAdjustment": 0.0,
+        "availabilityAdjustment": 0.0
+      },
+      "squadNumber": null,
+      "rated": true,
+      "depthRank": 4,
+      "evidence": {
+        "all": "currentSeasonRoutes",
+        "appearance": "currentSeasonLineup"
+      }
+    },
+    {
       "id": 144,
       "code": 482609,
       "name": "Gusto",
@@ -12790,40 +12830,6 @@
       "squadNumber": null,
       "rated": false,
       "depthRank": 11,
-      "evidence": {
-        "all": "currentSeasonRoutes",
-        "appearance": "fplAvailability"
-      }
-    },
-    {
-      "id": 532,
-      "code": 223827,
-      "name": "Ballard",
-      "position": "DEF",
-      "positionId": 2,
-      "club": "SUN",
-      "teamId": 20,
-      "priceTenths": 47,
-      "availabilityStatus": "i",
-      "chanceOfPlaying": 0,
-      "basePoints": 0,
-      "routes": {},
-      "startRate": 0.0,
-      "startEvidence": {
-        "sourceStartRate": 0.0,
-        "finalStartRate": 0.0,
-        "observedAppearances": 17,
-        "recentStarts": 5,
-        "recentMatches": 17,
-        "recentMinutes": 450,
-        "appearanceSource": "fplAvailability",
-        "lineupAdjustment": 0.29,
-        "marketAdjustment": 0.0,
-        "availabilityAdjustment": -0.29
-      },
-      "squadNumber": null,
-      "rated": true,
-      "depthRank": 4,
       "evidence": {
         "all": "currentSeasonRoutes",
         "appearance": "fplAvailability"
@@ -25166,8 +25172,8 @@
       "club": "SUN",
       "teamId": 20,
       "priceTenths": 53,
-      "availabilityStatus": "d",
-      "chanceOfPlaying": 75,
+      "availabilityStatus": "a",
+      "chanceOfPlaying": 100,
       "basePoints": 2.452,
       "routes": { "appearance": 1.052, "attacking": 1.05, "bonus": 0.35 },
       "startRate": 0.351,
