@@ -1,6 +1,6 @@
 {
   "schemaVersion": 7,
-  "generatedAt": "2026-12-27T05:44:37.017582Z",
+  "generatedAt": "2026-12-27T09:44:29.953400Z",
   "recordSeason": "2026-27",
   "events": [
     18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36,
@@ -179,7 +179,7 @@
       }
     ],
     "sourceReference": "FPL rules page, Transfers section",
-    "dataAvailableAt": "2026-12-27T05:44:37.017582Z",
+    "dataAvailableAt": "2026-12-27T09:44:29.953400Z",
     "playableStartRate": 0.35,
     "transferMarginPoints": 0.5
   },
@@ -5598,8 +5598,8 @@
       "club": "NEW",
       "teamId": 17,
       "priceTenths": 49,
-      "availabilityStatus": "a",
-      "chanceOfPlaying": null,
+      "availabilityStatus": "d",
+      "chanceOfPlaying": 75,
       "basePoints": 2.999,
       "routes": {
         "appearance": 1.822,
@@ -9166,7 +9166,7 @@
       "teamId": 16,
       "priceTenths": 49,
       "availabilityStatus": "d",
-      "chanceOfPlaying": 75,
+      "chanceOfPlaying": 25,
       "basePoints": 0.413,
       "routes": {
         "appearance": 0.352,
