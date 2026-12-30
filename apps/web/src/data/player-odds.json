@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "season": "2026-27",
-  "fetchedAt": "2026-12-30T16:55:21.457763+00:00",
+  "fetchedAt": "2026-12-30T20:49:09.266613+00:00",
   "source": "the-odds-api",
   "markets": [
     "player_goal_scorer_anytime",
@@ -59,7 +59,7 @@
       "unmatched_names": [],
       "error": "HTTPStatusError",
       "kickoff": "2026-12-30T19:30:00+00:00",
-      "visited_at": "2026-12-30T16:55:21.457763+00:00"
+      "visited_at": "2026-12-30T20:49:09.266613+00:00"
     },
     {
       "event_id": "614e16c3fea8e90c03ccb61f5f66eea7",
@@ -170,33 +170,6 @@
       "visited_at": null
     },
     {
-      "event_id": "3a22512dccf13c475e6592e80fc898e3",
-      "home_team": "Aston Villa",
-      "away_team": "Liverpool",
-      "home_short": "AVL",
-      "away_short": "LIV",
-      "status": "unvisited",
-      "books": 0,
-      "outcomes": 0,
-      "offered_markets": [],
-      "missing_markets": [
-        "player_goal_scorer_anytime",
-        "player_first_goal_scorer",
-        "player_last_goal_scorer",
-        "player_assists",
-        "player_to_receive_card",
-        "player_to_receive_red_card",
-        "player_shots",
-        "player_shots_on_target"
-      ],
-      "player_rows_parsed": 0,
-      "player_rows_matched": 0,
-      "unmatched_names": [],
-      "error": null,
-      "kickoff": "2026-12-30T20:15:00+00:00",
-      "visited_at": null
-    },
-    {
       "event_id": "9c2249676e25040a6e28e430b8067ed3",
       "home_team": "Ipswich Town",
       "away_team": "Chelsea",
@@ -221,6 +194,33 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2026-12-30T20:15:00+00:00",
+      "visited_at": null
+    },
+    {
+      "event_id": "3a22512dccf13c475e6592e80fc898e3",
+      "home_team": "Aston Villa",
+      "away_team": "Liverpool",
+      "home_short": "AVL",
+      "away_short": "LIV",
+      "status": "unvisited",
+      "books": 0,
+      "outcomes": 0,
+      "offered_markets": [],
+      "missing_markets": [
+        "player_goal_scorer_anytime",
+        "player_first_goal_scorer",
+        "player_last_goal_scorer",
+        "player_assists",
+        "player_to_receive_card",
+        "player_to_receive_red_card",
+        "player_shots",
+        "player_shots_on_target"
+      ],
+      "player_rows_parsed": 0,
+      "player_rows_matched": 0,
+      "unmatched_names": [],
+      "error": null,
+      "kickoff": "2026-12-30T20:16:00+00:00",
       "visited_at": null
     },
     {
