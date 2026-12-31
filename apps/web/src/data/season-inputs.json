@@ -1,6 +1,6 @@
 {
   "schemaVersion": 7,
-  "generatedAt": "2026-12-31T15:27:55.940720Z",
+  "generatedAt": "2026-12-31T15:32:55.918382Z",
   "recordSeason": "2026-27",
   "events": [
     19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37,
@@ -178,7 +178,7 @@
       }
     ],
     "sourceReference": "FPL rules page, Transfers section",
-    "dataAvailableAt": "2026-12-31T15:27:55.940720Z",
+    "dataAvailableAt": "2026-12-31T15:32:55.918382Z",
     "playableStartRate": 0.35,
     "transferMarginPoints": 0.5
   },
@@ -6540,6 +6540,45 @@
       }
     },
     {
+      "id": 280,
+      "code": 193278,
+      "name": "Coyle",
+      "position": "DEF",
+      "positionId": 2,
+      "club": "HUL",
+      "teamId": 11,
+      "priceTenths": 40,
+      "availabilityStatus": "d",
+      "chanceOfPlaying": 75,
+      "basePoints": 2.246,
+      "routes": {
+        "appearance": 1.479,
+        "cleanSheet": 1.096,
+        "conceding": -0.219,
+        "yellowCards": -0.11
+      },
+      "startRate": 0.767,
+      "startEvidence": {
+        "sourceStartRate": 0.0,
+        "finalStartRate": 0.767,
+        "observedAppearances": 18,
+        "recentStarts": 14,
+        "recentMatches": 18,
+        "recentMinutes": 1027,
+        "appearanceSource": "currentSeasonLineup",
+        "lineupAdjustment": 0.767,
+        "marketAdjustment": 0.0,
+        "availabilityAdjustment": 0.0
+      },
+      "squadNumber": null,
+      "rated": true,
+      "depthRank": 3,
+      "evidence": {
+        "all": "currentSeasonRoutes",
+        "appearance": "currentSeasonLineup"
+      }
+    },
+    {
       "id": 418,
       "code": 95658,
       "name": "Maguire",
@@ -8007,8 +8046,8 @@
       "club": "NFO",
       "teamId": 18,
       "priceTenths": 54,
-      "availabilityStatus": "a",
-      "chanceOfPlaying": 100,
+      "availabilityStatus": "d",
+      "chanceOfPlaying": 75,
       "basePoints": 1.338,
       "routes": {
         "appearance": 1.168,
@@ -12025,40 +12064,6 @@
       "squadNumber": null,
       "rated": false,
       "depthRank": 9,
-      "evidence": {
-        "all": "currentSeasonRoutes",
-        "appearance": "fplAvailability"
-      }
-    },
-    {
-      "id": 280,
-      "code": 193278,
-      "name": "Coyle",
-      "position": "DEF",
-      "positionId": 2,
-      "club": "HUL",
-      "teamId": 11,
-      "priceTenths": 40,
-      "availabilityStatus": "i",
-      "chanceOfPlaying": 0,
-      "basePoints": 0,
-      "routes": {},
-      "startRate": 0.0,
-      "startEvidence": {
-        "sourceStartRate": 0.0,
-        "finalStartRate": 0.0,
-        "observedAppearances": 18,
-        "recentStarts": 14,
-        "recentMatches": 18,
-        "recentMinutes": 1027,
-        "appearanceSource": "fplAvailability",
-        "lineupAdjustment": 0.767,
-        "marketAdjustment": 0.0,
-        "availabilityAdjustment": -0.767
-      },
-      "squadNumber": null,
-      "rated": true,
-      "depthRank": 3,
       "evidence": {
         "all": "currentSeasonRoutes",
         "appearance": "fplAvailability"
