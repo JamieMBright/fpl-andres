@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "season": "2026-27",
-  "fetchedAt": "2026-12-31T02:39:35.566561+00:00",
+  "fetchedAt": "2026-12-31T12:18:18.113456+00:00",
   "source": "the-odds-api",
   "markets": [
     "player_goal_scorer_anytime",
@@ -28,7 +28,7 @@
     "spentThisRun": 0
   },
   "coverage": {
-    "fixturesListed": 19,
+    "fixturesListed": 20,
     "fixturesVisitedThisRun": 1,
     "fixturesWithQuotes": 0
   },
@@ -59,7 +59,7 @@
       "unmatched_names": [],
       "error": "HTTPStatusError",
       "kickoff": "2027-01-01T20:00:00+00:00",
-      "visited_at": "2026-12-31T02:39:35.566561+00:00"
+      "visited_at": "2026-12-31T12:18:18.113456+00:00"
     },
     {
       "event_id": "463e4b62d1ce56e5db8c960ad4543782",
@@ -545,6 +545,33 @@
       "unmatched_names": [],
       "error": null,
       "kickoff": "2027-01-06T20:15:00+00:00",
+      "visited_at": null
+    },
+    {
+      "event_id": "78e49eb1ce1717190332ff4e7c3292dd",
+      "home_team": "Manchester United",
+      "away_team": "Newcastle United",
+      "home_short": "MUN",
+      "away_short": "NEW",
+      "status": "unvisited",
+      "books": 0,
+      "outcomes": 0,
+      "offered_markets": [],
+      "missing_markets": [
+        "player_goal_scorer_anytime",
+        "player_first_goal_scorer",
+        "player_last_goal_scorer",
+        "player_assists",
+        "player_to_receive_card",
+        "player_to_receive_red_card",
+        "player_shots",
+        "player_shots_on_target"
+      ],
+      "player_rows_parsed": 0,
+      "player_rows_matched": 0,
+      "unmatched_names": [],
+      "error": null,
+      "kickoff": "2027-01-07T20:00:00+00:00",
       "visited_at": null
     }
   ],
