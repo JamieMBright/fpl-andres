@@ -1,6 +1,6 @@
 {
   "schemaVersion": 7,
-  "generatedAt": "2026-12-31T15:37:41.404110Z",
+  "generatedAt": "2026-12-31T16:31:24.298071Z",
   "recordSeason": "2026-27",
   "events": [
     19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37,
@@ -46,8 +46,8 @@
     "fixtureMarkets": {
       "source": "football-data.co.uk",
       "level": "observed",
-      "updatedAt": "2026-12-31T14:48:44.803661+00:00",
-      "contentHash": "sha256:f21e641c1381af9bb7745bdc91c4558b59161dbd96c38ede2081d5a8fb6f729c"
+      "updatedAt": "2026-12-31T16:29:36.822072+00:00",
+      "contentHash": "sha256:d7d80211525cc7b983f2165471a7150ff4ee8719b35038687949209582f4bb13"
     },
     "understat": {
       "source": "understat",
@@ -178,7 +178,7 @@
       }
     ],
     "sourceReference": "FPL rules page, Transfers section",
-    "dataAvailableAt": "2026-12-31T15:37:41.404110Z",
+    "dataAvailableAt": "2026-12-31T16:31:24.298071Z",
     "playableStartRate": 0.35,
     "transferMarginPoints": 0.5
   },
@@ -708,7 +708,7 @@
   },
   "fixtureEvidence": {
     "source": "football-data.co.uk",
-    "updatedAt": "2026-12-31T14:48:44.803661+00:00",
+    "updatedAt": "2026-12-31T16:29:36.822072+00:00",
     "level": "observed",
     "byClub": {}
   },
@@ -19563,40 +19563,6 @@
       }
     },
     {
-      "id": 72,
-      "code": 496208,
-      "name": "Gannon-Doak",
-      "position": "MID",
-      "positionId": 3,
-      "club": "BOU",
-      "teamId": 3,
-      "priceTenths": 47,
-      "availabilityStatus": "a",
-      "chanceOfPlaying": 100,
-      "basePoints": 0.552,
-      "routes": { "appearance": 0.551, "attacking": 0.001 },
-      "startRate": 0.0,
-      "startEvidence": {
-        "sourceStartRate": 0.022,
-        "finalStartRate": 0.0,
-        "observedAppearances": 18,
-        "recentStarts": 0,
-        "recentMatches": 18,
-        "recentMinutes": 105,
-        "appearanceSource": "currentSeasonLineup",
-        "lineupAdjustment": -0.022,
-        "marketAdjustment": 0.0,
-        "availabilityAdjustment": 0.0
-      },
-      "squadNumber": null,
-      "rated": true,
-      "depthRank": 12,
-      "evidence": {
-        "all": "currentSeasonRoutes",
-        "appearance": "currentSeasonLineup"
-      }
-    },
-    {
       "id": 19,
       "code": 481655,
       "name": "Zubimendi",
@@ -22484,6 +22450,40 @@
       "squadNumber": null,
       "rated": false,
       "depthRank": 3,
+      "evidence": {
+        "all": "currentSeasonRoutes",
+        "appearance": "fplAvailability"
+      }
+    },
+    {
+      "id": 72,
+      "code": 496208,
+      "name": "Gannon-Doak",
+      "position": "MID",
+      "positionId": 3,
+      "club": "BOU",
+      "teamId": 3,
+      "priceTenths": 47,
+      "availabilityStatus": "i",
+      "chanceOfPlaying": 0,
+      "basePoints": 0,
+      "routes": {},
+      "startRate": 0.0,
+      "startEvidence": {
+        "sourceStartRate": 0.022,
+        "finalStartRate": 0.0,
+        "observedAppearances": 18,
+        "recentStarts": 0,
+        "recentMatches": 18,
+        "recentMinutes": 105,
+        "appearanceSource": "fplAvailability",
+        "lineupAdjustment": -0.022,
+        "marketAdjustment": 0.0,
+        "availabilityAdjustment": -0.0
+      },
+      "squadNumber": null,
+      "rated": true,
+      "depthRank": 12,
       "evidence": {
         "all": "currentSeasonRoutes",
         "appearance": "fplAvailability"
