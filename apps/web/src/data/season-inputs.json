@@ -1,6 +1,6 @@
 {
   "schemaVersion": 7,
-  "generatedAt": "2027-01-02T01:26:08.896915Z",
+  "generatedAt": "2027-01-02T06:01:55.570198Z",
   "recordSeason": "2026-27",
   "events": [
     20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38
@@ -275,7 +275,7 @@
       }
     ],
     "sourceReference": "FPL rules page, Transfers section",
-    "dataAvailableAt": "2027-01-02T01:26:08.896915Z",
+    "dataAvailableAt": "2027-01-02T06:01:55.570198Z",
     "playableStartRate": 0.35,
     "transferMarginPoints": 0.5
   },
@@ -19422,6 +19422,46 @@
       }
     },
     {
+      "id": 243,
+      "code": 502697,
+      "name": "Alcaraz",
+      "position": "MID",
+      "positionId": 3,
+      "club": "EVE",
+      "teamId": 9,
+      "priceTenths": 47,
+      "availabilityStatus": "a",
+      "chanceOfPlaying": null,
+      "basePoints": 0.998,
+      "routes": {
+        "appearance": 0.685,
+        "attacking": 0.262,
+        "cleanSheet": 0.052,
+        "bonus": 0.104,
+        "yellowCards": -0.105
+      },
+      "startRate": 0.105,
+      "startEvidence": {
+        "sourceStartRate": 0.096,
+        "finalStartRate": 0.105,
+        "observedAppearances": 19,
+        "recentStarts": 2,
+        "recentMatches": 19,
+        "recentMinutes": 238,
+        "appearanceSource": "currentSeasonLineup",
+        "lineupAdjustment": 0.009,
+        "marketAdjustment": 0.0,
+        "availabilityAdjustment": 0.0
+      },
+      "squadNumber": null,
+      "rated": true,
+      "depthRank": 11,
+      "evidence": {
+        "all": "currentSeasonRoutes",
+        "appearance": "currentSeasonLineup"
+      }
+    },
+    {
       "id": 343,
       "code": 200617,
       "name": "James",
@@ -19577,46 +19617,6 @@
       "squadNumber": null,
       "rated": true,
       "depthRank": 1,
-      "evidence": {
-        "all": "currentSeasonRoutes",
-        "appearance": "currentSeasonLineup"
-      }
-    },
-    {
-      "id": 243,
-      "code": 502697,
-      "name": "Alcaraz",
-      "position": "MID",
-      "positionId": 3,
-      "club": "EVE",
-      "teamId": 9,
-      "priceTenths": 47,
-      "availabilityStatus": "a",
-      "chanceOfPlaying": null,
-      "basePoints": 0.947,
-      "routes": {
-        "appearance": 0.685,
-        "attacking": 0.262,
-        "cleanSheet": 0.052,
-        "bonus": 0.053,
-        "yellowCards": -0.105
-      },
-      "startRate": 0.105,
-      "startEvidence": {
-        "sourceStartRate": 0.096,
-        "finalStartRate": 0.105,
-        "observedAppearances": 19,
-        "recentStarts": 2,
-        "recentMatches": 19,
-        "recentMinutes": 238,
-        "appearanceSource": "currentSeasonLineup",
-        "lineupAdjustment": 0.009,
-        "marketAdjustment": 0.0,
-        "availabilityAdjustment": 0.0
-      },
-      "squadNumber": null,
-      "rated": true,
-      "depthRank": 11,
       "evidence": {
         "all": "currentSeasonRoutes",
         "appearance": "currentSeasonLineup"
